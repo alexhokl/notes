@@ -1,4 +1,6 @@
-- [Links](#links) [NAS](#nas) [QNAP NAS](#qnap-nas)
+- [Links](#links)
+- [NAS](#nas)
+  * [QNAP NAS](#qnap-nas)
 - [CLI](#cli)
   * [To show routes of Tailscale](#to-show-routes-of-tailscale)
   * [To enable subnet routes on other nodes on Linux](#to-enable-subnet-routes-on-other-nodes-on-linux)
