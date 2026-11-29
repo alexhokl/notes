@@ -3417,6 +3417,8 @@ ____
 
 - いただける - to be able to receive/take/accept; aka 頂ける
 - いなくなる - to disappear
+- 書ける (かける) - to turn out (in a particular way, of something written or
+  drawn); to be able to write
 - 頑張る (がんばる) - to persevere; to do one's best
 - 毛羽立つ (けばたつ) - fuzzing, fraying
 - こける - to fall down; aka 転ける
@@ -3493,6 +3495,9 @@ ____
 - での - at; in; with; by; of
 - 電話に出る (でんわにでる) - to answer the phone
 - とされる - ... is considered to ...
+- として - as (i.e. in the role of); for (i.e. from the viewpoint of); apart
+  from ... (used to change the topic); even (e.g. "not even a single person");
+  thinking that ...; trying to ...
 - どういたしまして - you're welcome; don't mention it; not at all
 - どちらも - both
 - 何はともあれ (なにはともあれ) - at any rate; in any case; at the very least; if
