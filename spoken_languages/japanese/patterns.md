@@ -234,7 +234,7 @@
   * [Chapter 22](#chapter-22)
     + [someone compels another to do something](#someone-compels-another-to-do-something)
     + [someone grants permission or favors to another to do something](#someone-grants-permission-or-favors-to-another-to-do-something)
-    + [someone's actions or circumstances can trigger emotional responses in others](#someone%27s-actions-or-circumstances-can-trigger-emotional-responses-in-others)
+    + [someone's actions or circumstances triggers emotional responses in others](#someone%27s-actions-or-circumstances-triggers-emotional-responses-in-others)
     + [to be made to do something by someone (in a negative sense)](#to-be-made-to-do-something-by-someone-in-a-negative-sense)
     + [changing one state to another](#changing-one-state-to-another)
     + [doing something for the first time or last time](#doing-something-for-the-first-time-or-last-time)
@@ -1873,10 +1873,7 @@ ____
 
 ### apparently / they say that
 
-- (noun + によると +) noun + だそうだ
-- (noun + によると +) Na + だそうだ
-- (noun + によると +) Aい + そうだ
-- (noun + によると +) Vる + そうだ
+- (noun + によると +) nounだ/Naだ/Aい/Vる + そうだ
 - there is no negative form of そうだ
   * ❌今年の冬は寒いそうではない。
   * ⭕️今年の冬は寒くないそうだ。
@@ -1898,10 +1895,7 @@ ____
 ### may or might
 
 - [かも知れない](./grammar.md#%E3%81%8B%E3%82%82%E7%9F%A5%E3%82%8C%E3%81%AA%E3%81%84)
-- noun + かもしれない
-- Na + かもしれない
-- A + かもしれない
-- Vる + かもしれない
+- noun/Na/A/Vる + かもしれない
 - 先生も海子さんの結婚式に出られるかもしれません。
 - 上田さんは7時半の電車に間に合わなかったかもしれません。7時15分に家を出たそう
   ですから。
@@ -2218,10 +2212,10 @@ ____
 - ケーキを食べませんか。
   * 今お腹が一杯なので...
 - すみません。電車が遅れたので、授業に間に合いませんでした。
-- 今日は用事がありますので、お先に失礼します。
-  * polite form can be used in business settings
+- 今日は用事がありますので、お先に失礼します。 (polite form can be used in
+  business settings)
 - 漢字をしらべたいので、この辞書を借りてもいいですか。
-- 日本語があまり上手ではありませんので、英語で話してくださいませんか。
+- 日本語があまり上手ではありませんので、英語で話していただけますか。
 - どうして遅刻したんですか。
   * 疲れていて、寝坊してしまったので、...
   * ❌疲れていて、寝坊してしまったから、... (it should not be used to explain
@@ -2239,9 +2233,7 @@ ____
 
 - [い-adjective and そう](./adjectives.md#%E3%81%9D%E3%81%86)
 - [な-adjective and そう](./adjectives.md#%E3%81%9D%E3%81%86-1)
-- Na + そうだ
-- A- + そうだ
-- R- + そうだ
+- Na/A-/R- + そうだ
 - notice that the conjugation is different from [apparently / they say
   that](#apparently-%2F-they-say-that)
 - note that it cannot be used with nouns
@@ -2252,11 +2244,8 @@ ____
 - あの人はとても元気そうです。
 - トラックから荷物が落ちそうですよ。
 - あの荷物は重そうですね。
-  * 一緒に運びましょうか。
 - あの子は頭が良さそうですね。
-  * ええ、新しい言葉をすぐ覚えます。
 - この鞄は丈夫そうですね。これを買いましょうか。
-  * ええ、デザインもいいですね。
 - 資料をたくさん集めたので、いいレポートが書けそうです。
 - 道が込んでいるので、駅まで二時間ぐらいかかりそうです。
 - 林さんは李さんから花をもらって、嬉しそうでした。
@@ -2265,7 +2254,7 @@ ____
 
 - noun + ではなさそうだ
 - Na + ではなさそうだ
-- Aくない (replace い with さ) + そうだ
+- Aくなさそうだ
 - R- + そうもない
 - 雨はやみそうもありません。
 - このケーキはおいしくなさそうです。
@@ -2273,7 +2262,6 @@ ____
 - 朝から雨が降っています。夜までやみそうもありません。
 - このカレーライスはあまり辛くなさそうです。
 - 課長は今日は元気ではなさそうですね。
-  * ええ、風邪を引いたかもしれません。
 - あの人はこの学校の学生ではなさそうです。
 
 ### seem (in sub-clauses)
@@ -2287,8 +2275,7 @@ ____
 - 田中さんはおいしそうにビールを飲んでいます。
 - みんな面白そうに日本のテレビドラマを見ています。
 - テーブルの上に美味しそうな料理がたくさんあります。
-- 子供が水槽を見ながら
-  * お母さん、死にそうな魚がいるよ。
+- (子供が水槽を見ながら) お母さん、死にそうな魚がいるよ。
 
 ### which of the two?
 
@@ -2305,7 +2292,7 @@ ____
 
 ### than
 
-- A + は + B + より + positive adjective
+- A + は + B + より + positive-form adjective (that is, no Naではない/Aくない)
 - context + は + A + と + B + と + どちら + が + positive adjective
   * context + は + B + より + A + の方が + positive adjective
   * context + は + A + の方が + B + より + positive adjective
@@ -2320,14 +2307,12 @@ ____
 - 皆さん、漢字の言葉はカタカナの言葉より易しいですか。
   * はい、漢字の言葉はカタカナの言葉より易しいです。
   * いいえ、漢字の言葉はカタカナの言葉より難しいです。
-  * ❌いいえ、漢字の言葉はカタカナの言葉より易しくないです。
-    + negative adjective cannot be used
+  * ❌いいえ、漢字の言葉はカタカナの言葉より易しくないです。 (negative adjective
+    cannot be used)
 
 ### for the purpose of
 
 - Vる + ために + ...
-- Vる + ため、 + ...
-- Vる + ためだ。
   * where the verb has to be a controllable action, which includes all
     transitive verbs and some intransitive verbs
     + which does not include
@@ -2336,7 +2321,8 @@ ____
       + 見える
       + 聞こえる
       + ある
-  * ため can be an adverb or noun
+  * ため can be an adverb or a noun
+  * ために is a conjunction
 - 弟はオートバイを買うためにアルバイトをしています。
 - 一緒にコンサートを見に行きませんか。
   * すみません。来年結婚するために、貯金(ちょきん)しているんです。
@@ -2350,11 +2336,7 @@ ____
 ### also
 
 - [し](./particles.md#%E3%81%97)
-- noun + だし、...
-- Na + だし、...
-- A + し、...
-- V + し、...
-- ... + も + ... + し、... + も + ... + し、... + も + ...
+- ... + も + nounだ/Naだ/A/V + し、... + も + ...
   * where も replaces が or を
   * the usage of も depends on whether the subject or object needs to be stated
 - 小林さんは頭もいいし、スポーツもできます。
@@ -2367,11 +2349,8 @@ ____
 - あの二人は趣味も同じだし、考え方も似(に)ています。
 - 祖母(そぼ)は手足(てあし)も不自由(ふじゆう)だし、目も悪いです。
 - 陳さんはピアノも弾けますし、ダンスもできます。
-  * 素晴らしいですね。
-- 山田さんは部長(ぶちょう)になったそうですね。
-  * ええ。山田さんは英語も上手ですし、仕事の経験も豊かですから。
-- どうしてこの会社に入ったんですか。
-  * この会社は有名ですし、給料(きゅうりょう)も高いですから。
+- 山田さんは英語も上手ですし、仕事の経験も豊かですから。
+- この会社は有名ですし、給料(きゅうりょう)も高いですから。
 - 私も野菜が嫌いだし、妹も野菜があまり好きではありません。
 - 母からも花をもらったし、父からも花をもらいました。
 - 私は昨日も学校へ来たし、今日も学校へ来ました。
