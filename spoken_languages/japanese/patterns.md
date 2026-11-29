@@ -2212,8 +2212,7 @@ ____
 - 今日は日曜日なので、学校は休みです。
 - 家族から手紙が来ないので、寂しいです。
 - 電車が動いていなかったので、タクシーで来ました。
-- 香港の建物は高いですね。
-  * ええ。香港は狭くて人口が多いので、50階以上の住宅も珍しくありませんよ。
+- 香港は狭くて人口が多いので、50階以上の住宅も珍しくありませんよ。
 - 社員食堂はいつも混んでいて、味も良くないので、外のレストランで食べています。
 - このスマホは操作が簡単なので、誰でも使えますよ。
 - ケーキを食べませんか。
@@ -2225,16 +2224,16 @@ ____
 - 日本語があまり上手ではありませんので、英語で話してくださいませんか。
 - どうして遅刻したんですか。
   * 疲れていて、寝坊してしまったので、...
-  * ❌疲れていて、寝坊してしまったから、...
-    + it should not be used to explain doing something wrong
+  * ❌疲れていて、寝坊してしまったから、... (it should not be used to explain
+    doing something wrong)
 - 聞こえませんので、少し大きい声で言っていただけますか。
-  * ❌聞こえませんから、少し大きい声で言っていただけますか。
-    + it should not be used for a request for help, as stressing the reason
-      makes it sound like blaming the listener
+  * ❌聞こえませんから、少し大きい声で言っていただけますか。 (it should not be
+    used for a request for help, as stressing the reason makes it sound like
+    blaming the listener
 - なぜ、日本語の勉強を始めたんですか。
   * 日本のアニメが好きだからです。
-  * ❌日本のアニメが好きだのでです。
-    + it should not be used for an answer of question of reason
+  * ❌日本のアニメが好きだのでです。 (it should not be used for an answer of
+    question of reason)
 
 ### seems like
 
@@ -2243,7 +2242,8 @@ ____
 - Na + そうだ
 - A- + そうだ
 - R- + そうだ
-- notice that the conjugation is different from [apparently / they say that](#apparently-%2F-they-say-that)
+- notice that the conjugation is different from [apparently / they say
+  that](#apparently-%2F-they-say-that)
 - note that it cannot be used with nouns
 - exceptions
   * いい becomes よさそう
