@@ -2,9 +2,7 @@ version: '3'
 
 tasks:
   default:
+    desc: List available tasks
+    aliases: [list]
     cmds:
-      - task: toc
-  toc:
-    desc: Update TOC
-    cmds:
-    - ./.toc.sh
+      - task --list
