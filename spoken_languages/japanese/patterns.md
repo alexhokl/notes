@@ -3328,13 +3328,15 @@ ____
 - [conjugation](./conjugations.md)
 - A + は + B + を + Vさせる (transitive or intransitive based verbs)
 - A + は + B + に + object + を + Vさせる (transitive based verbs)
+- に is used only when を has been used and it does not depend on the meaning
 - 先生は山田君を廊下(ろうか)に立たせました。
 - 父は弟を学校へ行かせました。
 - 社長は仕事で近藤さんを横浜支社(ししゃ)へ行かせました。
 - お父さんは子供に本を読ませています。
 - 先生は学生に図書館で江戸時代の歴史(れきし)を調べさせました。
 - 田中さんは娘さんに大学で法律(ほうりつ)の勉強をさせるつもりだそうです。
-- 先生がいくつか質問して、学生たちに答えさせました。
+- 先生がいくつか質問して、学生たちに答えさせました。 (exception case for the use
+  of に)
 - 父は私に弟を待たせました。
 - 先生は私に新聞を読ませました。
 - 父は兄を銀行へ行かせました。
@@ -3345,6 +3347,7 @@ ____
 - [conjugation](./conjugations.md)
 - A + は + B + を + Vさせる (transitive or intransitive based verbs)
 - A + は + B + に + object + を + Vさせる (transitive based verbs)
+- に is used only when を has been used and it does not depend on the meaning
 - 店長は私を三時に帰らせました。
 - 父は兄を香港へ留学させました。
 - 医者: しばらくの間お子さんに運動をさせないでください。
@@ -3361,6 +3364,7 @@ ____
 - [conjugation](./conjugations.md)
 - A + は + B + を + Vさせる (transitive or intransitive based verbs)
 - A + は + B + に + object + を + Vさせる (transitive based verbs)
+- に is used only when を has been used and it does not depend on the meaning
 - 弟は病気をして、両親を心配させました。
 - 李君はタバコを吸って、先生を怒(おこ)らせてしまいました。
 - 田中さんは面白い話をして、私達を笑(わら)わせました。
