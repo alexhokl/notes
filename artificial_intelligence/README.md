@@ -65,6 +65,10 @@ ____
 - [Common Voice](https://commonvoice.mozilla.org/en) - a service for sharing,
   creating and curating text and speech datasets
   * it is a source of data set
+- [Garfield.Law](https://www.garfield.law/) - AI law firm regulated by the
+  Solicitors Regulation Authority (SRA) for recovering unpaid invoices of up
+  to £10,000 through the small claims court
+  * England and Wales only (not US)
 
 ### Google Gemini
 
