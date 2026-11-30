@@ -187,10 +187,9 @@
     + [than](#than)
     + [for the purpose of](#for-the-purpose-of)
     + [also](#also-1)
-    + [What is that called?](#what-is-that-called%3F)
-    + [the thing called ... is ...](#the-thing-called-...-is-...)
+    + [named or called](#named-or-called)
     + [the thing called ... what is that?](#the-thing-called-...-what-is-that%3F)
-    + [indicating the period of life](#indicating-the-period-of-life)
+    + [at the age of](#at-the-age-of)
   * [Chapter 18](#chapter-18)
     + [once (as natural consequence)](#once-as-natural-consequence)
     + [once (as a habit)](#once-as-a-habit)
@@ -2050,18 +2049,16 @@ ____
   * いいえ、... + Vて + は + いけない。
 - 答えをボールペンで書いてもいいですか。
   * はい、ボールペンで書いてもいいです。
-- （社長が社員に）今日は「冬至」ですから、早く帰ってもいいです。
-- 芝生で写真を撮りましょう。
+- (社長が社員に)今日は「冬至」ですから、早く帰ってもいいです。
+- 芝生(しばふ)で写真を撮りましょう。
   * だめですよ。芝生に入ってはいけません。「立たないでください。」と書いてありますよ。
 - 試験の時、隣の人と話してはいけません。静かにしてください。
-- すみません。ここでたばこを吸ってもいいですか。
-  * ええ、どうぞ。
 - ここに荷物を置いてもいいですか。
   * すみません。ここには置かないでください。
   * それは、ちょっと...
 - まだお酒を飲んではいけませんか。
-  * はい、飲んではいけません。もう少し我慢してください。
-- ここでたばこを吸ってもいいですか。
+  * はい、飲んではいけません。もう少し我慢(がまん)してください。
+- すみません。ここでたばこを吸ってもいいですか。
   * はい、たばこを吸ってもいいです。
   * ええ、どうぞ。
   * いいえ、たばこを吸ってはいけません。
@@ -2077,14 +2074,10 @@ ____
 - ... + Vなく + てもいいですか。
   * はい、... + Vなく + てもいい。
   * いいえ、... + Vなければ + いけない。
-  * いいえ、... + Vない + といけません。
-    + slightly less formal
-  * いいえ、... + Vない + と
-    + very casual
-  * いいえ、... + Vなければ
-    + casual
-  * いいえ、... + Vなければ -> Vなきゃ
-    + very casual
+  * いいえ、... + Vない + といけない。 (slightly less formal)
+  * いいえ、... + Vない + と (very casual)
+  * いいえ、... + Vなければ (casual)
+  * いいえ、... + Vなきゃ (very casual)
 - ... + noun + じゃなく + てもいいですか。
   * はい、... + noun + じゃなく + てもいい。
   * いいえ、... + noun + じゃなければいけない。
@@ -2118,8 +2111,8 @@ ____
 ### a must due to legal or social rules
 
 - Vなければ + ならない。
-- ATMでお金を下ろすとき、暗証番号を入れなければなりません。
-- 日本ではゴミは分別して、捨てなければなりません。香港ではどうですか。
+- ATMでお金を下ろすとき、暗証(あんしょう)番号(ばんごう)を入れなければなりません。
+- 日本ではゴミは分別(ぶんべつ)して、捨てなければなりません。香港ではどうですか。
   * 香港もだんだんゴミを分別して捨てるようになっています。
 - アメリカに留学する人はこの試験を受けなければなりません。
 - 日本人は家を買うとき、消費税を払わなくてもいいですか。
@@ -2297,7 +2290,7 @@ ____
   * context + は + B + より + A + の方が + positive adjective
   * context + は + A + の方が + B + より + positive adjective
 - あなたは肉と魚とどちらが好きですか。
-  * 私は（魚より）肉の方が好きです。
+  * 私は(魚より)肉の方が好きです。
 - インドネシアは日本より暑いです。
 - 地下鉄はバスより速いです。
 - 面積(めんせき)は香港とシンガポールとどちらが広いですか。
@@ -2355,21 +2348,17 @@ ____
 - 母からも花をもらったし、父からも花をもらいました。
 - 私は昨日も学校へ来たし、今日も学校へ来ました。
 
-### What is that called?
+### named or called
 
-- 何という + noun (a kind) + ですか。
-  * note that kanji と言う should not be used as this use case is not referring
-    to someone said something
+- 何 + という/って + noun (a kind) + ですか。
+  * name/description + という/って + noun (of kind) + です。
+- note that kanji と言う should not be used as this use case is not referring
+  to someone said something
 - これは何という花ですか。
   * これはひまわりです。
-- 飛騨というところはどこにあるんですか。
 - これは何というお菓子ですか。
-  * これは羊羹(ようかん)(というお菓子)です。
-
-### the thing called ... is ...
-
-- name/description + という + noun (of kind) + ...
-- name/description + って + noun (of kind) + です。
+  * これは羊羹(ようかん)というお菓子です。
+- 飛騨というところはどこにあるんですか。
 - 樋口一葉という人は明治時代の有名な作家です。
 - 「吾輩(わがはい)は猫である」という小説(しょうせつ)を読んだことがあります。
 - これは、プルメリアという花です。
@@ -2383,8 +2372,7 @@ ____
 
 ### the thing called ... what is that?
 
-- name + というのは + pronoun + ですか。
-- name + って + 何 + ですか。
+- name + というのは/って + pronoun/何 + ですか。
 - the usage is similar to とは but not the same
   * というのは is also used more in casual conversations
 - 東京ドームというのは何ですか。
@@ -2394,7 +2382,7 @@ ____
 - シルバーシートって何ですか。
   * (シルバーシートって)お年寄(としよ)りのための席(せき)です。
 
-### indicating the period of life
+### at the age of
 
 - age + で + ...
 - 父は二十八歳で結婚しました。
@@ -3406,9 +3394,9 @@ ____
 - あの選手がオリンピックに出るのは今度が最後でしょう。
 - あの大学に合格(ごうかく)したのはあなたが初めてです。
 - 新幹線に乗るのは今日が初めてです。
-- 海外旅行をするのは今度が初めてです。（終わっていない）
-- 海外旅行をしたのは今度が初めてです。（終わった）
-- 海外旅行は今度が初めてです。（両方可能）
+- 海外旅行をするのは今度が初めてです。 (終わっていない)
+- 海外旅行をしたのは今度が初めてです。 (終わった)
+- 海外旅行は今度が初めてです。 (両方可能)
 
 ### some
 
