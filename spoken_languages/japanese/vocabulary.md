@@ -1255,6 +1255,7 @@ ____
 
 - 意見 (いけん) - opinion; view; comment; scolding; reprimand; rebuke; admonition;
   cautioning; warning
+- 遠慮 (えんりょ) - restraint; holding back; discretion; refraining
 - 会議 (かいぎ) - meeting; conference
 
 ### verb pairs (intransitive and transitive)
@@ -3415,6 +3416,8 @@ ____
 
 ### verb (intransitive)
 
+- いける - to be good (at); to go well; to look (taste, etc.) good; to work; to
+  be viable
 - いただける - to be able to receive/take/accept; aka 頂ける
 - いなくなる - to disappear
 - 書ける (かける) - to turn out (in a particular way, of something written or
