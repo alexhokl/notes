@@ -69,6 +69,12 @@ ____
   Solicitors Regulation Authority (SRA) for recovering unpaid invoices of up
   to £10,000 through the small claims court
   * England and Wales only (not US)
+- [Graphite](https://graphite.com/) - code review platform for GitHub built
+  around stacked pull requests
+  * `gt` CLI to create, submit and restack stacks of small pull requests
+  * AI reviews, an agent on the PR page to fix CI failures, PR inbox,
+    stack-aware merge queue and CI optimizer
+  * free for personal repositories; paid per user for organisations
 
 ### Google Gemini
 
