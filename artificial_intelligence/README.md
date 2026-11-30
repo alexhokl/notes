@@ -71,6 +71,7 @@ ____
 - API key can be obrained from [Get API key in AI
   Studio](https://ai.google.dev/gemini-api/docs/api-key)
 - [AI Studio keys](https://aistudio.google.com/api-keys)
+- [AI Studio spend](https://aistudio.google.com/spend)
 - [Settings page](https://gemini.google.com/saved-info)
 - [published links](https://gemini.google.com/sharing)
 
