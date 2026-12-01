@@ -1,7 +1,7 @@
 - [Keigo](#keigo)
   * [situations to be used](#situations-to-be-used)
   * [種類](#%E7%A8%AE%E9%A1%9E)
-  * [うち・そと](#%E3%81%86%E3%81%A1%E3%83%BB%E3%81%9D%E3%81%A8)
+  * [うち・そと](#%E3%81%86%E3%81%A1%E3%81%9D%E3%81%A8)
   * [人との距離](#%E4%BA%BA%E3%81%A8%E3%81%AE%E8%B7%9D%E9%9B%A2)
   * [自己紹介をする](#%E8%87%AA%E5%B7%B1%E7%B4%B9%E4%BB%8B%E3%82%92%E3%81%99%E3%82%8B)
     + [子供](#%E5%AD%90%E4%BE%9B)

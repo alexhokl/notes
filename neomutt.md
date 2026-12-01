@@ -1,7 +1,7 @@
 - [Default keybindings](#default-keybindings)
   * [Navigation (index)](#navigation-index)
   * [Reading (pager)](#reading-pager)
-  * [Moving, copying, deleting](#moving%2C-copying%2C-deleting)
+  * [Moving, copying, deleting](#moving-copying-deleting)
   * [Searching and filtering](#searching-and-filtering)
   * [Composing](#composing)
   * [Flags and misc](#flags-and-misc)

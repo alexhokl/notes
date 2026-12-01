@@ -1,6 +1,6 @@
   * [Links](#links)
   * [Troubleshooting](#troubleshooting)
-    + [error "unable to fetch certificate that owns the secret"](#error-%22unable-to-fetch-certificate-that-owns-the-secret%22)
+    + [error "unable to fetch certificate that owns the secret"](#error-unable-to-fetch-certificate-that-owns-the-secret)
   * [Commands](#commands)
   * [Resource Definitions](#resource-definitions)
     + [Sidecars](#sidecars)

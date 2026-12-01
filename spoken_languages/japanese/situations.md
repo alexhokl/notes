@@ -28,7 +28,7 @@
     + [Chat](#chat)
     + [Additional orders](#additional-orders-2)
     + [Paying](#paying-2)
-  * [McDonald's マクドナルド](#mcdonald%27s-%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89)
+  * [McDonald's マクドナルド](#mcdonalds-%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89)
     + [Entering](#entering-3)
     + [Ordering](#ordering-1)
     + [Paying](#paying-3)
@@ -70,12 +70,12 @@
     + [To ask for a repeat](#to-ask-for-a-repeat)
     + [Meet for the first time](#meet-for-the-first-time)
     + [Long time no see](#long-time-no-see)
-    + [You are welcome (Don't mention it)](#you-are-welcome-don%27t-mention-it)
+    + [You are welcome (Don't mention it)](#you-are-welcome-dont-mention-it)
     + [Say goodbye at work place](#say-goodbye-at-work-place)
     + [See you later](#see-you-later)
     + [see you next time](#see-you-next-time)
     + [have a nice day](#have-a-nice-day)
-    + [I'll be in touch](#i%27ll-be-in-touch)
+    + [I'll be in touch](#ill-be-in-touch)
     + [I have to leave now](#i-have-to-leave-now)
     + [Not sure](#not-sure)
     + [How long it takes](#how-long-it-takes)
@@ -90,7 +90,7 @@
     + [how are you](#how-are-you)
     + [Get well soon](#get-well-soon)
     + [Take care](#take-care)
-    + [Let's do it](#let%27s-do-it)
+    + [Let's do it](#lets-do-it)
 ____
 
 # Situations

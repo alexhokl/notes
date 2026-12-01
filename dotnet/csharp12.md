@@ -1,4 +1,4 @@
-- [C# 12](#c%23-12)
+- [C# 12](#c-12)
   * [Primary constructor](#primary-constructor)
   * [Inline arrays](#inline-arrays)
     + [Array](#array)

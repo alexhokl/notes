@@ -8,7 +8,6 @@
 - [Concepts](#concepts)
   * [Age file](#age-file)
     + [Example of textual header](#example-of-textual-header)
-    + [questions](#questions)
   * [Conventions](#conventions)
 ____
 

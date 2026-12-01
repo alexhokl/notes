@@ -7,8 +7,8 @@
 - [Public cloud support](#public-cloud-support)
 - [Languages](#languages)
   * [Go](#go)
-  * [Node.js](#node.js)
-  * [.NET](#.net)
+  * [Node.js](#nodejs)
+  * [.NET](#net)
 ____
 
 # Links

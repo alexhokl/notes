@@ -3,9 +3,9 @@
     + [Basics](#basics)
     + [Kubernetes](#kubernetes)
     + [Compute](#compute)
-    + [CI/CD Builds](#ci%2Fcd-builds)
+    + [CI/CD Builds](#cicd-builds)
     + [DNS](#dns)
-    + [Pub/Sub](#pub%2Fsub)
+    + [Pub/Sub](#pubsub)
     + [Cloud SQL](#cloud-sql)
     + [IAM](#iam)
     + [Commitments](#commitments)
@@ -17,7 +17,7 @@
     + [Logging](#logging)
     + [Monitoring](#monitoring)
     + [Cloud Trace](#cloud-trace)
-    + [Pub/Sub](#pub%2Fsub-1)
+    + [Pub/Sub](#pubsub-1)
     + [Cloud Storage (Bucket)](#cloud-storage-bucket)
     + [VPC](#vpc)
     + [Cloud NAT](#cloud-nat)
@@ -1533,7 +1533,8 @@ SELECT
   total_revenue,
   store_id
 FROM
-  `retail.sales_history`;```
+  `retail.sales_history`;
+```
 
 ```sql
 -- predict the next 30 days of sales for 500 different grocery stores
