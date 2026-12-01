@@ -1,6 +1,6 @@
   * [Methods of counting](#methods-of-counting)
   * [Simple Numbers](#simple-numbers)
-  * [総称語 (quantifiers)](#%E7%B7%8F%E7%A7%B0%E8%AA%9E-quantifiers)
+  * [数量詞 (quantifiers)](#%E6%95%B0%E9%87%8F%E8%A9%9E-quantifiers)
   * [Unspecified quantity](#unspecified-quantity)
   * [Suffixes](#suffixes)
   * [畳語 Repetition words](#%E7%95%B3%E8%AA%9E-repetition-words)
@@ -40,7 +40,7 @@ ____
 
 | Arabic | Wago     | Kango       | Gairaigo |
 | ---    | ---      | ---         | ---      |
-| 0      | なし     | れい        | ゼロ     |
+| 0      | —        | れい        | ゼロ     |
 | 1      | ひとつ   | いち        | ワン     |
 | 2      | ふたつ   | に          | ツー     |
 | 3      | みっつ   | さん        | スリー   |
@@ -86,7 +86,7 @@ ____
 - 四時 (よじ)
 - 四時間 (よじかん)
 
-## 総称語 (quantifiers)
+## 数量詞 (quantifiers)
 
 - words that express quantity
 - made up of a number and a counter
@@ -189,7 +189,7 @@ ____
 - [Japanese Counter 本: 11 Ways to Count Long, Skinny
   Things](https://www.tofugu.com/japanese/japanese-counter-hon/)
 - 赤い傘は一本しか持っていません。
-- 私は2本時計を着ています。
+- 私は時計を2本持っています。
 - 私の庭には木が三本生えています。
 - 私の眼鏡は四本あります。
 - 今日はコーラを六本も飲んでしまった。
@@ -285,7 +285,7 @@ ____
 - 頭 (とう) counts larger animals
 - [Japanese Counter 頭: For Big, Smart, Professional
   Animals](https://www.tofugu.com/japanese/japanese-counter-tou/)
-- it uses counting method similar to 本 except 6
+- it uses counting method similar to 本 except 3 (no 連濁) and 6
 - Counts: cows, horses, livestock, elephants, gorillas, whales, camels,
   tigers, "professional" animals, insects on display, animals for sale
 
@@ -307,7 +307,9 @@ ____
 - it counts birds; the exception is rabbit
 - [Japanese Counter 羽 (WA): For Birds, Bats, and
   Bunnies](https://www.tofugu.com/japanese/japanese-counter-wa/)
-- it uses kango counting method
+- it uses kango counting method, with variant readings for 3, 6, 8, 10
+  * 三羽 (さんわ / さんば), 六羽 (ろくわ / ろっぱ), 八羽 (はちわ / はっぱ),
+    十羽 (じゅうわ / じゅっぱ)
 - Counts: chickens, ostriches, peacocks, penguins, other birds, also rabbits,
   origami cranes
 
@@ -316,7 +318,7 @@ ____
 - it counts books
 - [Japanese Counter 冊 (SATSU): Count Your
   Books](https://www.tofugu.com/japanese/japanese-counter-satsu/)
-- it uses counting method similar to 本 except 6
+- it uses counting method similar to 本 except 3 (no 連濁) and 6
 - Counts: books, book collections, albums, notebooks, memo pads, musical
   scores, catalogs, magazines, dictionaries, publications, documents, booklets
 - 私は毎日７冊本を読みます。
@@ -350,7 +352,8 @@ ____
 - it counts minutes
 - [Japanese Counter 分: For Minutes and Ancient
   Money](https://www.tofugu.com/japanese/japanese-counter-fun/)
-- it uses counting method similar to 本 except 3 and 4 連濁 to ぷん
+- it uses counting method similar to 本 except 3 and 4, which become ぷん
+  (半濁音)
 
 | Japanese | Reading          |
 | ---      | ---              |
@@ -468,14 +471,19 @@ ____
 - it counts years
 - [A Guide to the Japanese Counter-ish Word:
   年 (Years)](https://www.tofugu.com/japanese/japanese-counters-nen/)
-- it uses kango counting method
+- it uses kango counting method except 4 and 7
+  * 四年 (よねん)
+  * 七年 (しちねん / ななねん)
+  * 九年 is きゅうねん; くねん is used only for some era years
 
 #### 回 (かい)
 
 - it counts the number of times something happens, or frequency
 - [Japanese Counter 回: Repetitive Actions
   (Times)](https://www.tofugu.com/japanese/japanese-counter-kai-times/)
-- it uses kango counting method
+- it uses counting method similar to 本 but 3 has no 連濁
+  * 一回 (いっかい), 三回 (さんかい), 六回 (ろっかい), 八回 (はっかい /
+    はちかい), 十回 (じゅっかい), 何回 (なんかい)
 - Counts: the number of times something happens, chances, opportunities,
   revolutions
 
@@ -528,7 +536,7 @@ ____
 | 八月     | やつき     |
 | 九月     | ここのつき |
 | 十月     | とおつき   |
-| 何月     | なんつき   |
+| 何か月   | なんかげつ |
 
 - it can also use counting method similar to 本
 
@@ -599,7 +607,8 @@ ____
 - it counts number of hours
 - [Japanese Counters 時 and 時間: Time and
   Hours](https://www.tofugu.com/japanese/japanese-counter-ji-jikan/)
-- it uses kango counting method except 4, 7, 9, 14
+- it uses kango counting method except 4, 7, 9 (and numbers ending in them,
+  such as 14, 17, 19)
 - 学校の昼休みは２時間もある。
 - 二時間後に会いましょう。
 
@@ -655,7 +664,7 @@ ____
 
 - it counts age
 - 才 (さい) is for the same thing
-- it uses counting method similar to 本 except 6
+- it uses counting method similar to 本 except 3 (no 連濁) and 6
 
 | Japanese | Reading        |
 | ---      | ---            |
@@ -859,7 +868,8 @@ ____
     experiences, series of actions, divided actions, degrees, temperature
   * examples
     + １度２人で話をしませんか？
-    + 三十六度九分 (さんじゅうろくどきゅうふん)
+    + 三十六度九分 (さんじゅうろくどきゅうぶ)
+      - 分 is read ぶ in temperatures
     + 熱が３９度ある。(ねつがさんじゅうきゅうどある) - I have a fever of 39
       degrees.
 
@@ -909,12 +919,13 @@ ____
 
 - 歩 (ほ) counts steps (physical or abstract)
 
-- 名 (めい) counts number of names
+- 名 (めい) counts people (formal / polite)
   * it is more polite than using 人
-  * do not use it when the number is 3 or less
+  * 何名様ですか？ - 2名です。 (at a restaurant)
 
 - 文字 (もじ) counts letters or characters
   * ツイッターの文字制限って140字だっけ？
+  * 字 (じ) is a shorter counter for characters
 
 - 問 (もん) counts number of questions or problems
   * １０問中９問不正解だった。
