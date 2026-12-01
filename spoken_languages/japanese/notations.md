@@ -1,4 +1,7 @@
 - noun
+  * noun
+  * 学生
+  * 本
 - NP
   * noun phrase
 - Na
@@ -75,13 +78,13 @@
   * plain form of a verb
   * 書く
   * 書かない
-  * 書きます
+  * 書いた
 - R-
-  * ます-form
+  * ます-stem (連用形) of a verb
   * 書き
   * 読み
   * 見
-  * 来
+  * 来 (き)
   * し
 - Vる
   * dictionary form of a verb
