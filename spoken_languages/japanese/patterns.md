@@ -1159,7 +1159,7 @@ ____
 
 ### perhaps / I assume / right?
 
-- conjugation
+- conjugations
 
 | item | affirmative      | negative                |
 | ---  | ---              | ---                     |
@@ -3328,7 +3328,7 @@ ____
 
 ### someone compels another to do something
 
-- [conjugation](./conjugations.md)
+- [conjugations](./conjugations.md)
 - A + は + B + を + Vさせる (transitive or intransitive based verbs)
 - A + は + B + に + object + を + Vさせる (transitive based verbs)
 - に is used only when を has been used and it does not depend on the meaning
@@ -3347,7 +3347,7 @@ ____
 
 ### someone grants permission or favors to another to do something
 
-- [conjugation](./conjugations.md)
+- [conjugations](./conjugations.md)
 - A + は + B + を + Vさせる (transitive or intransitive based verbs)
 - A + は + B + に + object + を + Vさせる (transitive based verbs)
 - に is used only when を has been used and it does not depend on the meaning
@@ -3364,7 +3364,7 @@ ____
 
 ### someone's actions or circumstances triggers emotional responses in others
 
-- [conjugation](./conjugations.md)
+- [conjugations](./conjugations.md)
 - A + は + B + を + Vさせる (transitive or intransitive based verbs)
 - A + は + B + に + object + を + Vさせる (transitive based verbs)
 - に is used only when を has been used and it does not depend on the meaning
@@ -3374,7 +3374,7 @@ ____
 
 ### to be made to do something by someone (in a negative sense)
 
-- [conjugation](./conjugations.md)
+- [conjugations](./conjugations.md)
 - B + は/が + A + に + Vさせられる / Vされる (shortened form)
   * shortened form Vされる applies only to 五段動詞 and does not apply to those
     ending in す, 変格動詞(する and 来る) or 一段動詞
