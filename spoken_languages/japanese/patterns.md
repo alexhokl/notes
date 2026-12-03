@@ -1722,11 +1722,11 @@ ____
 
 ### something / someone / somewhere
 
-- 何か + Aい/Vたい/V + 物/こと
+- 何か + A/Vたい/V + 物/こと
 - 何か + Naな + 物/こと
-- 誰か + Aい/Vたい/V + 人
+- 誰か + A/Vたい/V + 人
 - 誰か + Naな + 人
-- どこか + Aい/Vたい/V + 所
+- どこか + A/Vたい/V + 所
 - どこか + Naな + 所
 - 何か冷たい物を飲みたいです。
 - 何か相談したいことがあるときは、電話をかけてください。
@@ -2160,7 +2160,7 @@ ____
 - part to be stressed + のは + ... + です。
 - conjugations
   * V + のは + ... + です。
-  * Aい + のは + ... + です。
+  * A + のは + ... + です。
   * Naな + のは + ... + です。
 - 陳さんが住んでいるのはあのアパートです。
 - あのアパートに住んでいるのは陳さんです。
@@ -2889,7 +2889,7 @@ ____
   * Naだ + なら
     + だ can be dropped if the adjective is present and affirmative
   * Naだった + (の/ん) + なら
-  * Aい/Aかった + (の/ん) + なら
+  * A + (の/ん) + なら
   * V + (の/ん) + なら
   * use of の/ん usually gives a sense of
     + "if you say so"
