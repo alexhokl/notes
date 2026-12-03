@@ -627,12 +627,12 @@ ____
     B: いいえ、お茶は飲みません。コーヒーを飲みます。
 
 - A: location + に + V + か。
-  B: いいえ、location + には + R- + ません。
+  B: いいえ、location + には + Vない。
   * A: 貴方は毎朝バスに乗りますか。
     B: いいえ、バスには乗りません。電車に乗ります。
 
 - A: location + へ + V + か。
-  B: いいえ、location + へは + R- + ません。
+  B: いいえ、location + へは + Vない。
   * A: 田中さんは毎晩学校へ行きますか。
     B: いいえ、学校へは行きません。図書館へ行きます。
 
@@ -1036,7 +1036,7 @@ ____
     + 早く
   * Naに
     + 静かに
-  * nounに
+  * noun + に
     + 大学生に
 
 - adverb + V
@@ -1864,8 +1864,9 @@ ____
 ### to express speaker's expectation
 
 - conjugations
+  * nounだ + と思う
+  * Naだ + と思う
   * A + と思う
-  * Na + と思う
   * V + と思う
 
 ### apparently / they say that
@@ -1959,8 +1960,8 @@ ____
 
 - [時 (とき)](./grammar.md#%E6%99%82-%E3%81%A8%E3%81%8D)
 - conjugations
-  * Vて + いるとき
-  * noun + のとき
+  * Vて + いる + とき
+  * noun + の + とき
   * Naな + とき
   * A + とき
 - 昨日私が勉強しているとき、友達が遊びに来ました。
@@ -2044,8 +2045,8 @@ ____
 
 ### allow or disallow
 
-- ... + Vて + もいいですか。
-  * はい、... + Vて + もいい。
+- ... + Vても + いいですか。
+  * はい、... + Vても + いい。
   * いいえ、... + Vて + は + いけない。
 - 答えをボールペンで書いてもいいですか。
   * はい、ボールペンで書いてもいいです。
@@ -2071,15 +2072,15 @@ ____
 
 ### must or not a must
 
-- ... + Vなく + てもいいですか。
-  * はい、... + Vなく + てもいい。
+- ... + Vなくても + いいですか。
+  * はい、... + Vなくても + いい。
   * いいえ、... + Vなければ + いけない。
-  * いいえ、... + Vない + といけない。 (slightly less formal)
+  * いいえ、... + Vない + と + いけない。 (slightly less formal)
   * いいえ、... + Vない + と (very casual)
   * いいえ、... + Vなければ (casual)
   * いいえ、... + Vなきゃ (very casual)
-- ... + noun + じゃなく + てもいいですか。
-  * はい、... + noun + じゃなく + てもいい。
+- ... + noun + じゃなくても + いいですか。
+  * はい、... + noun + じゃなくても + いい。
   * いいえ、... + noun + じゃなければ + いけない。
 - このドアはどうやってかぎをかけますか。
   * このドアはオートロックです。かぎをかけなくてもいいです。
@@ -3143,7 +3144,7 @@ ____
 ### polite way of asking
 
 - conjugations
-  * noun / Na / A / V + でしょうか。
+  * noun/Na/A/V + でしょうか。
 - 今何時でしょうか。
   * 6時半です。
 - 日本留学試験の願書(がんしょ)はいつからもらえるでしょうか。
@@ -3292,8 +3293,8 @@ ____
 ### to express opinion, conclusion, or guess based on objective situations, grounds, or information from other people
 
 - conjugations
-  * noun / Na / Aい / Vる + らしい
-  * noun + だった / Na + だった / Aかった / Vた + らしい
+  * noun/Na/Aい/Vる + らしい
+  * nounだった / Naだった / Aかった / Vた + らしい
 - らしい is an adjective
 - the basis can be
   * objective situations or grounds observed by the speaker
