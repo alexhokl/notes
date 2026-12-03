@@ -1826,7 +1826,7 @@ ____
 
 ### to express will or intention
 
-- [Conjugations](./conjugations.md)
+- [conjugations](./conjugations.md)
 - [Volitional form 〜よう](./verbs.md#volitional-form-%E3%80%9C%E3%82%88%E3%81%86)
 - 今晩は授業がないから、どこかへ食べに行こうか。
   * いいね。スーパーの隣の店にしようか。
