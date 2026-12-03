@@ -556,7 +556,7 @@ ____
 
 ### entering
 
-- location/event + に + Vる
+- location/event + に + V
 - お風呂に入る
 - バスに乗る
 - 教室に入る
@@ -569,7 +569,7 @@ ____
 
 ### leaving
 
-- location + を + Vる
+- location + を + V
 - うちを出る
 - 教室を出る
 - 電車を降りる
@@ -1047,8 +1047,7 @@ ____
 
 ### subordinate clauses (従属節)
 
-- ... + Vる
-- ... + Vた
+- ... + V
 - ... + A
 - ... + Naだ
 - ... + nounだ
@@ -1496,7 +1495,7 @@ ____
 
 ### only
 
-- noun + だけ + Vる/Vた
+- noun + だけ + V
 - noun + だけ + です。
 - あの大学の試験は日本語だけです。
 - あなたの会社に日本人は大勢いますか。
@@ -1723,11 +1722,11 @@ ____
 
 ### something / someone / somewhere
 
-- 何か + Aい/Vたい/Vる + 物/こと
+- 何か + Aい/Vたい/V + 物/こと
 - 何か + Naな + 物/こと
-- 誰か + Aい/Vたい/Vる + 人
+- 誰か + Aい/Vたい/V + 人
 - 誰か + Naな + 人
-- どこか + Aい/Vたい/Vる + 所
+- どこか + Aい/Vたい/V + 所
 - どこか + Naな + 所
 - 何か冷たい物を飲みたいです。
 - 何か相談したいことがあるときは、電話をかけてください。
@@ -1986,7 +1985,7 @@ ____
 
 ### convert verb to noun
 
-- Vる + の
+- V + の
 - in most cases, こと can be used in-place of の
 - 友達と話をするのは楽しいです。
   * ⭕️友達と話をすることは楽しいです。
@@ -2891,7 +2890,7 @@ ____
     + だ can be dropped if the adjective is present and affirmative
   * Naだった + (の/ん) + なら
   * Aい/Aかった + (の/ん) + なら
-  * Vる/Vた + (の/ん) + なら
+  * V + (の/ん) + なら
   * use of の/ん usually gives a sense of
     + "if you say so"
     + "if that is the actual situation"
@@ -3399,7 +3398,7 @@ ____
 ### doing something for the first time or last time
 
 - noun + は + noun + が + 初めて/最初/最後 + だ。
-- Vる + のは + noun + が + 初めて/最初/最後 + だ。
+- V + のは + noun + が + 初めて/最初/最後 + だ。
 - 海外旅行をするのは今度が初めてです。
 - 懐石(かいせき)料理を食べたのは今日が初めてです。
 - あの選手がオリンピックに出るのは今度が最後でしょう。
