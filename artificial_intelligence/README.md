@@ -84,6 +84,12 @@ ____
 - [AI Studio spend](https://aistudio.google.com/spend)
 - [Settings page](https://gemini.google.com/saved-info)
 - [published links](https://gemini.google.com/sharing)
+- [google-gemini/proxy-to-gemini
+  quickstart](https://github.com/google-gemini/proxy-to-gemini/blob/main/docs/quickstart.md)
+  * a Docker proxy exposing Gemini models through OpenAI-compatible
+    (`/v1/chat/completions`, `/v1/embeddings`) and Ollama-compatible APIs
+  * deprecated for the OpenAI case as Gemini API now supports OpenAI
+    compatibility natively; still useful for Ollama-only tools
 
 ### GitHub Copilot
 
