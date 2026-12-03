@@ -290,10 +290,10 @@ ____
 - noun + は + Na + です。
   * 大阪はにぎやかです。
 
-- noun + は + adjective + ですか、 + opposite adjective + ですか。
+- noun + は + Aい/Na + ですか、 + Aい/Na (opposite) + ですか。
   * 大阪はにぎやかですか、静かですか。
 
-- この/その/あの + noun + は + adjective + です。
+- この/その/あの + noun + は + Aい/Na + です。
   * この辞書は重いです。
 - この/その/あの + noun + は + noun + です。
   * この辞書は英語の辞書です。
@@ -324,7 +324,7 @@ ____
   * A: この辞書は田中さんのです。
     B: そうですか。
 
-- A: noun + は + adjective + です。
+- A: noun + は + Aい/Na + です。
   B: そうですか。
   * A: この辞書は重いです。
     B: そうですか。
@@ -356,10 +356,10 @@ ____
 
 ### and
 
-- A + と + B
+- noun1 + と + noun2
   * 筆箱の中に鉛筆と消しゴムがあります。
 
-- A + や + B + など
+- noun1 + や + noun2 + など
   * 居間にテレビやソファーなどがあります。
   * 池の中に魚や亀などがいます。
   * など can be skipped
@@ -441,7 +441,8 @@ ____
 
 ### not very
 
-- あまり + adjective in negative form
+- あまり + Aくない
+- あまり + Na + ではない/じゃない
   * このカレーはあまり美味しくないです。
   * 私の部屋はあまり綺麗じゃないです。
 
@@ -519,7 +520,7 @@ ____
 
 ### transitive verbs
 
-- (subject) + (は) + object + を + transitive verb
+- (subject) + (は) + object + を + R- + ます (transitive verb)
   * ご飯を食べます
   * テレビを見ます
   * お皿を洗います
@@ -534,13 +535,13 @@ ____
 
 ### intransitive verbs
 
-- anything + intransitive verb
+- anything + R- + ます (intransitive verb)
   * 六時に起きます
   * 十一時に寝ます
 
 ### directional intransitive verbs
 
-- location + へ + directional intransitive verb
+- location + へ + V (directional intransitive verb)
   * 学校へ行きます。
   * うちへ帰ります。
   * うちへ来ます。
@@ -555,7 +556,7 @@ ____
 
 ### entering
 
-- location/event + に + verb
+- location/event + に + Vる
 - お風呂に入る
 - バスに乗る
 - 教室に入る
@@ -568,7 +569,7 @@ ____
 
 ### leaving
 
-- location + を + verb
+- location + を + Vる
 - うちを出る
 - 教室を出る
 - 電車を降りる
@@ -620,17 +621,17 @@ ____
 
 ### negative answers with は
 
-- A: thing + を + verb + か。
+- A: thing + を + R- + ますか。
   B: いいえ、thing + は + R- + ません。
   * A: お茶を飲みますか。
     B: いいえ、お茶は飲みません。コーヒーを飲みます。
 
-- A: location + に + verb + か。
+- A: location + に + V + か。
   B: いいえ、location + には + R- + ません。
   * A: 貴方は毎朝バスに乗りますか。
     B: いいえ、バスには乗りません。電車に乗ります。
 
-- A: location + へ + verb + か。
+- A: location + へ + V + か。
   B: いいえ、location + へは + R- + ません。
   * A: 田中さんは毎晩学校へ行きますか。
     B: いいえ、学校へは行きません。図書館へ行きます。
@@ -646,7 +647,7 @@ ____
 
 ### anything
 
-- A: thing + か + verb + か。
+- A: question word + か + R- + ますか。
   B: はい、...
   B: いいえ、...
   * A: 貴方はお風呂の後で何かしますか。
@@ -695,9 +696,9 @@ ____
 
 ### anywhere
 
-- A: location + かへ + verb + か。
+- A: どこ + か + へ + R- + ますか。
   B: はい、...
-  B: いいえ、location + へも + negative verb
+  B: いいえ、どこ + へも + R- + ません
   * A: どこかへ行きますか。
     B: はい、図書館へ行きます。
     B: いいえ、どこへも行きません。
@@ -740,7 +741,7 @@ ____
 
 ### move to do something
 
-- location + へ + R- + に + directional intransitive verb
+- location + へ + R- + に + V (directional intransitive verb)
   * see [stem form](./verbs.md#stem-form)
   * に in the above examples marks the aim of action of the movement verb
   * 私は明日新宿へ靴を買いに行きます。
@@ -780,8 +781,8 @@ ____
 
 ### give to (from giver's perspective)
 
-- A + は + B + に + thing + を + あげる。 (giving to out-group; neither the
-  speaker, the listener, nor anyone related to the speaker)
+- person1 + は + person2 + に + thing + を + あげる。 (giving to out-group;
+  neither the speaker, the listener, nor anyone related to the speaker)
   * 小林さんはアンナさんに花をあげました。
 - it is generally assumed that receiver is happy about what is being given
   * otherwise
@@ -791,8 +792,8 @@ ____
 
 ### receiving
 
-- A + は + B + から/に + thing + を + 貰う。
-  * アンナさんは小林さんから花を貰いました。
+- person1 + は + person2 + から/に + thing + を + もらう。
+  * アンナさんは小林さんから花をまらいました。
 - から should be used when the giver is a non-human (an organisation for
   instance)
 - it is generally assumed that receiver is happy about what is being given
@@ -802,7 +803,7 @@ ____
 
 ### give to (from receiver's perspective)
 
-- A + は + B + に + thing + を + くれる。
+- person1 + は + person2 + に + thing + を + くれる。
   * 小林さんはアンナさんに花をあげました。
   * 小林さんは私に花をくれました。(あげる cannot be used)
   * 木村さんは私の妹にケーキをくれました。(あげる cannot be used)
@@ -964,14 +965,14 @@ ____
 
 ### like most
 
-- a kind of things + の中で + 何が一番 + adjective + ですか。
+- a kind of things + の中で + 何が一番 + Aい/Na + ですか。
   * noun + が + 一番いいです。
 - あなたは果物の中で何が一番好きですか。
   * りんごが一番好きです。
 
 ### movement verbs
 
-- location + を + movement verb
+- location + を + V (movement verb)
   * 鳥は空を飛ぶ。
   * 鳥が空を飛んでいる。
   * 魚は水の中を泳ぐ。
@@ -1031,17 +1032,14 @@ ____
 ### decorating a verb
 
 - conversion to adverb
-  * A
-    + replace い with く
-      + 早く
-  * Na
-    + add に
-      + 静かに
-  * noun
-    + add に
-      + 大学生に
+  * AくV
+    + 早く
+  * Naに
+    + 静かに
+  * nounに
+    + 大学生に
 
-- adverb + verb
+- adverb + V
   * ご飯を楽しく作る
   * 静かに勉強する
   * 医者になる
@@ -1269,7 +1267,7 @@ ____
 
 ### to show kindness by using intransitive verb for a kind act
 
-- thing + が + intransitive verb
+- thing + が + V (intransitive verb)
   * あなた、お茶が入りましたよ。
     + instead of あなた、お茶を入れましたよ。
   * 蓋が開いたよ。
@@ -1340,7 +1338,7 @@ ____
 ### I want to do
 
 - [たい](./verbs.md#%E3%81%9F%E3%81%84)
-- V + たい
+- R- + たい
   * 私は辞書を買いたいです。
   * 私はビールが飲みたいです。
   * ヤンソン、冬休みはどこへ行きたいですか。
@@ -1372,10 +1370,7 @@ ____
 ### explanatory sentence
 
 - conjugations
-  * Vる + のです/んです
-  * A + のです/んです
-  * Na + な + のです/んです
-  * noun + の + です/んです
+  * nounな/Naな/A/V + のです/んです
 - [のだ](./grammar.md#%E3%81%AE%E3%81%A0)
 - 昨日、家にいませんでしたね。どこへ行ったのですか。
   * 保証人のうちへ行ったのです。
@@ -1412,8 +1407,8 @@ ____
 
 ### invitation
 
-- V + ませんか。
-  * V + ましょう。
+- R- + ませんか。
+  * R- + ましょう。
   * ... + ちょっと都合が悪いのですが、 + ...
 - the question has a 一緒に feeling in this use case
 - the answer requires a variant of はい or いいえ
@@ -1429,9 +1424,7 @@ ____
 
 ### の to reference an understood noun from the context
 
-- ... + noun + のは
-- ... + noun+ のを
-- ... + noun+ のが
+- ... + Naな/V/A + の + は/を/が
 - 新宿へ行くバスはどれですか。
   * 新宿へ行くのはあれです。
 - どんな傘を買いましたか。
@@ -1459,7 +1452,7 @@ ____
 
 ### an action for a purpose or a person
 
-- noun (person/purpose) + の + ために + verb
+- noun (person/purpose) + の + ために + V
 - ために means for and it is a conjunction
 - for the benefit (or non-negative)
 - 日本語がわからない人のために、英語で話します。
@@ -1487,9 +1480,9 @@ ____
 
 ### no?
 
-- ... + は + ... + V + ませんか。
-  * ええ、+ ... + V + ません。
-  * いいえ、+ ... + V + ます。
+- ... + は + ... + R- + ませんか。
+  * ええ、+ ... + R- + ません。
+  * いいえ、+ ... + R- + ます。
 - the one who asks the question expects a negative answer
 - このクラスにマレーシアの学生はいませんか。
   * ええ、いません。
@@ -1503,7 +1496,7 @@ ____
 
 ### only
 
-- noun + だけ + non-negative verb
+- noun + だけ + Vる/Vた
 - noun + だけ + です。
 - あの大学の試験は日本語だけです。
 - あなたの会社に日本人は大勢いますか。
@@ -1527,7 +1520,7 @@ ____
 
 ### thing
 
-- noun + の + こと + を + verb
+- noun + の + こと + を + V
 - 田中さんは海子さんからパーティーのことを聞きました。
 - 作文の授業で国のことを書きました。
 - 田中さんにパーティーのことを聞きました。
@@ -1653,7 +1646,7 @@ ____
 
 ### gaining an ability or situation/permission allows to do something
 
-- Vられる + ようになる
+- Vれる + ようになる
 - Vる (which has potential meaning) + ようになる
   * できる
   * 分かる
@@ -1683,7 +1676,7 @@ ____
 
 ### losing an ability or situation/permission allows to do something
 
-- Vられなく + なる
+- Vれなく + なる
 - 風邪を引きました。それで旅行に行けなくなりました。
 - 狭い家に引っ越ししましたから、大きい家具が置けなくなりました。
 - お酒を飲めなくなりました。
@@ -1730,10 +1723,12 @@ ____
 
 ### something / someone / somewhere
 
-- 何か + adjective + 物
-- 何か + adjective + こと
-- 誰か + adjective + 人
-- どこか + adjective + 所
+- 何か + Aい/Vたい/Vる + 物/こと
+- 何か + Na + な + 物/こと
+- 誰か + Aい/Vたい/Vる + 人
+- 誰か + Na + な + 人
+- どこか + Aい/Vたい/Vる + 所
+- どこか + Na + な + 所
 - 何か冷たい物を飲みたいです。
 - 何か相談したいことがあるときは、電話をかけてください。
 - 誰かタイ語のできる人を教えてください。
@@ -1898,7 +1893,7 @@ ____
 
 - [かも知れない](./grammar.md#%E3%81%8B%E3%82%82%E7%9F%A5%E3%82%8C%E3%81%AA%E3%81%84)
 - conjugations
-  * noun/Na/A/Vる + かもしれない
+  * noun/Na/A/V + かもしれない
 - 先生も海子さんの結婚式に出られるかもしれません。
 - 上田さんは7時半の電車に間に合わなかったかもしれません。7時15分に家を出たそう
   ですから。
@@ -1912,8 +1907,8 @@ ____
 
 ### and then
 
-- Vて + verb
-- Vないで + verb
+- Vて + V
+- Vない + で + V
 - 海子さんは電気を消して寝ますか。
   * いいえ、私は電気を消さないで寝ます。
 - これは醤油をつけて食べるんですか。
@@ -2256,7 +2251,7 @@ ____
 - conjugations
   * noun + ではなさそうだ
   * Na + ではなさそうだ
-  * Aくなさそうだ
+  * Aく + なさそうだ
   * R- + そうもない
 - 雨はやみそうもありません。
 - このケーキはおいしくなさそうです。
@@ -2271,7 +2266,7 @@ ____
 - そう is a な-adjective
 - ... + そうだ + から + ...
 - ... + そうな + noun + ...
-- ... + そうに + verb + ...
+- ... + そうに + V + ...
 - 雨が降りそうだから、傘を持っていきます。
 - おいしそうなケーキですね。いただきます。
 - 田中さんはおいしそうにビールを飲んでいます。
@@ -2281,8 +2276,8 @@ ____
 
 ### which of the two?
 
-- A + と + B + と/は/で/では + どちら + が + A/Na + か。
-  * A/B + の方が + A/Na + だ。
+- noun1 + と + noun2 + と/は/で/では + どちら + が + A/Na + か。
+  * noun1/noun2 + の方が + A/Na + だ。
 - あなたの国と日本とどちらが寒いですか。
   * 日本の方(ほう)が寒いです。
 - 発音(はつおん)はフランス語と英語とどちらがやさしいと思いますか。
@@ -2294,10 +2289,10 @@ ____
 
 ### than
 
-- A + は + B + より + positive-form adjective (that is, no Naではない/Aくない)
-- context + は + A + と + B + と + どちら + が + positive adjective
-  * context + は + B + より + A + の方が + positive adjective
-  * context + は + A + の方が + B + より + positive adjective
+- noun1 + は + noun2 + より + Aい/Na (not Aくない / Na + ではない)
+- context + は + noun1 + と + noun2 + と + どちら + が + Aい/Na
+  * context + は + noun2 + より + noun1 + の方が + Aい/Na
+  * context + は + noun1 + の方が + noun2 + より + Aい/Na
 - あなたは肉と魚とどちらが好きですか。
   * 私は(魚より)肉の方が好きです。
 - インドネシアは日本より暑いです。
@@ -2513,7 +2508,7 @@ ____
 
 ### no matter what kind of
 
-- ... + どんな + noun + でも + verb
+- ... + どんな + noun + でも + V
 - note that the meaning of the verb has to be positive
 - it replaces を or が
 - あの人はどんなスポーツでもできます。
@@ -2596,7 +2591,7 @@ ____
 
 ### impressive or unexpectedly large amount
 
-- counter + も + verb
+- counter + も + V
 - パーティーには人が500人も来ました。
 - 私は今週2回も遅刻してしまいました。
 - 私は靴を2足(あし)しか持っていませんが、姉(あね)は20足も持っています。
@@ -2657,7 +2652,7 @@ ____
       + はずだ
       + ところだ
       + Vた
-      + Vていた
+      + Vて + いた
     + when past tense is used in results
       + the usage cannot be replaced by たら
   * introductory utterance
@@ -2982,9 +2977,9 @@ ____
 ### doing something for someone
 
 - [give to (from giver's perspective)](#give-to-from-givers-perspective)
-- doer + は + receiver + に + object + を + Vてあげる
-- doer + は + receiver + の + object + を + Vてあげる
-- doer + は + receiver + を + Vてあげる
+- doer + は + receiver + に + object + を + Vて + あげる
+- doer + は + receiver + の + object + を + Vて + あげる
+- doer + は + receiver + を + Vて + あげる
 - if the verb is sentient, を should be used instead of に
 - 私は山田さんに中国語を教えてあげます。
 - 私は友達に恋人の写真を見せてあげました。
@@ -3001,9 +2996,9 @@ ____
 ### someone doing something for the speaker's in-group
 
 - [give to (from receiver's perspective)](#give-to-from-receivers-perspective)
-- doer + は + speaker's in-group + に + object + を + Vてくれる
-- doer + は + speaker's in-group の + object + を + Vてくれる
-- doer + は + speaker's in-group + を + Vてくれる
+- doer + は + speaker's in-group + に + object + を + Vて + くれる
+- doer + は + speaker's in-group の + object + を + Vて + くれる
+- doer + は + speaker's in-group + を + Vて + くれる
 - if the verb is sentient, を should be used instead of に
 - usually doer is willingly or proactively offer the work
 - focuses on kindness and the act of giving from the doer
@@ -3025,8 +3020,8 @@ ____
 ### someone got some service from someone else
 
 - [receiving](#receiving)
-- receiver + は + doer + に/から + object + を + Vてもらう
-- receiver + は + doer + に/から + Vてもらう
+- receiver + は + doer + に/から + object + を + Vて + もらう
+- receiver + は + doer + に/から + Vて + もらう
 - usually at the receiver's request
 - focuses on receiver's experience and the benefit received
 - if doer is an organisation, から is used instead of に
@@ -3109,7 +3104,7 @@ ____
 ### when (for unexpected and surprise in the past)
 
 - [たら](./particles.md#%E3%81%9F%E3%82%89)
-- ... + たら、 + ... + た。
+- ... + Vたら、 + ... + Vた。
 - 宝(たから)くじを買ったら、当(あ)たりました。
 - 久(ひさ)しぶりにテニスをしたら、体(からだ)が痛くなりました。
 - 目が覚(さ)めたら、もうお昼(ひる)でした。
@@ -3172,8 +3167,8 @@ ____
 
 ### simple passive voice (sentient subject)
 
-- B は + A + に + Vられる
-- B は + A + に + object + Vられる
+- person2 は + person1 + に + Vられる
+- person2 は + person1 + に + object + Vられる
 - from transitive verb
 - 私はその犬に追(お)いかけられました。
 - 私は先生にしかられました。
@@ -3189,8 +3184,8 @@ ____
 
 ### simple passive voice involving a quote
 
-- A + は + B + に + 「...」 + と + V
-  * -> B は + A + に + 「...」 + と + Vられる
+- person1 + は + person2 + に + 「...」 + と + V
+  * -> person2 は + person1 + に + 「...」 + と + Vられる
 - from transitive verb
 - 田中さんは佐藤さんに「仕事を手伝ってください。」と頼(たの)みました。
   * 佐藤さんは田中さんに「仕事を手伝ってください。」と頼まれました。
@@ -3201,8 +3196,8 @@ ____
 
 ### things belong to sentient subject being affected
 
-- A + は + B + の + things belong to B + を + V
-  * -> B は + A + に + things belong to B + を + Vられる
+- person1 + は + person2 + の + things belong to person2 + を + V
+  * -> person2 は + person1 + に + things belong to person2 + を + Vられる
 - from transitive verb
 - その犬は郵便屋(ゆうびんや)さんの手をかみました。
   * 郵便屋さんはその犬に手をかまれました。
@@ -3221,14 +3216,14 @@ ____
 ### sentient subject being adversely affected where the action does not meant to do harm
 
 - from intransitive verb
-  * (A + は +) B + に + Vられて、...
+  * (person1 + は +) noun2 + に + Vられて、...
   * (私は)今朝は突然雨に降られて、困りました。
   * (私は)好きな女の子にほかの人と結婚されて、落ち込んでいます。
   * 試験の前の日、(私は)友達に来(こ)られて、勉強できませんでした。
   * 山田さんは去年妻に死なれて、悲(かな)しかったです。
   * (私は)友達に家に一週間もいられて、困りました。
 - from transitive verb
-  * (A + は +) B + に + object + を + Vられて、...
+  * (person1 + は +) person2 + に + object + を + Vられて、...
   * (私は)隣の人にピアノを弾かれて、うるさくて勉強できません。
   * (私は)ゆうべ弟にテレビゲームをされて、寝られませんでした。
   * (私は)隣の人にたばこを吸われて、気分が悪くなりました。
@@ -3240,15 +3235,15 @@ ____
 ### objective statement with non-sentient subject
 
 - to state public or social matters objectively
-- B + は + A + を + V (transitive verb)
-  -> A + が + Vられる (passive verb) when B is unstated, unknown or general
+- noun2 + は + noun1 + を + V (transitive verb)
+  -> noun1 + が + Vられる (passive verb) when noun2 is unstated, unknown or general
   * 2024年にパリでオリンピック大会が開かれました。
   * 地方(ちほう)ではいろいろな伝統(でんとう)行事(ぎょうじ)が行(おこな)われています。
   * 三百年ぐらい前にこの神社が建てられました。
   * 中国の工場で日本の電子機器が組(く)み立(た)てられています。
   * 毎年三月に卒業式(そつぎょうしき)が行(おこな)われます。
-- B + は + A + を + V (transitive verb)
-  -> A + は + B + に + Vられる (passive verb) when B is a person or a group of
+- noun2 + は + noun1 + を + V (transitive verb)
+  -> noun1 + は + noun2 + に + Vられる (passive verb) when noun2 is a person or a group of
      people doing an ordinary action
   * 日本の若い人たちはその歌を歌っています。
     + その歌は日本の若い人たちに歌われています。
@@ -3256,15 +3251,15 @@ ____
     + 国の古い文化は国民に大切にされています。
   * 外国人は京都の金閣寺をよく知っています。
     + 京都の金閣寺は外国人によく知られています。
-- B + は + A + を + V (transitive verb)
-  -> A + は + B + によって + Vられる (passive verb) when V is a verb of
+- noun2 + は + noun1 + を + V (transitive verb)
+  -> noun1 + は + noun2 + によって + Vられる (passive verb) when V is a verb of
      creating, establishing, discovering or introducing
   * 夏目漱石は「坊ちゃん」を書きました。
     + 「坊ちゃん」は夏目漱石によって書かれました。
   * オランダ人は江戸時代に西洋の文化を日本に伝えました。
     + 江戸時代に西洋の文化がオランダ人によって日本に伝えられました。
-- B + は + A + を + V (transitive verb)
-  -> A + は + B + から + Vられる (passive verb) when B is an organisation or
+- noun2 + は + noun1 + を + V (transitive verb)
+  -> noun1 + は + noun2 + から + Vられる (passive verb) when noun2 is an organisation or
      the source of an announcement or notice
   * トヨタは新型車を発売しました。
     + トヨタから新型車が発売(はつばい)されました。
@@ -3329,8 +3324,8 @@ ____
 ### someone compels another to do something
 
 - [conjugations](./conjugations.md)
-- A + は + B + を + Vさせる (transitive or intransitive based verbs)
-- A + は + B + に + object + を + Vさせる (transitive based verbs)
+- person1 + は + person2 + を + Vさせる (transitive or intransitive based verbs)
+- person1 + は + person2 + に + object + を + Vさせる (transitive based verbs)
 - に is used only when を has been used and it does not depend on the meaning
 - 先生は山田君を廊下(ろうか)に立たせました。
 - 父は弟を学校へ行かせました。
@@ -3348,8 +3343,8 @@ ____
 ### someone grants permission or favors to another to do something
 
 - [conjugations](./conjugations.md)
-- A + は + B + を + Vさせる (transitive or intransitive based verbs)
-- A + は + B + に + object + を + Vさせる (transitive based verbs)
+- person1 + は + person2 + を + Vさせる (transitive or intransitive based verbs)
+- person1 + は + person2 + に + object + を + Vさせる (transitive based verbs)
 - に is used only when を has been used and it does not depend on the meaning
 - 店長は私を三時に帰らせました。
 - 父は兄を香港へ留学させました。
@@ -3365,8 +3360,8 @@ ____
 ### someone's actions or circumstances triggers emotional responses in others
 
 - [conjugations](./conjugations.md)
-- A + は + B + を + Vさせる (transitive or intransitive based verbs)
-- A + は + B + に + object + を + Vさせる (transitive based verbs)
+- person1 + は + person2 + を + Vさせる (transitive or intransitive based verbs)
+- person1 + は + person2 + に + object + を + Vさせる (transitive based verbs)
 - に is used only when を has been used and it does not depend on the meaning
 - 弟は病気をして、両親を心配させました。
 - 李君はタバコを吸って、先生を怒(おこ)らせてしまいました。
@@ -3375,7 +3370,7 @@ ____
 ### to be made to do something by someone (in a negative sense)
 
 - [conjugations](./conjugations.md)
-- B + は/が + A + に + Vさせられる / Vされる (shortened form)
+- person2 + は/が + person1 + に + Vさせられる / Vされる (shortened form)
   * shortened form Vされる applies only to 五段動詞 and does not apply to those
     ending in す, 変格動詞(する and 来る) or 一段動詞
 - 私たちは先生に日本語で手紙を書かされました。
@@ -3392,8 +3387,8 @@ ____
 
 ### changing one state to another
 
-- A + を + B + に + Vる / Vて
-  * changes from state A to state B
+- noun1 + を + noun2 + に + transitive V
+  * changes from state noun1 to state noun2
 - これは日本の小説を英語に訳(やく)したものです。
 - 次の動詞を適当(てきとう)な形(かたち)に変えなさい。
 - この文を受身(うけみ)の文に言い換えなさい。

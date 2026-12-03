@@ -2,6 +2,22 @@
   * noun
   * 学生
   * 本
+- nounだ
+  * plain non-past affirmative form of a noun predicate
+  * 学生だ
+  * 本だ
+- nounだった
+  * plain past affirmative form of a noun predicate
+  * 学生だった
+  * 本だった
+- nounでない
+  * plain negative form of a noun predicate
+  * 学生でない
+  * 本でない
+- nounな
+  * noun followed by な (before の, ので, のに)
+  * 学生な
+  * 本な
 - NP
   * noun phrase
 - Na
@@ -9,6 +25,31 @@
   * 綺麗
   * 静か
   * 元気
+- Naな
+  * attributive form of a な-adjective (before a noun or の)
+  * 綺麗な
+  * 静かな
+  * 元気な
+- Naに
+  * adverbial form of a な-adjective
+  * 綺麗に
+  * 静かに
+  * 元気に
+- Naだ
+  * plain non-past affirmative form of a な-adjective
+  * 綺麗だ
+  * 静かだ
+  * 元気だ
+- Naだった
+  * plain past affirmative form of a な-adjective
+  * 綺麗だった
+  * 静かだった
+  * 元気だった
+- Naでない
+  * plain negative form of a な-adjective
+  * 綺麗でない
+  * 静かでない
+  * 元気でない
 - A
   * plain form of an い-adjective
   * 暑い
@@ -149,6 +190,13 @@
   * 見なければ
   * 来なければ
   * しなければ
+- Vなきゃ
+  * casual contraction of the negative ば-form of a verb (Vなければ)
+  * 書かなきゃ
+  * 読まなきゃ
+  * 見なきゃ
+  * 来なきゃ
+  * しなきゃ
 - Vて
   * て-form of a verb
   * 書いて
@@ -156,6 +204,13 @@
   * 見て
   * 来て
   * して
+- Vちゃう
+  * casual contraction of Vて + しまう (じゃう after a で-ending て-form)
+  * 書いちゃう
+  * 読んじゃう
+  * 見ちゃう
+  * 来ちゃう
+  * しちゃう
 - Vても
   * ても-form of a verb
   * 書いても
@@ -184,6 +239,13 @@
   * 見られる
   * 来られる
   * できる
+- Vれなく
+  * く-form of the negative potential form of a verb
+  * 書けなく
+  * 読めなく
+  * 見られなく
+  * 来られなく
+  * できなく
 - Vられる
   * passive form of a verb
   * 書かれる
