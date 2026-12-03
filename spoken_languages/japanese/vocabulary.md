@@ -1961,6 +1961,7 @@ ____
 
 - 当たる (あたる) - to be hit; to strike
 - かまう - to mind; to care about; to look after; aka 構う
+- 凍る (こおる) - to freeze; to become frozen; to freeze over
 - 対する (たいする) - to face (each other); to be facing; regarding; towards
 - 黙る (だまる) - to be silent; to say nothing
 - 捕まる (つかまる) - to be caught; to be arrested; to hold on to; to grasp; to find
