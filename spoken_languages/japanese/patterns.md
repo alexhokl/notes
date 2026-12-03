@@ -1371,10 +1371,11 @@ ____
 
 ### explanatory sentence
 
-- Vる + のです/んです
-- A + のです/んです
-- Na + な + のです/んです
-- noun + の + です/んです
+- conjugations
+  * Vる + のです/んです
+  * A + のです/んです
+  * Na + な + のです/んです
+  * noun + の + です/んです
 - [のだ](./grammar.md#%E3%81%AE%E3%81%A0)
 - 昨日、家にいませんでしたね。どこへ行ったのですか。
   * 保証人のうちへ行ったのです。
@@ -1608,10 +1609,11 @@ ____
 
 ### whether or not
 
-- noun + かどうか + ...
-- Na + かどうか + ...
-- A + かどうか + ...
-- Vる + かどうか + ...
+- conjugations
+  * noun + かどうか + ...
+  * Na + かどうか + ...
+  * A + かどうか + ...
+  * Vる + かどうか + ...
 - この牛乳は日本産ですか。
   * 日本産かどうか、店員に聞きましょう。
 - その仕事は今日中に完成できますか。
@@ -1866,9 +1868,10 @@ ____
 
 ### to express speaker's expectation
 
-- A + と思う
-- Na + と思う
-- Vる + と思う
+- conjugations
+  * A + と思う
+  * Na + と思う
+  * Vる + と思う
 
 ### apparently / they say that
 
@@ -1894,7 +1897,8 @@ ____
 ### may or might
 
 - [かも知れない](./grammar.md#%E3%81%8B%E3%82%82%E7%9F%A5%E3%82%8C%E3%81%AA%E3%81%84)
-- noun/Na/A/Vる + かもしれない
+- conjugations
+  * noun/Na/A/Vる + かもしれない
 - 先生も海子さんの結婚式に出られるかもしれません。
 - 上田さんは7時半の電車に間に合わなかったかもしれません。7時15分に家を出たそう
   ですから。
@@ -1959,10 +1963,11 @@ ____
 ### time during an action
 
 - [時 (とき)](./grammar.md#%E6%99%82-%E3%81%A8%E3%81%8D)
-- Vて + いるとき
-- noun + のとき
-- Na + なとき
-- A + とき
+- conjugations
+  * Vて + いるとき
+  * noun + のとき
+  * Na + なとき
+  * A + とき
 - 昨日私が勉強しているとき、友達が遊びに来ました。
 - 数学が分からないとき、いつも兄に聞きます。
 - 母は若いとき、水泳の選手でした。
@@ -2158,9 +2163,10 @@ ____
 ### stressing part of a sentence
 
 - part to be stressed + のは + ... + です。
-- V + のは + ... + です。
-- Aい + のは + ... + です。
-- Naな + のは + ... + です。
+- conjugations
+  * V + のは + ... + です。
+  * Aい + のは + ... + です。
+  * Naな + のは + ... + です。
 - 陳さんが住んでいるのはあのアパートです。
 - あのアパートに住んでいるのは陳さんです。
 - 私が日本へ来たのは3月です。
@@ -2190,10 +2196,11 @@ ____
 ### since (without stressing the reason)
 
 - [ので](./particles.md#%E3%81%AE%E3%81%A7)
-- noun + な + ので
-- Na + な + ので
-- A + ので
-- V + ので
+- conjugations
+  * noun + な + ので
+  * Na + な + ので
+  * A + ので
+  * V + ので
 - 昨日は雨が降っていたので、一日中うちにいました。
 - 図書館は静かなので、私はいつも図書館で勉強します。
 - 今日は日曜日なので、学校は休みです。
@@ -2226,7 +2233,8 @@ ____
 
 - [い-adjective and そう](./adjectives.md#%E3%81%9D%E3%81%86)
 - [な-adjective and そう](./adjectives.md#%E3%81%9D%E3%81%86-1)
-- Na/A-/R- + そうだ
+- conjugations
+  * Na/A-/R- + そうだ
 - notice that the conjugation is different from [apparently / they say
   that](#apparently--they-say-that)
 - note that it cannot be used with nouns
@@ -2245,10 +2253,11 @@ ____
 
 ### does not seem like
 
-- noun + ではなさそうだ
-- Na + ではなさそうだ
-- Aくなさそうだ
-- R- + そうもない
+- conjugations
+  * noun + ではなさそうだ
+  * Na + ではなさそうだ
+  * Aくなさそうだ
+  * R- + そうもない
 - 雨はやみそうもありません。
 - このケーキはおいしくなさそうです。
 - あの人は元気ではなさそうです。
@@ -2398,14 +2407,15 @@ ____
 - it does not have to be a fact, it can be an opinion
 - this cannot be used to express speaker's intention such as commands or requests
   * たら should be used instead
-- nounだ + と + ...
-- nounでない + と + ... (not ではない)
-- Naだ + と + ...
-- Naでない + と + ...
-- A + と + ...
-- Aくない + と + ...
-- Vる + と + ...
-- Vない + と + ...
+- conjugations
+  * nounだ + と + ...
+  * nounでない + と + ... (not ではない)
+  * Naだ + と + ...
+  * Naでない + と + ...
+  * A + と + ...
+  * Aくない + と + ...
+  * Vる + と + ...
+  * Vない + と + ...
 - past tense cannot be used before と since this pattern is describing a natural consequence which always happens
 - どうやってラジオの音(おと)を大きくしますか。
   * このつまみを右へ回(まわ)すと、音が大きくなります。
@@ -2461,14 +2471,15 @@ ____
 ### even if
 
 - condition + ても、 + ...
-- nounでも、 + ...
-- nounでなくても、 + ... (not ではなくても)
-- Naでも、 + ...
-- Naでなくても、 + ... (not ではなくても)
-- Aくても、 + ...
-- Aくなくても、 + ...
-- Vても、 + ...
-- Vなくても、 + ...
+- conjugations
+  * nounでも、 + ...
+  * nounでなくても、 + ... (not ではなくても)
+  * Naでも、 + ...
+  * Naでなくても、 + ... (not ではなくても)
+  * Aくても、 + ...
+  * Aくなくても、 + ...
+  * Vても、 + ...
+  * Vなくても、 + ...
 - it is not the same as のに
   * as ても is more factual and does not have the nuance of "unexpectedness"
 - facts or expectation or action can be used
@@ -2559,10 +2570,11 @@ ____
 
 ### too much
 
-- noun + 過ぎる
-- Na + 過ぎる
-- A- + 過ぎる
-- R- + 過ぎる
+- conjugations
+  * noun + 過ぎる
+  * Na + 過ぎる
+  * A- + 過ぎる
+  * R- + 過ぎる
 - 泣(な)いているんですか。
   * いいえ、笑(わら)い過ぎたので、涙(なみだ)が出たんです。
 - 気分が悪いんですか。
@@ -3037,10 +3049,11 @@ ____
 
 ### cause and its natural result
 
-- Vて / Aくて / Na + で / noun + で + expression
-  * where expression is either
-    + a natural emotion expression
-    + an outcome or course of events
+- conjugations
+  * Vて / Aくて / Na + で / noun + で + expression
+    + where expression is either
+      + a natural emotion expression
+      + an outcome or course of events
     + a natural consequence
 - 遅(おそ)くなってすみません。
 - 昨日ビールを飲み過ぎて今日は気分が悪いです。
@@ -3134,7 +3147,8 @@ ____
 
 ### polite way of asking
 
-- noun / Na / A / V + でしょうか。
+- conjugations
+  * noun / Na / A / V + でしょうか。
 - 今何時でしょうか。
   * 6時半です。
 - 日本留学試験の願書(がんしょ)はいつからもらえるでしょうか。
@@ -3282,8 +3296,9 @@ ____
 
 ### to express opinion, conclusion, or guess based on objective situations, grounds, or information from other people
 
-- noun / Na / A / Vる + らしい
-- noun + だった / Na + だった / Aかった / Vた + らしい
+- conjugations
+  * noun / Na / A / Vる + らしい
+  * noun + だった / Na + だった / Aかった / Vた + らしい
 - らしい is an adjective
 - the basis can be
   * objective situations or grounds observed by the speaker
