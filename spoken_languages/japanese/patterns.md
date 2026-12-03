@@ -342,7 +342,7 @@ ____
   * あれは大きい病院です。
   * この白い帽子は誰のですか。
 
-- Na + な + noun = noun
+- Naな + noun = noun
   * あれは有名な学校です。
   * あの賑やかな教室は誰の教室ですか。
 
@@ -442,7 +442,7 @@ ____
 ### not very
 
 - あまり + Aくない
-- あまり + Na + ではない/じゃない
+- あまり + Naではない/Naじゃない
   * このカレーはあまり美味しくないです。
   * 私の部屋はあまり綺麗じゃないです。
 
@@ -621,8 +621,8 @@ ____
 
 ### negative answers with は
 
-- A: thing + を + R- + ますか。
-  B: いいえ、thing + は + R- + ません。
+- A: thing + を + V + か。
+  B: いいえ、thing + は + Vない。
   * A: お茶を飲みますか。
     B: いいえ、お茶は飲みません。コーヒーを飲みます。
 
@@ -1032,7 +1032,7 @@ ____
 ### decorating a verb
 
 - conversion to adverb
-  * AくV
+  * Aく
     + 早く
   * Naに
     + 静かに
@@ -1161,9 +1161,9 @@ ____
 
 | item | affirmative      | negative                |
 | ---  | ---              | ---                     |
-| noun | noun + でしょう  | noun + ではないでしょう |
-| Na   | Na + でしょう    | Na + ではないでしょう   |
-| A    | A + でしょう     | Aくない + でしょう      |
+| noun | noun + でしょう  | nounではない + でしょう |
+| Na   | Na + でしょう    | Naではない + でしょう   |
+| A    | Aい + でしょう    | Aくない + でしょう      |
 | verb | Vる + でしょう   | Vない + でしょう        |
 
 - examples
@@ -1188,7 +1188,7 @@ ____
   * 私は昨夜この本を全部読んでしまいました。
   * この古い雑誌を全部捨ててしまってください。
 
-- Vて + しまう -> Vちゃう (casual; Vで -> じゃう)
+- Vて + しまう -> Vちゃう (casual; じゃう after a で-ending Vて)
   * 私は風邪を引いちゃった。
   * 昨夜この本を全部読んじゃった。
   * この古い雑誌を全部捨てちゃって。
@@ -1592,7 +1592,7 @@ ____
 - question word + noun + か + ...
 - question word + Na + か + ...
 - question word + A + か + ...
-- question word + Vる + か + ...
+- question word + V + か + ...
 - question word + か + ...
 - この薬の研究はもう10年間続けていますが、いつ成功するか、分かりません。
 - この電子辞書の値段はいくらか、インターネットで調べましょう。
@@ -1606,7 +1606,7 @@ ____
   * noun + かどうか + ...
   * Na + かどうか + ...
   * A + かどうか + ...
-  * Vる + かどうか + ...
+  * V + かどうか + ...
 - この牛乳は日本産ですか。
   * 日本産かどうか、店員に聞きましょう。
 - その仕事は今日中に完成できますか。
@@ -1724,11 +1724,11 @@ ____
 ### something / someone / somewhere
 
 - 何か + Aい/Vたい/Vる + 物/こと
-- 何か + Na + な + 物/こと
+- 何か + Naな + 物/こと
 - 誰か + Aい/Vたい/Vる + 人
-- 誰か + Na + な + 人
+- 誰か + Naな + 人
 - どこか + Aい/Vたい/Vる + 所
-- どこか + Na + な + 所
+- どこか + Naな + 所
 - 何か冷たい物を飲みたいです。
 - 何か相談したいことがあるときは、電話をかけてください。
 - 誰かタイ語のできる人を教えてください。
@@ -1866,11 +1866,11 @@ ____
 - conjugations
   * A + と思う
   * Na + と思う
-  * Vる + と思う
+  * V + と思う
 
 ### apparently / they say that
 
-- (noun + によると +) nounだ/Naだ/Aい/Vる + そうだ
+- (noun + によると +) nounだ/nounだった/Naだ/Naだった/A/V + そうだ
 - there is no negative form of そうだ
   * ❌今年の冬は寒いそうではない。
   * ⭕️今年の冬は寒くないそうだ。
@@ -1961,7 +1961,7 @@ ____
 - conjugations
   * Vて + いるとき
   * noun + のとき
-  * Na + なとき
+  * Naな + とき
   * A + とき
 - 昨日私が勉強しているとき、友達が遊びに来ました。
 - 数学が分からないとき、いつも兄に聞きます。
@@ -2080,7 +2080,7 @@ ____
   * いいえ、... + Vなきゃ (very casual)
 - ... + noun + じゃなく + てもいいですか。
   * はい、... + noun + じゃなく + てもいい。
-  * いいえ、... + noun + じゃなければいけない。
+  * いいえ、... + noun + じゃなければ + いけない。
 - このドアはどうやってかぎをかけますか。
   * このドアはオートロックです。かぎをかけなくてもいいです。
 - もう病院に来なくてもいいですか。
@@ -2192,8 +2192,8 @@ ____
 
 - [ので](./particles.md#%E3%81%AE%E3%81%A7)
 - conjugations
-  * noun + な + ので
-  * Na + な + ので
+  * nounな + ので
+  * Naな + ので
   * A + ので
   * V + ので
 - 昨日は雨が降っていたので、一日中うちにいました。
@@ -2276,8 +2276,8 @@ ____
 
 ### which of the two?
 
-- noun1 + と + noun2 + と/は/で/では + どちら + が + A/Na + か。
-  * noun1/noun2 + の方が + A/Na + だ。
+- noun1 + と + noun2 + と/は/で/では + どちら + が + Aい/Na + ですか。
+  * noun1/noun2 + の方が + Aい/Naだ。
 - あなたの国と日本とどちらが寒いですか。
   * 日本の方(ほう)が寒いです。
 - 発音(はつおん)はフランス語と英語とどちらがやさしいと思いますか。
@@ -2289,7 +2289,7 @@ ____
 
 ### than
 
-- noun1 + は + noun2 + より + Aい/Na (not Aくない / Na + ではない)
+- noun1 + は + noun2 + より + Aい/Na (not Aくない / Naではない)
 - context + は + noun1 + と + noun2 + と + どちら + が + Aい/Na
   * context + は + noun2 + より + noun1 + の方が + Aい/Na
   * context + は + noun1 + の方が + noun2 + より + Aい/Na
@@ -2631,7 +2631,7 @@ ____
     + stative condition can be indicated by
       + な-adjective
       + い-adjective
-      + V + がある
+      + Vた + ことがある
       + Vない
   * intention of speaker if the verb is not stative and the subjects are
     different
@@ -2889,7 +2889,7 @@ ____
   * Naだ + なら
     + だ can be dropped if the adjective is present and affirmative
   * Naだった + (の/ん) + なら
-  * A/Aかった + (の/ん) + なら
+  * Aい/Aかった + (の/ん) + なら
   * Vる/Vた + (の/ん) + なら
   * use of の/ん usually gives a sense of
     + "if you say so"
@@ -2997,7 +2997,7 @@ ____
 
 - [give to (from receiver's perspective)](#give-to-from-receivers-perspective)
 - doer + は + speaker's in-group + に + object + を + Vて + くれる
-- doer + は + speaker's in-group の + object + を + Vて + くれる
+- doer + は + speaker's in-group + の + object + を + Vて + くれる
 - doer + は + speaker's in-group + を + Vて + くれる
 - if the verb is sentient, を should be used instead of に
 - usually doer is willingly or proactively offer the work
@@ -3076,7 +3076,7 @@ ____
 
 - [のに](./particles.md#%E3%81%AE%E3%81%AB)
 - conjugations
-  * noun/Na + な/だった + のに
+  * nounな/nounだった/Naな/Naだった + のに
   * A + のに
   * V + のに
 - もう秋なのに、涼しくなりません。
@@ -3167,8 +3167,8 @@ ____
 
 ### simple passive voice (sentient subject)
 
-- person2 は + person1 + に + Vられる
-- person2 は + person1 + に + object + Vられる
+- person2 + は + person1 + に + Vられる
+- person2 + は + person1 + に + object + を + Vられる
 - from transitive verb
 - 私はその犬に追(お)いかけられました。
 - 私は先生にしかられました。
@@ -3185,7 +3185,7 @@ ____
 ### simple passive voice involving a quote
 
 - person1 + は + person2 + に + 「...」 + と + V
-  * -> person2 は + person1 + に + 「...」 + と + Vられる
+  * -> person2 + は + person1 + に + 「...」 + と + Vられる
 - from transitive verb
 - 田中さんは佐藤さんに「仕事を手伝ってください。」と頼(たの)みました。
   * 佐藤さんは田中さんに「仕事を手伝ってください。」と頼まれました。
@@ -3197,7 +3197,7 @@ ____
 ### things belong to sentient subject being affected
 
 - person1 + は + person2 + の + things belong to person2 + を + V
-  * -> person2 は + person1 + に + things belong to person2 + を + Vられる
+  * -> person2 + は + person1 + に + things belong to person2 + を + Vられる
 - from transitive verb
 - その犬は郵便屋(ゆうびんや)さんの手をかみました。
   * 郵便屋さんはその犬に手をかまれました。
@@ -3292,7 +3292,7 @@ ____
 ### to express opinion, conclusion, or guess based on objective situations, grounds, or information from other people
 
 - conjugations
-  * noun / Na / A / Vる + らしい
+  * noun / Na / Aい / Vる + らしい
   * noun + だった / Na + だった / Aかった / Vた + らしい
 - らしい is an adjective
 - the basis can be

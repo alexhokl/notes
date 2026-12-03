@@ -14,10 +14,22 @@
   * plain negative form of a noun predicate
   * 学生でない
   * 本でない
+- nounではない
+  * plain negative form of a noun predicate with は
+  * 学生ではない
+  * 本ではない
 - nounな
   * noun followed by な (before の, ので, のに)
   * 学生な
   * 本な
+- nounでも
+  * ても-form of a noun predicate
+  * 学生でも
+  * 本でも
+- nounでなくても
+  * negative ても-form of a noun predicate
+  * 学生でなくても
+  * 本でなくても
 - NP
   * noun phrase
 - Na
@@ -50,6 +62,26 @@
   * 綺麗でない
   * 静かでない
   * 元気でない
+- Naではない
+  * plain negative form of a な-adjective with は
+  * 綺麗ではない
+  * 静かではない
+  * 元気ではない
+- Naじゃない
+  * casual plain negative form of a な-adjective
+  * 綺麗じゃない
+  * 静かじゃない
+  * 元気じゃない
+- Naでも
+  * ても-form of a な-adjective
+  * 綺麗でも
+  * 静かでも
+  * 元気でも
+- Naでなくても
+  * negative ても-form of a な-adjective
+  * 綺麗でなくても
+  * 静かでなくても
+  * 元気でなくても
 - A
   * plain form of an い-adjective
   * 暑い
@@ -100,6 +132,11 @@
   * 暑ければ
   * 面白ければ
   * 楽しければ
+- Aけりゃ
+  * casual contraction of the ば-form of an い-adjective (Aければ)
+  * 暑けりゃ
+  * 面白けりゃ
+  * 楽しけりゃ
 - Aくなければ
   * negative ば-form of an い-adjective
   * 暑くなければ
@@ -115,6 +152,11 @@
   * 暑くても
   * 面白くても
   * 楽しくても
+- Aくなくても
+  * negative ても-form of an い-adjective
+  * 暑くなくても
+  * 面白くなくても
+  * 楽しくなくても
 - V
   * plain form of a verb
   * 書く
@@ -218,6 +260,13 @@
   * 見ても
   * 来ても
   * しても
+- Vなくても
+  * negative ても-form of a verb
+  * 書かなくても
+  * 読まなくても
+  * 見なくても
+  * 来なくても
+  * しなくても
 - Vば
   * ば-form of a verb
   * 書けば
