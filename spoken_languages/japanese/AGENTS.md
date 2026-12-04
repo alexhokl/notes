@@ -89,6 +89,9 @@ by shared stroke-difference pattern with `## Others` for uncategorised entries.
   rather than `V` when the て-form is required).
 - Combine alternatives that share a suffix on one line with `/` (e.g.
   `nounだ/Naだ/Aい/Vる + そうだ`).
+- For grammatical polarity, write "affirmative" and "negative", not
+  "positive" (e.g. "the verb has to be affirmative"). Keep "positive" only for
+  a favourable meaning.
 - If a needed form is missing, add it to `notations.md` in the same format
   (notation, description, examples) rather than inventing an undocumented
   placeholder.
