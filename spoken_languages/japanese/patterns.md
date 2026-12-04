@@ -205,7 +205,7 @@
     + [if (a causal/hypothetical relationship)](#if-a-causalhypothetical-relationship)
     + [if something is the topic](#if-something-is-the-topic)
     + [given](#given)
-    + [positive advice](#positive-advice)
+    + [affirmative advice](#affirmative-advice)
     + [negative advice](#negative-advice)
     + [to change the state of something](#to-change-the-state-of-something)
     + [that one (for shared memories and knowledge)](#that-one-for-shared-memories-and-knowledge)
@@ -1602,10 +1602,7 @@ ____
 ### whether or not
 
 - conjugations
-  * noun + かどうか + ...
-  * Na + かどうか + ...
-  * A + かどうか + ...
-  * V + かどうか + ...
+  * noun/Na/A/V + かどうか + ...
 - この牛乳は日本産ですか。
   * 日本産かどうか、店員に聞きましょう。
 - その仕事は今日中に完成できますか。
@@ -1749,8 +1746,7 @@ ____
 
 ### nothing / no one / nowhere
 
-- 何も + Vない
-- 誰も + Vない
+- 何も/誰も + Vない
 - どこ + (particle) + も + Vない
 - 何も食べたくありません。
 - 誰も来ませんでした。
@@ -1774,8 +1770,7 @@ ____
 
 ### area or range
 
-- area + で
-- range + で
+- area/range + で
 - この本を3日間で読んでください。
 - 香港ではお年寄りは2ドルで地下鉄に乗れます。
 - 香港島では50平米のアパートは1000万ドルで買えますか。
@@ -1793,8 +1788,7 @@ ____
 
 ### to express speaker's intention or expectation
 
-- Vる + つもり + だ
-- Vない + つもり + だ
+- Vる/Vない + つもり + だ
 - つもり is a noun
 - it can be used in
   * describing speaker's intention
@@ -1863,10 +1857,7 @@ ____
 ### to express speaker's expectation
 
 - conjugations
-  * nounだ + と思う
-  * Naだ + と思う
-  * A + と思う
-  * V + と思う
+  * nounだ/Naだ/A/V + と思う
 
 ### apparently / they say that
 
@@ -1961,8 +1952,7 @@ ____
 - conjugations
   * Vて + いる + とき
   * noun + の + とき
-  * Naな + とき
-  * A + とき
+  * Naな/A + とき
 - 昨日私が勉強しているとき、友達が遊びに来ました。
 - 数学が分からないとき、いつも兄に聞きます。
 - 母は若いとき、水泳の選手でした。
@@ -2111,13 +2101,13 @@ ____
 ### a must due to legal or social rules
 
 - Vなければ + ならない。
-- ATMでお金を下ろすとき、暗証(あんしょう)番号(ばんごう)を入れなければなりません。
+- ATMでお金を下(お)ろすとき、暗証(あんしょう)番号(ばんごう)を入れなければなりません。
 - 日本ではゴミは分別(ぶんべつ)して、捨てなければなりません。香港ではどうですか。
   * 香港もだんだんゴミを分別して捨てるようになっています。
 - アメリカに留学する人はこの試験を受けなければなりません。
-- 日本人は家を買うとき、消費税を払わなくてもいいですか。
+- 日本人は家を買うとき、消費税(しょうひぜい)を払わなくてもいいですか。
   * いいえ、払わなければなりません。
-- 3歳の子も入場料を払わなければなりませんか。
+- 3歳の子も入場料(にゅうじょうりょう)を払わなければなりませんか。
   * いいえ、払わなくてもいいです。
 - 弟の結婚式があるから、明日会社を休まなければなりません。
 
@@ -2125,12 +2115,12 @@ ____
 
 - [ておく](./verbs.md#%E3%81%A6%E3%81%8A%E3%81%8F)
 - Vて + おく
-- 明日海洋公園へ行きますから、早く宿題をしておきなさい。
+- 明日海洋(かいよう)公園へ行きますから、早く宿題をしておきなさい。
   * はい、今します。
-- 扇風機を買うんですか。
+- 扇風機(せんぷうき)を買うんですか。
   * ええ、もうすぐ夏ですから、買っておこうと思います。
-- 旅行する前に列車の時間を調べておきましょう。
-- 試験が始まる前に、解答用紙に受験番号を書いておいてください。
+- 旅行する前に列車(れっしゃ)の時間を調べておきましょう。
+- 試験が始まる前に、解答用紙(かいとうようし)に受験番号(じゅけんばんごう)を書いておいてください。
 - この寿司屋は平日はそんなに込んでいませんが、休日は必ず予約しておいてください。
 - 今晩友達が来るから、部屋を掃除しておきます。
 - 電話しておきます
@@ -2142,9 +2132,9 @@ ____
 
 - Vて + おく
 - 財布やパスポートは、いつも引き出しにしまっておきます。
-- 教室を出るとき、電気と冷房を消しておかなければなりません。
+- 教室を出るとき、電気と冷房(れいぼう)を消しておかなければなりません。
 - 授業が終わった後で、誰がホワイトボードの字を消しておきますか。
-  * 私の学校ではそれは生徒の仕事です。
+  * 私の学校ではそれは生徒(せいと)の仕事です。
 - コップを洗っておきましょうか。
 
 ### to leave the state as it is
@@ -2159,16 +2149,14 @@ ____
 
 - part to be stressed + のは + ... + です。
 - conjugations
-  * V + のは + ... + です。
-  * A + のは + ... + です。
-  * Naな + のは + ... + です。
+  * Naな/A/V + のは + ... + です。
 - 陳さんが住んでいるのはあのアパートです。
 - あのアパートに住んでいるのは陳さんです。
 - 私が日本へ来たのは3月です。
-- 高尾山は日本の山で一番高いですか。
+- 高尾山(たかおさん)は日本の山で一番高いですか。
   * いいえ、日本の山で一番高いのは富士山です。
-- 鏡よ、鏡。世界で一番美しいのは誰？
-  * それは白雪姫様です。
+- 鏡(かがみ)よ、鏡。世界で一番美(うつく)しいのは誰？
+  * それは白雪(しらゆき)姫様(ひめさま)です。
 - マリアさんは歌が上手でしょう。
   * いいえ、私は下手です。上手なのはリサさんですよ。
 
@@ -2192,10 +2180,7 @@ ____
 
 - [ので](./particles.md#%E3%81%AE%E3%81%A7)
 - conjugations
-  * nounな + ので
-  * Naな + ので
-  * A + ので
-  * V + ので
+  * nounな/Naな/A/V + ので
 - 昨日は雨が降っていたので、一日中うちにいました。
 - 図書館は静かなので、私はいつも図書館で勉強します。
 - 今日は日曜日なので、学校は休みです。
@@ -2203,7 +2188,7 @@ ____
 - 電車が動いていなかったので、タクシーで来ました。
 - 香港は狭くて人口が多いので、50階以上の住宅も珍しくありませんよ。
 - 社員食堂はいつも混んでいて、味も良くないので、外のレストランで食べています。
-- このスマホは操作が簡単なので、誰でも使えますよ。
+- このスマホは操作(そうさ)が簡単なので、誰でも使えますよ。
 - ケーキを食べませんか。
   * 今お腹が一杯なので...
 - すみません。電車が遅れたので、授業に間に合いませんでした。
@@ -2211,7 +2196,7 @@ ____
   business settings)
 - 漢字をしらべたいので、この辞書を借りてもいいですか。
 - 日本語があまり上手ではありませんので、英語で話していただけますか。
-- どうして遅刻したんですか。
+- どうして遅刻(ちこく)したんですか。
   * 疲れていて、寝坊してしまったので、...
   * ❌疲れていて、寝坊してしまったから、... (it should not be used to explain
     doing something wrong)
@@ -2223,6 +2208,7 @@ ____
   * 日本のアニメが好きだからです。
   * ❌日本のアニメが好きだのでです。 (it should not be used for an answer of
     question of reason)
+- 近いので、歩いても行けますよ。
 
 ### seems like
 
@@ -2249,8 +2235,7 @@ ____
 ### does not seem like
 
 - conjugations
-  * noun + ではなさそうだ
-  * Na + ではなさそうだ
+  * noun/Na + ではなさそうだ
   * Aく + なさそうだ
   * R- + そうもない
 - 雨はやみそうもありません。
@@ -2403,15 +2388,10 @@ ____
 - this cannot be used to express speaker's intention such as commands or requests
   * たら should be used instead
 - conjugations
-  * nounだ + と + ...
-  * nounでない + と + ... (not ではない)
-  * Naだ + と + ...
-  * Naでない + と + ...
-  * A + と + ...
-  * Aくない + と + ...
-  * Vる + と + ...
-  * Vない + と + ...
-- past tense cannot be used before と since this pattern is describing a natural consequence which always happens
+  * nounだ/nounでない/Naだ/Naでない/A/Aくない/Vる/Vない + と + ...
+    + no ではない
+- past tense cannot be used before と since this pattern is describing a natural
+  consequence which always happens
 - どうやってラジオの音(おと)を大きくしますか。
   * このつまみを右へ回(まわ)すと、音が大きくなります。
 - すみません。海岸(かいがん)はどの辺ですか。
@@ -2467,14 +2447,9 @@ ____
 
 - condition + ても、 + ...
 - conjugations
-  * nounでも、 + ...
-  * nounでなくても、 + ... (not ではなくても)
-  * Naでも、 + ...
-  * Naでなくても、 + ... (not ではなくても)
-  * Aくても、 + ...
-  * Aくなくても、 + ...
-  * Vても、 + ...
-  * Vなくても、 + ...
+  * nounでも/Naでも、 + ...
+  * nounでなくても/Naでなくても、 + ... (not ではなくても)
+  * Aくても/Aくなくても/Vても/Vなくても、 + ...
 - it is not the same as のに
   * as ても is more factual and does not have the nuance of "unexpectedness"
 - facts or expectation or action can be used
@@ -2503,14 +2478,13 @@ ____
 - 日本語で話しても大丈夫ですよ。
 - そこへは地下鉄でも行けます。
 - すみません。ちょっと質問してもいいですか。
-- 近いので、歩いても行けますよ。
-- 鈍い人でもできます。
+- 鈍(おそ)い人でもできます。
 
 ### no matter what kind of
 
-- ... + どんな + noun + でも + V
-- note that the meaning of the verb has to be positive
-- it replaces を or が
+- ... + どんな + noun (kind) + でも + V
+- ... + 何 + でも + V
+- note that the verb has to be affirmative
 - あの人はどんなスポーツでもできます。
   * あの人はスポーツは何でもできます。
 - この辞書にはどんな言葉でも出ています。
@@ -2566,10 +2540,7 @@ ____
 ### too much
 
 - conjugations
-  * noun + 過ぎる
-  * Na + 過ぎる
-  * A- + 過ぎる
-  * R- + 過ぎる
+  * noun/Na/A-/R- + 過ぎる
 - 泣(な)いているんですか。
   * いいえ、笑(わら)い過ぎたので、涙(なみだ)が出たんです。
 - 気分が悪いんですか。
@@ -2661,7 +2632,7 @@ ____
   * used more in written form
   * it is less used to express speaker's personal matters
 - although なら can be used with い-adjective and verb, it is only used with
-  affirmative (positive) form of な-adjective and noun for now
+  affirmative form of な-adjective and noun for now
 - [conjugations](./conjugations.md)
   * noun/Na + なら
     + noun/Na + であれば (formal)
@@ -2885,12 +2856,9 @@ ____
   * usage is different from ば
 - conjugations
   * plain form + (の/ん) + なら
-  * noun/nounだった + (の/ん) + なら
+  * noun/nounだった/Naだった/A/V + (の/ん) + なら
   * Naだ + なら
     + だ can be dropped if the adjective is present and affirmative
-  * Naだった + (の/ん) + なら
-  * A + (の/ん) + なら
-  * V + (の/ん) + なら
   * use of の/ん usually gives a sense of
     + "if you say so"
     + "if that is the actual situation"
@@ -2923,7 +2891,7 @@ ____
 - 神戸に来ていたのなら、電話してくれれば良かったのに。 (counterfactual)
 - 結婚式に出席するのなら黒いスーツを買うのだが。 (counterfactual)
 
-### positive advice
+### affirmative advice
 
 - Vた + 方がいい + です。
 - it should not be used to give advice to someone who requires respect
@@ -3076,9 +3044,7 @@ ____
 
 - [のに](./particles.md#%E3%81%AE%E3%81%AB)
 - conjugations
-  * nounな/nounだった/Naな/Naだった + のに
-  * A + のに
-  * V + のに
+  * nounな/nounだった/Naな/Naだった/A/V + のに
 - もう秋なのに、涼しくなりません。
 - 弟は歌が下手なのに、大きい声(こえ)で歌っています。
 - 彼は健康なのに、仕事をしていません。
