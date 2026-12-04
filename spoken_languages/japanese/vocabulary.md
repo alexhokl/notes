@@ -1652,6 +1652,7 @@ ____
 - 無料 (むりょう) - free of charge
 - 模様 (もよう) - pattern; design
 - 文句 (もんく) - complaint
+- 役 (やく) - role; assignment; responsibility; duty; function; job
 - 屋根 (やね) - roof
 - 夜中 (よなか) - middle of the night
 - 礼 (れい) - thanks; gratitude; bow
