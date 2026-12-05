@@ -1,11 +1,9 @@
 - [Links](#links)
 - [Shortcut keys](#shortcut-keys)
 - [SSH](#ssh)
-- [Networking](#networking)
 - [Linux-related topics](#linux-related-topics)
   * [crosh Colour scheme](#crosh-colour-scheme)
   * [crosh](#crosh)
-  * [crouton](#crouton)
   * [crostini](#crostini)
     + [Timezone](#timezone)
     + [Components](#components)
@@ -45,17 +43,6 @@ and [Smart Card
 Connector](https://chrome.google.com/webstore/detail/smart-card-connector/khpfeaanjngmcnplbdlpegiifgpfgdco?hl=en).
 
 To use YubiKey, in "SSH relay server options", enter `--ssh-agent=gsc`.
-
-# Networking
-
-##### To configure PPTP VPN
-
-1. Open "Settings"
-2. Search for "Google Play Store"
-3. Click on "Manage Android Preferences"
-4. Click on "PPTP VPN" and enter the required information to setup
-
-See "PPTP VPN support" in [Set up virtual private networks (VPNs)](https://support.google.com/chromebook/answer/1282338?hl=en)
 
 # Linux-related topics
 
@@ -158,11 +145,6 @@ lxc exec penguin_new -- /bin/bash
 ```sh
 lxc launch images:archlinux archtest
 ```
-
-## crouton
-
-- shared directories are defined in `/etc/crouton/shares`
-  - Syntax is as `HOSTDIR CHROOTDIR [OPTIONS]`
 
 ## crostini
 

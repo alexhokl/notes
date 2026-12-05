@@ -22,6 +22,10 @@ Assuming the following IP addresses are used.
 
 ### USG
 
+> [!NOTE]
+> The UniFi Security Gateway (USG) hardware line is End-of-Life/Legacy and is
+> no longer supported starting in UniFi Network 11.
+
 By default, the USG will take over `192.168.1.1`. To use another subnet, see
 instructions of [Change the USG LAN IP Before Adoption](https://help.ubnt.com/hc/en-us/articles/236281367-UniFi-USG-How-to-Adopt-a-USG-into-an-Existing-Network#4).
 

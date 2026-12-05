@@ -258,7 +258,6 @@ ____
 
 ### Job search and hiring
 
-- [Hong Kong Job advertisement search](http://david.co/job.php)
 - [layoffs.fyi](https://layoffs.fyi)
 - [4 day week](https://4dayweek.io/remote-jobs)
 - [greenhouse](https://www.greenhouse.io/) - a talent acquisition suite built

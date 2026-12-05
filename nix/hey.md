@@ -1,5 +1,10 @@
 - [To request against a plain URL](#to-request-against-a-plain-url)
 ____
+
+> [!NOTE]
+> `rakyll/hey` is unmaintained/inactive; modern alternatives include `oha`,
+> `vegeta`, and `k6`.
+
 ### To request against a plain URL 
 
 ```sh

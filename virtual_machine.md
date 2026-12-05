@@ -36,6 +36,10 @@ Open `~/.config/libvirt/libvirt.conf` and set `uri_default` to `qemu:///system`.
 virsh list --all
 ```
 
+> [!NOTE]
+> The example below targets Windows 10 (`Win10_20H2`), which reached EOL in
+> October 2025.
+
 ##### To create a Windows 10 virtual machine (domain)
 
 ```sh

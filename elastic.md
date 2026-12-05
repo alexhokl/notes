@@ -16,6 +16,10 @@
 - [Deployment](#deployment)
 ____
 
+> [!NOTE]
+> These notes and examples primarily target Elasticsearch, Kibana, and Logstash
+> 6.4/6.5.1 (EOL November 2020) and legacy `version: '3'` Docker Compose syntax.
+
 ## Links
 
 - [Docker @ Elastic](https://www.docker.elastic.co/)

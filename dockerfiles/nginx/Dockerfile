@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:1.19-alpine
+FROM nginx/nginx-unprivileged:1.28-alpine
 
 WORKDIR /usr/share/nginx/html
 

@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/core/sdk:3.1 AS builder
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS builder
 
 ENV ASPNETCORE_URLS http://+:5000
 
@@ -14,7 +14,7 @@ RUN dotnet build --no-restore -c Release Your.Namespace/
 
 RUN dotnet publish --no-build -c release -o /app Your.Namespace/
 
-FROM mcr.microsoft.com/dotnet/core/aspnet:3.1 AS production
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS production
 
 ENV USERNAME=appuser
 ENV UID=1001

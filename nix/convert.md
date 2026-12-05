@@ -1,6 +1,10 @@
 
 ____
 
+> [!NOTE]
+> The `convert` command is deprecated in ImageMagick v7 in favor of `magick`
+> (which reads input files before operators, e.g., `magick input.png -resize ...`).
+
 ##### To crop an image
 
 ```sh

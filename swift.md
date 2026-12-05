@@ -1,6 +1,11 @@
 
 ____
 
+> [!WARNING]
+> The snippet below uses Swift 2 syntax (`NSUserDefaults.standardUserDefaults()`),
+> superseded since Swift 3 by `UserDefaults.standard.set(_:forKey:)` and
+> `UserDefaults.standard.string(forKey:)`.
+
 ##### NSUserDefaults
 ```swift
 // to save

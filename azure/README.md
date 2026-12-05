@@ -12,7 +12,7 @@ ____
 
 ## Links
 
-- [Notes on Azure CLI](./azure-cli.md)
+- [Notes on Azure CLI](./cli.md)
 
 ## IAM
 

@@ -1,5 +1,11 @@
 
 ____
+
+> [!NOTE]
+> PulseAudio (`pacmd`, `/etc/pulse/default.pa`) has been superseded by PipeWire
+> across modern Linux distributions. `pactl` commands remain compatible via
+> `pipewire-pulse`.
+
 ##### To list all devices (and profiles)
 
 ```sh

@@ -1,4 +1,4 @@
-FROM node:12-alpine AS production
+FROM node:26-alpine AS production
 
 # Add Tini to ensure that the application will be responding to SIGINT
 RUN apk add --no-cache tini

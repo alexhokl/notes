@@ -13,6 +13,10 @@
   * [StringBuilder](#stringbuilder)
 ____
 
+> [!WARNING]
+> .NET 8 (LTS) reached End of Support on November 10, 2026 (superseded by .NET 10
+> LTS). The APIs documented below remain applicable in newer .NET releases.
+
 # .NET 8
 
 ## General

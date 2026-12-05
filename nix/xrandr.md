@@ -5,6 +5,11 @@
 - [To explicitly turn off a monitor](#to-explicitly-turn-off-a-monitor)
 - [To mirror displays](#to-mirror-displays)
 ____
+
+> [!NOTE]
+> `xrandr` is X11-specific and is superseded on Wayland by compositor-specific
+> display tools (such as `wlr-randr` or `kscreen-doctor`).
+
 ### To list the existing ports for display and available resolutions
 
 ```sh

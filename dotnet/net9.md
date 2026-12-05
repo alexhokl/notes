@@ -3,6 +3,11 @@
   * [SLNX](#slnx)
 ___
 
+> [!WARNING]
+> .NET 9 (STS) reached End of Support on November 10, 2026 (superseded by .NET 10
+> LTS). Features documented below (`HybridCache`, `.slnx`) remain applicable in
+> .NET 10+.
+
 # .NET 9
 
 ## Hybrid cache

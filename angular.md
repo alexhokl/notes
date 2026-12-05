@@ -3,6 +3,11 @@
 - [Angular](#angular)
 ____
 
+> [!NOTE]
+> Most of this page documents legacy AngularJS 1.x (EOL December 2021) and
+> Angular 2.0 `NgModule` / `UpgradeModule` migration patterns, superseded by
+> modern standalone-component and signal-based Angular.
+
 # Anggular
 
 #### General
