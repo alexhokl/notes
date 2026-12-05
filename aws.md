@@ -326,7 +326,7 @@ aws ec2 describe-instances | jq '.Reservations[] | .Instances[] | {id:.InstanceI
 - Plugins - `/opt/bitnami/apps/wordpress/htdocs/wp-content/plugins/`
 - Major configuration file - `/opt/bitnami/apps/wordpress/htdocs/wp-config.php`
 
-##### To install Let's Encrypt (Lego) on the Ubuntu box ([reference](https://docs.bitnami.com/aws/how-to/generate-install-lets-encrypt-ssl/))
+##### To install Let's Encrypt (Lego) on the Ubuntu box
 
 ```sh
 cd /tmp
@@ -344,7 +344,7 @@ sudo chmod 600 /opt/bitnami/apache2/conf/server*
 sudo /opt/bitnami/ctlscript.sh start
 ```
 
-##### To renew Let's Encrypt (Lego) on the Ubuntu box ([reference](https://docs.bitnami.com/aws/how-to/generate-install-lets-encrypt-ssl/))
+##### To renew Let's Encrypt (Lego) on the Ubuntu box
 
 ```sh
 sudo /opt/bitnami/ctlscript.sh stop

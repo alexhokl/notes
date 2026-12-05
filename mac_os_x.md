@@ -9,8 +9,6 @@ ____
 
 ### iTerm2
 
-[Cheatsheet](https://gist.github.com/helger/3070258)
-
 ##### To umount an USB drive and dump ISO image to it (on Mac)
 
 ```sh

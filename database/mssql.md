@@ -1593,9 +1593,6 @@ OPTION(USE HINT('ENABLE_PARALLEL_PLAN_PREFERENCE'))
 
 - [Create Linked Servers (SQL Server Database
   Engine)](https://docs.microsoft.com/en-us/sql/relational-databases/linked-servers/create-linked-servers-sql-server-database-engine)
-- [Create linked server to readable secondary replica in Managed Instance
-  Business Critical service
-  tier](https://argonsys.com/microsoft-cloud/library/create-linked-server-to-readable-secondary-replica-in-managed-instance-business-critical-service-tier/)
 
 #### Operations
 

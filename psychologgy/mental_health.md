@@ -10,8 +10,6 @@ ____
 
 # Links
 
-- [The Busy Brain
-  Cure](https://www.amazon.com/Busy-Brain-Cure-Eight-Week-Anxiety-ebook/)
 - [Busy Brain Test](https://drromie.com/busybraintest/)
   * lower than `30` is good
   * between `30` and `40` indicates minor stress

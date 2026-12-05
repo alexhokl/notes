@@ -287,8 +287,6 @@ References
 
 ## 10 ways to accelerate software development from Dave Thomas
 
-- See
-  [slides](http://yowconference.com.au/slides/yownights/SLIDES_YN201705DaveThomas_TenWays.pdf)
 - development velocity is constrained by testing velocity
 - a healthy software development environment contains
   - small high performance teams
@@ -465,8 +463,7 @@ References
     - resist the temptation of implementing the spike ticket during the spike
       process
     - time-box should be applied
-- [Independence, autonomy, and too many small
-  teams](https://kislayverma.com/organizations/independence-autonomy-and-too-many-small-teams/)
+- Independence, autonomy, and too many small teams
   - autonomous team
     - aka two pizza team
     - to minimise communication between multiple teams and empowering a single

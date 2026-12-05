@@ -46,7 +46,6 @@ ____
 
 ### Confluent
 
-- [Confluent Platform Kafka Helm Chart](https://github.com/confluentinc/cp-helm-charts/tree/master/charts/cp-kafka)
 - [Confluent Operator](https://docs.confluent.io/current/installation/operator/index.html#operator-about-intro)
 - [development setup using docker-compose](https://docs.confluent.io/current/quickstart/ce-docker-quickstart.html)
 

@@ -21,9 +21,6 @@ ____
   overview](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en)
 - [Guidelines on Transparency under Regulation
   2016/679](https://ec.europa.eu/newsroom/article29/redirection/document/51025)
-- [SCC from
-  Airship](https://grow.urbanairship.com/rs/313-QPJ-195/images/EXECUTED-%28Website-Post-Version%29-DPA-Amendment-New-EU-Standard-Contractual-Clauses-and-UK-IDT.pdf)
-  as an example
 - [Guidelines 07/2020 on the concepts of controller and processor in the
   GDPR](https://edpb.europa.eu/system/files/2023-10/EDPB_guidelines_202007_controllerprocessor_final_en.pdf)
 - [Joint Guide to ASEAN Model Contractual Clauses and EU Standard Contractual

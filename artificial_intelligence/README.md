@@ -125,8 +125,6 @@ ____
       meaning.
   * examples
     * [alexhokl/ollama-rag](https://github.com/alexhokl/ollama-rag)
-    * [Local RAG agent with llama3 using
-      LangChain](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_rag_agent_llama3_local.ipynb)
 
 ### Retrieval augmented generation (RAG)
 

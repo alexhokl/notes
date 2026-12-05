@@ -11,7 +11,6 @@
   * [Cron](#cron)
   * [Cryptography](#cryptography)
   * [Data](#data)
-  * [Deployment](#deployment)
   * [Email](#email)
   * [Emojis](#emojis)
   * [Fact checking](#fact-checking)
@@ -33,12 +32,10 @@
   * [Privacy](#privacy)
   * [PDF](#pdf)
   * [Project management](#project-management)
-  * [Regular expression](#regular-expression)
   * [Remote desktop](#remote-desktop)
   * [Security](#security)
   * [Shopping](#shopping)
   * [SLA](#sla)
-  * [Social media](#social-media)
   * [Source control](#source-control)
   * [Spreadsheet](#spreadsheet)
   * [SQL](#sql)
@@ -192,8 +189,6 @@ ____
 
 ### CLI
 
-- [command-not-found.com](https://command-not-found.com/) - shows how to install
-  a command in different operating systems
 - [explainshell.com](https://explainshell.com/) - explain shell commands and its
   options
 
@@ -229,11 +224,6 @@ ____
 ### Data
 
 - [g0vhk.io](https://g0vhk.io)
-
-### Deployment
-
-- [Lifecycle](https://livecycle.io/) - deploy onto staging environment early for
-  review in SDLC
 
 ### Email
 
@@ -385,10 +375,6 @@ ____
 - [Sync](https://www.sync.com/) - Secure Cloud Storage, File Sharing and
   Document Collaboration
 
-### Regular expression
-
-- [myregextester](https://myregextester.com/index.php) A regular expression tester
-
 ### Remote desktop
 
 - [rustdesk](https://rustdesk.com/) - a remote desktop software; an alternative
@@ -422,15 +408,10 @@ ____
 
 - [SLA & Uptime calculator](https://uptime.is/)
 
-### Social media
-
-- [Move Twitter contacts to Mastodon](https://www.movetodon.org/)
-
 ### Source control
 
 - [Git History](https://github.com/pomber/git-history) - browse to a file on
     GitHub and replace `https://github.com` with `https://github.githistory.xyz`
-- [CodeSee](https://www.codesee.io/) - codebase visibility
 - [CodeScene](https://codescene.com/) code analysis for builing products
 
 ### Spreadsheet

@@ -358,8 +358,6 @@ availability](https://docs.microsoft.com/en-us/nuget/install-nuget-client-tools#
 
 ### ASP.NET Core
 
-- [Writing Custom Middleware in ASP.NET Core
-  1.0](https://www.exceptionnotfound.net/writing-custom-middleware-in-asp-net-core-1-0)
 - [ASP.NET Core Logging with NLog AND
   ElasticSearch](https://damienbod.com/2016/08/20/asp-net-core-logging-with-nlog-and-elasticsearch)
 - [Accepting Raw Request Body Content in ASP.NET Core API
@@ -1965,7 +1963,6 @@ string GetAsciiString(ReadOnlySequence<byte> buffer)
 
 ### Lifecycle
 
--   [Understanding MVC Application Execution](https://support.microsoft.com/en-gb/help/2019689/error-message-when-you-visit-a-web-site-that-is-hosted-on-iis-7.0-http-error-404.17---not-found)
 -   [Execution Order for the ApiController](http://stackoverflow.com/questions/12277293/execution-order-for-the-apicontroller)
 
 ### Web API
@@ -1995,7 +1992,6 @@ System.IO.Path.Combine(System.Web.Hosting.HostingEnvironment.ApplicationPhysical
 
 ##### 404.17
 
--   [Error message when you visit a Web site that is hosted on IIS 7.0: "HTTP Error 404.17 - Not Found"](https://support.microsoft.com/en-gb/help/2019689/error-message-when-you-visit-a-web-site-that-is-hosted-on-iis-7.0-http-error-404.17---not-found)
 
 
 # Nuget
@@ -2009,7 +2005,6 @@ Update-Package -Reinstall
 # IIS
 
 -   Customer error page [HTTP Errors](https://www.iis.net/configreference/system.webserver/httperrors)
--   [App Offline with Http Errors](http://www.richrout.com/Blog/Post/6/app-offline-with-http-errors)
 -   [Using Let's Encrypt with IIS on Windows - Rick Strahl's Web Log](https://weblog.west-wind.com/posts/2016/Feb/22/Using-Lets-Encrypt-with-IIS-on-Windows)
 
 # IIS Express
@@ -2046,8 +2041,6 @@ netsh http delete urlacl url=http://alex-windows:3048/
 
 ### SQL
 
-- [Unable to create
-  table](https://social.msdn.microsoft.com/forums/azure/en-US/259af3d5-4016-43e2-9a84-7a17d4f52673/im-unable-to-create-a-new-table-on-sql-azure)
 - [Keyword not supported: “data source” initializing Entity Framework
   Context](http://stackoverflow.com/questions/6997035/keyword-not-supported-data-source-initializing-entity-framework-context)
 - [Windows Azure, Entity Framework. Keyword not supported:

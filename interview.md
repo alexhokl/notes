@@ -7,7 +7,6 @@
   * [Interview questions](#interview-questions)
   * [General approach](#general-approach)
   * [General principles from Honeycomb](#general-principles-from-honeycomb)
-  * [House-Tree-Person (HTP) test](#house-tree-person-htp-test)
   * [Other items](#other-items)
 - [Interviewee](#interviewee)
 ____
@@ -167,10 +166,6 @@ ____
   * Company should not hire people for lack of weaknesses; hire them for their
     strengths. Company should try to ask everyone in advance, “what can we do to
     see you at your best?”
-
-### House-Tree-Person (HTP) test
-
-- [basic interpretations](https://alexhokl.com/htp)
 
 ### Other items
 

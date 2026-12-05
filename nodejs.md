@@ -4,7 +4,6 @@ ____
 
 ### Links
 
--	[Introduction to queues in node.js](https://blog.yld.io/2016/05/10/introducing-queues/)
 -	[10 Best Practices for Writing Node.js REST APIs](https://medium.com/the-node-js-collection/10-best-practices-for-writing-node-js-rest-apis-7643a7765cd)
 -	[ECMAScript 2015 (ES6) and beyond](https://nodejs.org/learn/getting-started/ecmascript-2015-es6-and-beyond)
 -	[Nodejs Express Mongoose Demo](https://github.com/madhums/node-express-mongoose-demo)

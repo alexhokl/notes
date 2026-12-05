@@ -1,4 +1,3 @@
-- [Projects](#projects)
 - [Languages](#languages)
   * [Go](#go)
   * [.NET core](#net-core)
@@ -6,15 +5,10 @@
   * [Docker](#docker)
   * [Google Assistant and Dialogflow](#google-assistant-and-dialogflow)
   * [Zigbee](#zigbee)
-  * [Bluetooth](#bluetooth)
 - [Camera](#camera)
   * [Commands](#commands)
 - [Infrared IR](#infrared-ir)
 ____
-
-## Projects
-
-- [On/Off Project - Switch a light on/off using your smart phone](http://projects.privateeyepi.com/home/on-off-project)
 
 ## Languages
 
@@ -30,7 +24,6 @@ ____
 ### .NET core
 
 - [.NET Core on Raspberry Pi](https://learn.microsoft.com/en-us/dotnet/iot/deployment)
-- [Running .NET Core on Raspberry Pi Raspbian](https://www.leowkahman.com/2017/07/16/running-dotnet-core-on-raspberry-pi-raspbian/)
 - [Build .NET Core apps for Raspberry Pi with Docker](https://blog.alexellis.io/dotnetcore-on-raspberrypi/) with an example of multi-stage docker Build
 
 ## Links
@@ -74,7 +67,6 @@ ____
 - [Guide: Google Assistant on Raspbian](https://www.raspberrypi.org/forums/viewtopic.php?t=188958)
 - [Dialogflow Basics](https://docs.cloud.google.com/dialogflow/es/docs/basics)
 - [Dialogflow - Supported Languages](https://docs.cloud.google.com/dialogflow/es/docs/reference/language)
-- [Comparison of kits other than Raspberry Pi](https://developer.android.com/things/hardware/index.html)
 - [Extending the Google Assistant with Google Actions](https://developers.google.com/actions/extending-the-assistant)
 - [Google Action API](https://developers.google.com/actions/reference/rest/Shared.Types/AppRequest)
 - [Google Assistant Design Checklist](https://developers.google.com/actions/design/checklist)
@@ -87,12 +79,10 @@ ____
 ### Zigbee
 
 - [RaspBee](https://phoscon.de/en/raspbee)
-- [RaspBee - User Manual](https://www.dresden-elektronik.de/fileadmin/Downloads/Dokumente/Produkte/ZLL/RaspBee-BHB-en.pdf)
 - [ConBee](https://phoscon.de/en/conbee)
 - [deCONZ REST API - documentation](http://dresden-elektronik.github.io/deconz-rest-doc/) (for Raspbee and ConBee)
 - [deCONZ REST API - code](https://github.com/dresden-elektronik/deconz-rest-plugin) (for Raspbee and ConBee)
 - [Phoscon App Beta](https://github.com/dresden-elektronik/phoscon-app-beta) (a web app based on deCONZ REST API)
-- [Connecting XBee to Raspberry Pi](https://dzone.com/articles/connecting-xbee-raspberry-pi)
 - ZigBee Alliance has been renamed as [CSA (Connectivity Standards
   Alliance)](https://csa-iot.org/)
 - [Matter](https://csa-iot.org/all-solutions/matter/) is created by CSA and it
@@ -104,10 +94,6 @@ ____
     + it does not work with Home Assistant yet
   * WiFi
   * Bluetooth
-
-### Bluetooth
-
-- [Scan For BLE iBeacon Devices With Golang On A Raspberry Pi Zero W](https://www.thepolyglotdeveloper.com/2018/02/scan-ble-ibeacon-devices-golang-raspberry-pi-zero-w/)
 
 ## Camera
 

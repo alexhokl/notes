@@ -1,5 +1,4 @@
 - [Links](#links)
-- [Code reviews](#code-reviews)
 ____
 
 ### Links
@@ -11,10 +10,6 @@ ____
   project gets a new branch with that update. The CI tests kick in.
 - [Plot](https://observablehq.com/plot/getting-started) - a JavaScript library
   for creating charts; works with React, Vue, Svelte, and Node.js
-
-### Code reviews
-
-- [Type check is a code smell](http://blog.millermedeiros.com/type-check-is-a-code-smell/)
 
 ##### To inject jQuery into Chrome deugging console
 
