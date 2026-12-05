@@ -1407,6 +1407,7 @@ ____
 - 引っ越す (ひっこす) - to move (residence)
 - まいる - to go; to come; to call; aka 参る
 - 間に合う (まにあう) - to be in time (for); to serve the purpose
+- 見つかる (みつかる) - to be found; to be discovered
 - 役に立つ (やくにたつ) - to be useful; to be helpful
 - 痩せる (やせる) - to lose weight
 - 止む (やむ) - to cease; to stop; to be over
