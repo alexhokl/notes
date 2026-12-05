@@ -10,6 +10,7 @@
     + [IAM](#iam)
     + [Commitments](#commitments)
     + [Bucket](#bucket)
+    + [Device Run](#device-run)
   * [Concepts](#concepts)
     + [Service account](#service-account)
     + [Authentication on GCP](#authentication-on-gcp)
@@ -754,6 +755,132 @@ gcloud storage service-agent --project=$PROJECT_ID
 
 If any service agent is created, you can check the email address by `gcloud
 storage service-agent`
+
+### Device Run
+
+- it manages automation sessions (Android executables or instrumentation
+  tests) running on devices
+- local files of a submitted session are uploaded to bucket
+  `gs://$PROJECT_ID-devicerun` (created automatically) unless `--bucket-name`
+  is specified, in which case the bucket must already exist
+
+##### To list available devices
+
+```sh
+gcloud beta device-run devices list
+```
+
+##### To describe a device
+
+```sh
+gcloud beta device-run devices describe redfin_30
+```
+
+##### To list software versions
+
+Software versions include versions of Android Test Orchestrator which can be
+used in a session.
+
+```sh
+gcloud beta device-run software-versions list
+```
+
+or, to describe a version
+
+```sh
+gcloud beta device-run software-versions describe orchestrator-1-4-1
+```
+
+##### To run an Android executable
+
+```sh
+gcloud beta device-run sessions submit android-executable \
+  --device=$DEVICE_ID \
+  --executable=gs://$BUCKET_NAME/my_executable \
+  --executable-args=arg1,arg2 \
+  --bucket-name=$BUCKET_NAME
+```
+
+- `--executable` can be a local path (which will be uploaded) or a `gs://` path
+- `--device` can be repeated and one job is created per device type
+- `--executable-timeout` ranges from `1m` to `3h` (default `5m`)
+- `--async` returns without waiting for the session to complete
+- `--video`, `--bugreport` and `--dumpsys` takes `always` or `on-failure`
+- `--paths-to-pull` and `--other-files-to-push` transfer files from and to the
+  device
+- `--executable-args` is comma-separated; prefix it with `^SEP^` to use a
+  different separator
+
+##### To run instrumentation tests
+
+```sh
+gcloud beta device-run sessions submit instrumentation \
+  --location=us-central1 \
+  --device=$DEVICE_ID \
+  --target-app=gs://$BUCKET_NAME/app.apk \
+  --test=gs://$BUCKET_NAME/test.apk \
+  --bucket-name=$BUCKET_NAME
+```
+
+or, to install helper apps before and after the target app
+
+```sh
+gcloud beta device-run sessions submit instrumentation \
+  --location=us-central1 \
+  --device=$DEVICE_ID \
+  --pre-target-apps=gs://$BUCKET_NAME/helper.apk \
+  --target-app=gs://$BUCKET_NAME/app.apk \
+  --post-target-apps=gs://$BUCKET_NAME/plugin.apk \
+  --test=gs://$BUCKET_NAME/test.apk \
+  --bucket-name=$BUCKET_NAME
+```
+
+- `--apps` is deprecated in favour of `--pre-target-apps`, `--target-app` and
+  `--post-target-apps`
+- `--orchestrator-version auto` uses the default Android Test Orchestrator;
+  omitting it runs without the orchestrator
+- `--test-targets` restricts tests to run (such as
+  `class package_name.class_name#method_name` or `size small`)
+- `--instrumentation-timeout` ranges from `1m` to `3h` (default `5m`)
+- sharding
+  * `--sharding-option uniform` with `--uniform-sharding-count` (`1` to `20`
+    for physical devices, `1` to `200` for virtual devices)
+  * `--sharding-option smart` with `--smart-sharding-record-name` and
+    `--smart-sharding-target-duration` (`2m` to `1h`)
+- flaky tests
+  * `--flaky-test-attempts` (default `1`)
+  * `--flaky-test-retry-level` takes `shard` or `test`
+  * `--[no-]flaky-test-parallel-retry`
+
+##### To list sessions
+
+```sh
+gcloud beta device-run sessions list --location=us-central1
+```
+
+##### To describe a session
+
+```sh
+gcloud beta device-run sessions describe $SESSION --location=us-central1
+```
+
+or, to show full details instead of a summary
+
+```sh
+gcloud beta device-run sessions describe $SESSION --location=us-central1 --full
+```
+
+##### To wait for a session to complete
+
+```sh
+gcloud beta device-run sessions wait $SESSION --location=us-central1
+```
+
+##### To cancel a session
+
+```sh
+gcloud beta device-run sessions cancel $SESSION --location=us-central1
+```
 
 ## Concepts
 
