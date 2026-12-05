@@ -170,6 +170,8 @@ ____
   - explains what is machine learning
 - [Hugging Face](https://huggingface.co/)
   - a model hub
+  - [Access tokens](https://huggingface.co/settings/tokens)
+    - to create or manage tokens (e.g. `HF_TOKEN`, `hf auth login`)
 - [Standford CS229: Machine Learning by Andrew Ng](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
   - a lecture series on machine learning
 - [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide)
