@@ -20,7 +20,7 @@ ____
 
 ### Go
 
-- [EMBD](http://embd.kidoman.io/)
+- [EMBD](https://github.com/kidoman/embd)
 - [brian-armstrong/gpio](https://github.com/brian-armstrong/gpio)
 - [stianeikeland/go-rpio](https://github.com/stianeikeland/go-rpio)
 - [technomancers/piCamera](https://github.com/technomancers/piCamera)
@@ -29,7 +29,7 @@ ____
 
 ### .NET core
 
-- [.NET Core on Raspberry Pi](https://github.com/dotnet/core/blob/master/samples/RaspberryPiInstructions.md)
+- [.NET Core on Raspberry Pi](https://learn.microsoft.com/en-us/dotnet/iot/deployment)
 - [Running .NET Core on Raspberry Pi Raspbian](https://www.leowkahman.com/2017/07/16/running-dotnet-core-on-raspberry-pi-raspbian/)
 - [Build .NET Core apps for Raspberry Pi with Docker](https://blog.alexellis.io/dotnetcore-on-raspberrypi/) with an example of multi-stage docker Build
 
@@ -72,8 +72,8 @@ ____
 - [Comparing Google Assistant Library and Service](https://developers.google.com/assistant/sdk/overview#features)
 - [Google Assistant SDK - Release Notes](https://developers.google.com/assistant/sdk/release-notes)
 - [Guide: Google Assistant on Raspbian](https://www.raspberrypi.org/forums/viewtopic.php?t=188958)
-- [Dialogflow Basics](https://dialogflow.com/docs/getting-started/basics)
-- [Dialogflow - Supported Languages](https://dialogflow.com/docs/reference/language)
+- [Dialogflow Basics](https://docs.cloud.google.com/dialogflow/es/docs/basics)
+- [Dialogflow - Supported Languages](https://docs.cloud.google.com/dialogflow/es/docs/reference/language)
 - [Comparison of kits other than Raspberry Pi](https://developer.android.com/things/hardware/index.html)
 - [Extending the Google Assistant with Google Actions](https://developers.google.com/actions/extending-the-assistant)
 - [Google Action API](https://developers.google.com/actions/reference/rest/Shared.Types/AppRequest)
@@ -86,9 +86,9 @@ ____
 
 ### Zigbee
 
-- [RaspBee](https://www.dresden-elektronik.de/raspbee/)
+- [RaspBee](https://phoscon.de/en/raspbee)
 - [RaspBee - User Manual](https://www.dresden-elektronik.de/fileadmin/Downloads/Dokumente/Produkte/ZLL/RaspBee-BHB-en.pdf)
-- [ConBee](https://www.dresden-elektronik.de/conbee/)
+- [ConBee](https://phoscon.de/en/conbee)
 - [deCONZ REST API - documentation](http://dresden-elektronik.github.io/deconz-rest-doc/) (for Raspbee and ConBee)
 - [deCONZ REST API - code](https://github.com/dresden-elektronik/deconz-rest-plugin) (for Raspbee and ConBee)
 - [Phoscon App Beta](https://github.com/dresden-elektronik/phoscon-app-beta) (a web app based on deCONZ REST API)

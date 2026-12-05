@@ -14,7 +14,7 @@ ____
 # Links
 
 - [Troubleshooting
-  collector](https://github.com/open-telemetry/opentelemetry-collector/blob/main/docs/troubleshooting.md)
+  collector](https://opentelemetry.io/docs/collector/troubleshooting/)
 - [exporters of
   collectors](https://github.com/open-telemetry/opentelemetry-collector/tree/main/exporter)
 

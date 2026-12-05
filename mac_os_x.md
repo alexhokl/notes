@@ -25,5 +25,5 @@ diskutil eject /dev/disk2
 ##### To uninstall
 
 ```sh
-sh ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/uninstall.sh)"
 ```

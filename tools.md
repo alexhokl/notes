@@ -106,7 +106,7 @@ ____
 - [bellingcat/auto-archiver](https://github.com/bellingcat/auto-archiver) - a
   python tool to archive social media data
   * [an example
-    configuration](https://github.com/bellingcat/auto-archiver/blob/main/example.orchestration.yaml)
+    configuration](https://github.com/bellingcat/auto-archiver/blob/main/docs/source/example.orchestration.yaml)
 - [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu/) - a PDF processor written
   in Go
   * it can split, merge and validate PDFs
@@ -139,7 +139,7 @@ ____
   AI services
 - [yznts/dsh](https://github.com/yznts/dsh) - A set of command line database
   tools; it works with sqlite, postgresql but not MSSQL
-- [SSOReady](https://ssoready.com/) - it is open-sourced and can be self-hosted
+- [SSOReady](https://github.com/ssoready/ssoready) - it is open-sourced and can be self-hosted
   SSO solution; it does support SAML, OAuth2, OIDC; it has both SP- and
   IDP-initiated SAML support
   * [source code](https://github.com/ssoready/ssoready)
@@ -264,7 +264,7 @@ ____
 
 ### Health
 
-- [Nokia Health API](https://developer.health.nokia.com/api)
+- [Nokia Health API](https://developer.withings.com/api-reference/)
 
 ### Job search and hiring
 
@@ -373,7 +373,7 @@ ____
 
 ### PDF
 
-- [Stirling PDF](https://github.com/StirlingPDF/Stirling-PDF) - a docker image
+- [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) - a docker image
   for web-based PDF manipulation
 - [diffoscope](https://try.diffoscope.org/) - a tool to compare zip of any files
   or directories and it compares PDF well
@@ -468,7 +468,7 @@ ____
 
 - [Tomorrow.io](https://www.tomorrow.io/) - weather APIs serving personal and
   commercial use cases
-- [OpenWeatherWeb](http://openweathermap.org/API)
+- [OpenWeatherWeb](https://openweathermap.org/api)
 - [Windy](https://www.windy.com/) - weather forecast
 - [blitzortung](https://www.blitzortung.org/en/live_lightning_maps.php) -
   lightning map

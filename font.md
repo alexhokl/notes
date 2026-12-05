@@ -18,7 +18,7 @@ is that the font will be retrieve from the internet.
 ```css
 @font-face {
     font-family: "DejaVu Sans Mono Nerd";
-    src: url("https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/patched-fonts/DejaVuSansMono/Regular/complete/DejaVu%20Sans%20Mono%20Nerd%20Font%20Complete%20Mono.ttf");
+    src: url("https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/patched-fonts/DejaVuSansMono/DejaVuSansMNerdFontMono-Regular.ttf");
     font-weight: normal;
     font-style: normal;
 }

@@ -431,7 +431,7 @@ and the secret is mounted at `/run/secrets/super_secret`. To use the secret, it 
 
 #### Links
 
-- [Setting up your swarm](https://docs.docker.com/get-started/part4/#set-up-your-swarm)
+- [Setting up your swarm](https://docs.docker.com/engine/swarm/swarm-tutorial/)
 
 ##### To create a swarm manager
 
@@ -629,7 +629,7 @@ files directly.
 - [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy/)
   * Docker image
     + [quay.io](https://quay.io/repository/oauth2-proxy/oauth2-proxy)
-    + [chainguard](https://hub.docker.com/r/chainguard/oauth2-proxy)
+    + [chainguard](https://images.chainguard.dev/directory/image/oauth2-proxy/overview)
   * [documentation](https://oauth2-proxy.github.io/oauth2-proxy/)
   * it can be used to perform SSL termination or placed behind a reverse proxy
     with SSL termination

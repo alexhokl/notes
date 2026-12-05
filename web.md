@@ -76,7 +76,7 @@ To add a class in chrome on-the-fly, use "plus" button in inspect mode.
 
 ## HTML5
 
-- [DIVE INTO HTML5](http://diveintohtml5.info/)
+- [DIVE INTO HTML5](https://diveinto.html5doctor.com/)
 
 ## HTTP Headers
 

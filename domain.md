@@ -10,7 +10,7 @@ ____
 - [Add a DS Record
   GoDaddy](https://hk.godaddy.com/en/help/add-a-ds-record-23865) - To enable
   DNSSEC using 3rd party name server (such as Google Cloud DNS)
-- [domain check from zeit](https://zeit.co/domains)
+- [domain check from Vercel](https://vercel.com/products/domains)
 - [crt.sh](https://crt.sh/) - list of issued Let's Encrypt
   certificates
 - [Free Monitor Certificate expiry via

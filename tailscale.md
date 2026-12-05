@@ -50,7 +50,7 @@ ____
 ### QNAP NAS
 
 - [Access QNAP NAS from anywhere](https://tailscale.com/kb/1273/qnap/#supported-qnap-hardware)
-- [ivokub/tailscale-qpkg](https://github.com/ivokub/tailscale-qpkg/blob/master/Makefile)
+- [ivokub/tailscale-qpkg](https://github.com/tailscale/tailscale-qpkg)
   - use `./tailscale -socket var/run/tailscale/tailscaled.sock` to learn about
     all possible commands
 - path to executable `/share/CACHEDEV1_DATA/.qpkg/Tailscale/tailscale`

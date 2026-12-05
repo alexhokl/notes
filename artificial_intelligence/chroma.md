@@ -17,7 +17,7 @@ ____
 - embedding model is defined at the database creation time
   * by default, Chroma uses the Sentence Transformers `all-MiniLM-L6-v2` model
     to create embeddings (download of the model happens automatically)
-    ([reference](https://docs.trychroma.com/guides/embeddings#default:-all-minilm-l6-v2))
+    ([reference](https://docs.trychroma.com/docs/embeddings/embedding-functions))
   * when documents are added to the database, the embedding model (in form of
     embedding function) is used to convert the text to a vector
   * embedding model is also defined in query process as the query string

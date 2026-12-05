@@ -41,9 +41,9 @@
 ____
 
 The following notes is based on my
-[vimrc](https://github.com/alexhokl/.vim/blob/master/vimrc) and [these
+[vimrc](https://github.com/alexhokl/.vim) and [these
 configuration
-files](https://github.com/alexhokl/vim-alexhokl/tree/master/plugin)
+files](https://github.com/alexhokl/.vim/tree/master/lua/plugin)
 
 ## Links
 
@@ -674,7 +674,7 @@ Configuration is probably not required due to the use of plugin
 
 - [C#](https://github.com/honza/vim-snippets/blob/master/snippets/cs.snippets)
 - [Go](https://github.com/honza/vim-snippets/blob/master/snippets/go.snippets)
-- [Javascript](https://github.com/honza/vim-snippets/blob/master/snippets/javascript-es6-react.snippets)
+- [Javascript](https://github.com/honza/vim-snippets/tree/master/snippets/javascript)
 - [HTML](https://github.com/honza/vim-snippets/blob/master/snippets/html.snippets)
 - [Dart](https://github.com/honza/vim-snippets/blob/master/snippets/dart.snippets)
 - [markdown](https://github.com/honza/vim-snippets/blob/master/snippets/markdown.snippets)

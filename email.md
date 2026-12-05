@@ -327,5 +327,5 @@ look for `DKIM=pass` or `DKIM=ok`.
 
 # Troubleshooting
 
-- [Troubleshoot email delivery](https://support.rackspace.com/how-to/troubleshoot-email-delivery/)
+- [Troubleshoot email delivery](https://docs.rackspace.com/docs/troubleshoot-email-delivery)
 - [IP and domain reputation checker](https://check.spamhaus.org/)

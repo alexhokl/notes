@@ -622,7 +622,7 @@ used, or an error message if it cannot.
 ## Rerere
 
 - reuse recorded resolution
-- [reference](https://git-scm.com/blog/2010/03/08/rerere.html)
+- [reference](https://git-scm.com/book/en/v2/Git-Tools-Rerere)
 
 `git rerere`
 

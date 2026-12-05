@@ -78,7 +78,7 @@ ____
 ### Others
 
 - [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator)
-- [Docker image bitnami/kafka](https://github.com/bitnami/bitnami-docker-kafka)
+- [Docker image bitnami/kafka](https://github.com/bitnami/containers/tree/main/bitnami/kafka)
 - [edenhill/kafkacat](https://github.com/edenhill/kafkacat)
 - [wurstmeister/kafka-docker](https://github.com/wurstmeister/kafka-docker) Dockerfile for Apache Kafka
 - [Protocol Buffer](https://developers.google.com/protocol-buffers/docs/gotutorial)

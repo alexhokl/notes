@@ -31,7 +31,7 @@ ____
 # Links
 
 - [A Deep Dive into Kubernetes Metrics](https://blog.freshtracks.io/a-deep-dive-into-kubernetes-metrics-b190cc97f0f6)
-- [API Docs of `prometheus-operator`](https://github.com/coreos/prometheus-operator/blob/master/Documentation/api.md)
+- [API Docs of `prometheus-operator`](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api-reference/api.md)
 - [Kubernetes Metrics](https://help.sumologic.com/Metrics/Kubernetes_Metrics)
 - [cortex](https://github.com/cortexproject/cortex) - horizontally scalable,
   highly available, multi-tenant, long term storage for Prometheus
@@ -416,7 +416,7 @@ The workaround is to replace all `https` and `https-metrics` to `http` and
 On AKS, metrics of `coredns` do not get exposed via a service. To make it work
 with `ServiceMonitor` `coredns`, we need to modify `ports` section of service
 `kube-dns` in namespace `kube-system`
-([ref](https://github.com/weaveworks/eksctl/issues/936#issuecomment-521162563)).
+([ref](https://github.com/eksctl-io/eksctl/issues/936#issuecomment-521162563)).
 
 ```yaml
   ports:
@@ -474,7 +474,7 @@ created.
 
 Then, apply the file as a secret
 `kubectl -n monitoring create secret generic thanos-objstore-config --from-file=thanos.yaml=./thanos-azure.yaml`.
-([ref](https://github.com/coreos/prometheus-operator/blob/master/Documentation/thanos.md))
+([ref](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/platform/thanos.md))
 
 Add the following to `manifests/prometheus-prometheus.yaml`.
 
@@ -504,15 +504,15 @@ kubectl create -f manifest/
 ```
 
 Since `kube-scheduler` and `kube-controller-manager` are not visible to users
-on public cloud ([ref](https://github.com/coreos/prometheus-operator/issues/2437)),
+on public cloud ([ref](https://github.com/prometheus-operator/prometheus-operator/issues/2437)),
 the corresponding service monitors can be deleted.
 
 ```sh
 kubectl delete servicemonitor kube-scheduler kube-controller-manager
 ```
 
-To add [Thanos Query](https://thanos.io/components/query.md/) and
-[Thanos Store](https://thanos.io/components/store.md/).
+To add [Thanos Query](https://thanos.io/tip/components/query.md/) and
+[Thanos Store](https://thanos.io/tip/components/store.md/).
 
 ```sh
 git clone https://github.com/thanos-io/kube-thanos

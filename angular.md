@@ -20,8 +20,8 @@ ____
 -	[Service vs provider vs factory](https://stackoverflow.com/questions/15666048/angularjs-service-vs-provider-vs-factory)
 -	[Techniques for authentication in AngularJS applications](https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec)
 -	[Angular data table from Swimlane](http://swimlane.github.io/angular-data-table/)
--	[Lifecycle hooks in Angular 1.5](https://toddmotto.com/angular-1-5-lifecycle-hooks)
--	[Angular 1.6 is here, this is what you need to know](https://toddmotto.com/angular-1-6-is-here)
+-	[Lifecycle hooks in Angular 1.5](https://ultimatecourses.com/blog/angular-1-5-lifecycle-hooks)
+-	[Angular 1.6 is here, this is what you need to know](https://ultimatecourses.com/blog/angular-1-6-is-here)
 -	[Improving ng-repeat Performance with “track by”](http://www.codelord.net/2014/04/15/improving-ng-repeat-performance-with-track-by/)
 
 #### Checking AngularJS scope variables with inspector of a browser

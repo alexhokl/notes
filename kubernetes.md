@@ -403,7 +403,7 @@ where `node-shell` is a `krew` plugin and `your-node-name` get be retrieved by
 or without using a plugin,
 
 See [To SSH into one of the
-nodes](https://github.com/alexhokl/notes/blob/master/azure-cli.md#to-ssh-into-one-of-the-nodes)
+nodes](https://github.com/alexhokl/notes/blob/master/azure/cli.md#to-ssh-into-one-of-the-nodes)
 for steps to prepare a SSH key on Azure.
 
 Create a container in the cluster and prepare tools and directories.
@@ -1810,7 +1810,7 @@ curl -sSL https://raw.githubusercontent.com/alexhokl/notes/master/shell_scripts/
 - [Link to
   script](https://github.com/alexhokl/notes/blob/master/shell_scripts/create_kind_cluster.sh)
 - [Link to yaml used by the
-  script](https://github.com/alexhokl/notes/master/yaml/kind-cluster.yml)
+  script](https://github.com/alexhokl/notes/blob/master/yaml/kind-cluster.yml)
 
 To push an image to the Docker registry used by kind,
 (assuming the image is named `test:1.0`)

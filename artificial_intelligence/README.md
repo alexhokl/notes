@@ -191,7 +191,7 @@ ____
 - [site](https://www.continue.dev/)
 - [supported models](https://docs.continue.dev/chat/model-setup) and it supports
   Ollama; it supports Visual Studio Code and JetBrains IDEs
-- [config.json](https://docs.continue.dev/reference/)
+- [config.json](https://docs.continue.dev/reference)
 
 ## yt-dlp
 

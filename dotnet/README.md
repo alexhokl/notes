@@ -725,7 +725,7 @@ Note that the default timeout is 5 seconds.
 #### References
 
 - [ConfigureAwait FAQ](https://devblogs.microsoft.com/dotnet/configureawait-faq/)
-- [Should I await a Task with .ConfigureAwait(false)?](https://github.com/Microsoft/vs-threading/blob/master/doc/cookbook_vs.md#should-i-await-a-task-with-configureawaitfalse)
+- [Should I await a Task with .ConfigureAwait(false)?](https://github.com/microsoft/vs-threading/blob/main/docfx/docs/cookbook_vs.md#should-i-await-a-task-with-configureawaitfalse)
 - [There is no thread](https://blog.stephencleary.com/2013/11/there-is-no-thread.html)
 - [ASP.NET Core SynchronizationContext](https://blog.stephencleary.com/2017/03/aspnetcore-synchronization-context.html)
 - [Understanding the Whys, Whats, and Whens of ValueTask](https://devblogs.microsoft.com/dotnet/understanding-the-whys-whats-and-whens-of-valuetask/)
@@ -1259,7 +1259,7 @@ process runs.
 
 - [Fxcop rules](https://docs.microsoft.com/en-us/visualstudio/code-quality/fxcop-rule-port-status)
 - [StyleCopAnalyzers](https://github.com/DotNetAnalyzers/StyleCopAnalyzers)
-- [StyleCop rules](https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/DOCUMENTATION.md)
+- [StyleCop rules](https://github.com/DotNetAnalyzers/StyleCopAnalyzers/tree/master/documentation)
 
 #### Adding code analysis warnings to a project
 
@@ -1696,7 +1696,7 @@ following steps may be needed to get the stuff compile.
 
 - [asynkron/protoactor-dotnet](https://github.com/asynkron/protoactor-dotnet)
   - Nuget package name as `Proto.Actor`
-- [official documentation](https://proto.actor/docs/)
+- [official documentation](https://proto.actor/)
 - an implementation which claims to have a good balance between features of
   Microsoft Orleans and Akka.NET
 - an instance of actor in .NET can talk to another instance of actor written in
@@ -2347,7 +2347,7 @@ csharp_preserve_single_line_blocks = true
   </common>
 
   <log4net>
-    <!-- see http://logging.apache.org/log4net/release/config-examples.html for examples -->
+    <!-- see https://logging.apache.org/log4net/manual/configuration.html for examples -->
     <appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">
       <bufferSize value="1" />
       <connectionType value="System.Data.SqlClient.SqlConnection, System.Data, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
