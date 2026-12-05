@@ -10,13 +10,13 @@ jq '.[]'
 ##### To show a property in an array
 
 ```sh
-jq '.[] | .your-property-name'
+jq '.[] | .yourPropertyName'
 ```
 
 ##### To select items in an array with a property equals to a particular value
 
 ```sh
-jq '.[] | select(.your-property-name=="some-string")'
+jq '.[] | select(.yourPropertyName=="some-string")'
 ```
 
 ##### To select items in an array with a property containing a string
@@ -34,13 +34,16 @@ jq '.[] | select(.name | contains("search-term"))'
 ##### To select items in an array not with a property containing a string
 
 ```sh
-jq '.[] | select(.name | strings | test("search-term" | not))'
+jq '.[] | select(.name | strings | test("search-term") | not)'
 ```
+
+Note that a property name containing `-` has to be quoted, such as
+`."your-property-name"`; otherwise `-` is treated as subtraction.
 
 ##### To show multiple properties in an array
 
 ```sh
-jq '.[] | { name: .some-property, display: .some-other-property }'
+jq '.[] | { name: .someProperty, display: .someOtherProperty }'
 ```
 
 ##### To show only a particular item in an array
@@ -52,13 +55,13 @@ jq '.[6]'
 ##### To show the last 5 entries in an array
 
 ```sh
-jq '.[-5:][] | .property-name'
+jq '.[-5:][] | .propertyName'
 ```
 
 ##### To show a value without double quotes
 
 ```sh
-jq -r '.[] | .property-name'
+jq -r '.[] | .propertyName'
 ```
 
 ##### To show keys (property names) of an object
@@ -99,7 +102,14 @@ jq '.names | join(",")'
 
 ##### To use environment variables
 
-The trick is to use double quotes to wrap the query
+```sh
+jq -r --arg ip "$1" '.ipRules | .[] | select(.ipAddressOrRange==$ip) | .ipAddressOrRange'
+```
+
+or `env.SOME_VARIABLE` for an exported variable.
+
+or, use double quotes to wrap the query (shell variables are expanded but
+quoting gets error-prone)
 
 ```sh
 jq -r ".ipRules | .[] | select(.ipAddressOrRange==\"$1\") | .ipAddressOrRange"

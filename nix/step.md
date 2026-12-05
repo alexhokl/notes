@@ -8,7 +8,7 @@
   * [To check SSL certificate of a website](#to-check-ssl-certificate-of-a-website)
   * [To check expiration date of a SSL certificate](#to-check-expiration-date-of-a-ssl-certificate)
   * [To check domains of a certificate](#to-check-domains-of-a-certificate)
-  * [To create a certificate signed by a CA (and a private key)](#to-create-a-certificate-signed-by-a-ca-and-a-private-key)
+  * [To create a certificate signing request (and a private key)](#to-create-a-certificate-signing-request-and-a-private-key)
   * [To create a self-signed certificate](#to-create-a-self-signed-certificate)
 - [Certificate Authority](#certificate-authority)
   * [To generate a certificate and a private key for a domain using Let's Encrypt](#to-generate-a-certificate-and-a-private-key-for-a-domain-using-lets-encrypt)
@@ -45,14 +45,14 @@ step oauth --header --client-id $CLIENT_ID --client-secret $CLIENT_SECRET \
 To get just the access token
 
 ```sh
-step oauth --bear --client-id $CLIENT_ID --client-secret $CLIENT_SECRET \
+step oauth --bare --client-id $CLIENT_ID --client-secret $CLIENT_SECRET \
   --provider https://testing.com --listen :9999 --scope=api
 ```
 
 To get just the OIDC token
 
 ```sh
-step oauth --oidc --bear --client-id $CLIENT_ID --client-secret $CLIENT_SECRET \
+step oauth --oidc --bare --client-id $CLIENT_ID --client-secret $CLIENT_SECRET \
   --provider https://testing.com --listen :9999 --scope=api
 ```
 
@@ -116,7 +116,7 @@ step certificate inspect https://$DOMAIN --format json \
   | jq -r '.extensions.subject_alt_name.dns_names[]'
 ```
 
-### To create a certificate signed by a CA (and a private key)
+### To create a certificate signing request (and a private key)
 
 ```sh
 step certificate create -csr test.smallstep.com test.csr test.key

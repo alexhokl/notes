@@ -55,9 +55,9 @@ ____
 | <kbd>alt</kbd><kbd>d</kbd>              | to delete until the end of the current word include the current character |
 | <kbd>ctrl</kbd><kbd>x</kbd><kbd>e</kbd> | to edit the current command in default editor                             |
 | <kbd>alt</kbd><kbd>.</kbd>              | to paste the last argument of the last command                            |
-| <kbd>alt</kbd><kbd>2</kbd>              | to copy the 2nd argument of the last command                              |
+| <kbd>alt</kbd><kbd>2</kbd>              | followed by <kbd>alt</kbd><kbd>.</kbd>, to paste the 2nd argument of the last command |
 | <kbd>ctrl</kbd><kbd>/</kbd>             | to undo                                                                   |
-| <kbd>ctrl</kbd><kbd>_</kbd>             | to redo                                                                   |
+| <kbd>ctrl</kbd><kbd>_</kbd>             | to undo (same as <kbd>ctrl</kbd><kbd>/</kbd>; readline has no redo)        |
 | <kbd>ctrl</kbd><kbd>c</kbd>             | to quit the running program (SIGINT)                                      |
 | <kbd>ctrl</kbd><kbd>z</kbd>             | to stop the running program (SIGTSTP); resume with `fg` or `bg`           |
 | <kbd>ctrl</kbd><kbd>d</kbd>             | to send EOF; quits a REPL or the shell                                    |
@@ -119,9 +119,8 @@ $EDITOR `rg -l some_word`
 
 This opens all the files found by `rg` in the default editor.
 
-This is similar to `$()`, which is bash-specific, but it is also different where
-command substitution cannot be nested (which means substitution within
-substitution).
+This is the legacy form of `$()`. Both are POSIX, but backticks are hard to nest
+(substitution within substitution needs escaping), so `$()` is preferred.
 
 ### process substitution
 
@@ -162,6 +161,8 @@ wc **/*.txt
 ```sh
 ls .*
 ```
+
+Note that `.*` also matches `.` and `..` in bash older than 5.2.
 
 ### redirection
 
@@ -224,7 +225,7 @@ for f in ./production.*; do echo $f; done
 
 ```sh
 colours=(red green blue)
-for c in ${colours[*]}; do echo $c; done
+for c in "${colours[@]}"; do echo "$c"; done
 ```
 
 ##### To indirect reference an array in a loop
@@ -245,8 +246,8 @@ done
 ### if
 
 - `[ <condition> ]` is an old test where it works on all *-nix environment
-- `[[ <condition> ]]` is a new test where it works only on modern Linux
-    environment
+- `[[ <condition> ]]` is a new test which is a keyword of bash, zsh and ksh
+  (not POSIX `sh`)
 - `==` EQUAL operator (in new test only)
 - `&&` AND operator
 - `||` OR operator; for example `[ <condition1> ] || [ <condition2> ]`
@@ -254,7 +255,7 @@ done
 - `[ "$str1" = "$str2" ]` checks if `str1` equals `str2`
 - `[ "$str1" != "$str2" ]` checks if `str1` not equals `str2`
 - `[[ "$str1" == *"end" ]]` checks if `str1` ends with `end`
-- `[[ "${str1,,}" != "${str2,,}" ]]` checks if `str1` equals `str2` in
+- `[[ "${str1,,}" != "${str2,,}" ]]` checks if `str1` does not equal `str2` in
   a case-insensitive way
 - `[ -n "$str" ]` checks if `str` is not empty
 - `[ -z "$str" ]` checks if `str` is empty
@@ -262,11 +263,13 @@ done
 - `elif` else-if
 - `[ -d some-directory ]` checks if directory `some-directory` exists
 - `[ -f some-file ]` checks if file `some-file` exists
-- `[ -c some-file ]` checks if file `some-file` has contents
+- `[ -s some-file ]` checks if file `some-file` has contents
 - `[ -L some-link ]` checks if a symbolic link exists
 - `[ ! -f some-file ]` checks if file `some-file` not exists
-- `[ -f *suffix ]` checks if file with suffix `suffix` exists
-- `[ -z "${MY_VAR:-}" ]` checks if variable `MY_VAR` exists
+- `compgen -G '*suffix' > /dev/null` checks if file with suffix `suffix` exists
+  (`[ -f *suffix ]` fails when more than one file matches)
+- `[ -z "${MY_VAR:-}" ]` checks if variable `MY_VAR` is unset or empty
+- `[[ -v MY_VAR ]]` checks if variable `MY_VAR` is set
 
 ### function
 
@@ -289,7 +292,9 @@ done
   - append `|| true` to a command if immediate exit is not expected
 - `set -u` causes the bash shell to treat unset variables as an error and exit
   immediately
-- `set -o pipefail` ensure exit in first of the piped command
+- `set -o pipefail` makes a pipeline return the exit status of the last command
+  that failed (instead of the status of the last command), so a failure in any
+  piped command is caught
 
 ### variables
 
@@ -423,13 +428,13 @@ wpa_passphrase your-ssid your-strong-password
 
 ### Locales
 
-##### To show all installed locales and its metadata
+##### To show the current locale settings
 
 ```sh
 locale
 ```
 
-##### To show just locale
+##### To list all installed locales
 
 ```sh
 locale -a
@@ -440,7 +445,7 @@ locale -a
 ##### To show CUPS status information
 
 ```sh
-lpstat -a
+lpstat -t
 ```
 
 ### Images
@@ -454,13 +459,13 @@ convert -background transparent image.png -define icon:auto-resize=16,32,48,64,2
 ##### To convert a JPG file with a lower quality
 
 ```sh
-convert source.jpg -q 80 destination.jpg
+convert source.jpg -quality 80 destination.jpg
 ```
 
 ##### To convert a AVI file to MPEG-4 file
 
 ```sh
-ffmpeg -i video.avi -b 100k video.mp4
+ffmpeg -i video.avi -b:v 1M video.mp4
 ```
 
 ##### To convert an image to webp format
@@ -486,12 +491,18 @@ byzanz-record -d 20 -x 0 -y 0 -w 1920 -h 2160 -c ~/Pictures/screencast.gif
 ##### To record screen with mouse cursor in a WebM
 
 ```sh
-byzanz-record -d 20 -x 0 -y 0 -w 1920 -h 2160 ~/Pictures/screencast.webm
+byzanz-record -d 20 -x 0 -y 0 -w 1920 -h 2160 -c ~/Pictures/screencast.webm
 ```
 
 ### Timezones
 
 ##### To set timezone
+
+```sh
+sudo timedatectl set-timezone Asia/Hong_Kong
+```
+
+or, without systemd,
 
 ```sh
 sudo unlink /etc/localtime
@@ -503,7 +514,7 @@ sudo ln -s /usr/share/zoneinfo/Asia/Hong_Kong /etc/localtime
 ##### To reconfigure an installed package
 
 ```sh
-sudo dpkg-reconfigure locale
+sudo dpkg-reconfigure locales
 ```
 
 to configure locale.
@@ -541,7 +552,7 @@ killall your-program-name
 ##### To kill all processes with a name anywhere in its arguments
 
 ```sh
-pkill python3
+pkill -f python3
 ```
 
 ##### To manage jobs
@@ -565,7 +576,7 @@ disown -a && exit
 ##### To keep a job running after the terminal is closed
 
 ```sh
-nohup cmd
+nohup cmd &
 disown %1
 ```
 
@@ -592,5 +603,7 @@ top
 ##### To list most of the current network ports (or sockets)
 
 ```sh
-sudo netstat -tupln
+sudo ss -tulpn
 ```
+
+or, with the deprecated `net-tools`, `sudo netstat -tupln`.

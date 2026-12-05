@@ -1,6 +1,9 @@
 
 ____
 
+Note that `uniq` only compares adjacent lines; sort the input first (`sort
+some.txt | uniq`) unless it is already sorted (such as output of `ls`).
+
 ###### find unique file prefixes
 
 if the files are named like Day1.00202.jpg, Day2.02311.jpg, ...
@@ -20,24 +23,24 @@ mkdir $(ls | cut -d. -f1 | uniq)
 ###### to get only duplicate lines
 
 ```sh
-cat some.txt | uniq -d
+sort some.txt | uniq -d
 ```
 
 ###### to get only unique lines
 
 ```sh
-cat some.txt | uniq -u
+sort some.txt | uniq -u
 ```
 
 ###### to ignore case
 
 ```sh
-cat some.txt | uniq -i
+sort -f some.txt | uniq -i
 ```
 
 ###### to get count as well
 
 ```sh
-cat some.txt | uniq -c
+sort some.txt | uniq -c
 ```
 

@@ -10,8 +10,12 @@ echo Production | tr '[:upper:]' '[:lower:]'
 ##### To convert all files to use lower case file names
 
 ```sh
-for f in `find`; do mv -v "$f" "`echo $f | tr '[A-Z]' '[a-z]'`"; done
+find . -depth -name '*[A-Z]*' | while IFS= read -r f; do
+  mv -v "$f" "$(dirname "$f")/$(basename "$f" | tr '[:upper:]' '[:lower:]')"
+done
 ```
+
+`-depth` renames the contents of a directory before the directory itself.
 
 ##### To remove line feeds in a file
 

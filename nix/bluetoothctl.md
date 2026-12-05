@@ -18,6 +18,8 @@ Ensure the device to be paired is in a discoverable state.
 
 ```sh
 scan on
+pair BB:BB:BB:BB:BB:BB
+trust BB:BB:BB:BB:BB:BB
 connect BB:BB:BB:BB:BB:BB
 scan off
 ```

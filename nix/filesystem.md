@@ -10,7 +10,7 @@ ____
 
 ### Layers of file system
 
-![file system](./images/file_system.webp)
+![file system](../images/file_system.webp)
 
 Source: [Command Line
 Magic](https://mastodon.social/@climagic/110248394464668802)
@@ -34,7 +34,7 @@ sudo mkfs.ext4 /dev/sda2
 or to change to fat32 system,
 
 ```sh
-sudo mkfs.vfat /dev/sda2
+sudo mkfs.vfat -F 32 /dev/sda2
 ```
 
 ##### To label a partition
@@ -79,37 +79,37 @@ Assume `mdadm` has been installed.
 
 List block devices by using `lsblk`.
 
-If there is the volume is not managed by LVM (that is, no `lvm` appeared under
+If the volume is not managed by LVM (that is, no `lvm` appeared under
 `raid1`),
 
 ```sh
 sudo mount -o ro,noload /dev/md1 /mnt/your-mount-point/
 ```
 
-If it is managed by LVM, use `sudo lvdisplay` to allocate the volume label and
+If it is managed by LVM, use `sudo lvdisplay` to locate the volume label and
 execute the following (assuming `/dev/vg1/lv1`).
 
 ```sh
 sudo mount -o ro,noload /dev/vg1/lv1 /mnt/your-mount-point/
 ```
 
-Note: In case the volume to be mounted does not appeared as type `raid1` or
-`lvm`, it is likely the mounted as something like `/dev/md1`. We need to stop it
+Note: In case the volume to be mounted does not appear as type `raid1` or
+`lvm`, it is likely mounted as something like `/dev/md1`. We need to stop it
 first by `sudo mdadm --stop /dev/md1` and then re-assemble the array by
-`sudo mdadm --assemble --run --readonly --force /dev/md0 /dev/sda3`.
+`sudo mdadm --assemble --run --readonly --force /dev/md1 /dev/sda3`.
 
 ### Directories
 
 ##### To create a temporary directory
 
 ```sh
-mktemp
+mktemp -d
 ```
 
 or to save the directory path to a variable as well,
 
 ```sh
-TEMP_DIR=$(mktemp)
+TEMP_DIR=$(mktemp -d)
 ```
 
 ### Encrypted drive
@@ -146,7 +146,7 @@ or
 ```sh
 sudo umount /dev/debian-iMac-vg/root
 sudo lvchange -an debian-iMac-vg/root
-sudo cryptsetup luksClose encrypted_device
+sudo cryptsetup luksClose old_hdd
 ```
 
 ##### To create an encrypted partition
@@ -154,7 +154,7 @@ sudo cryptsetup luksClose encrypted_device
 ```sh
 sudo dd if=/dev/urandom of=/dev/sda bs=4M status=progress
 sudo fdisk /dev/sda # erase and create a partition
-sudo cryptsetup luksFormat /dev/sda
+sudo cryptsetup luksFormat /dev/sda1
 sudo cryptsetup luksOpen /dev/sda1 secret
 sudo mkfs.ext2 /dev/mapper/secret -L your-label
 ```

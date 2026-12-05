@@ -1,7 +1,7 @@
 
 ____
 
-##### To have some parts of a line delimited) by a character
+##### To have some parts of a line delimited by a character
 
 to have part 2 and 4 from a line delimited by a space
 
@@ -37,7 +37,7 @@ The above returns the second element and after.
 cat file.txt | cut -b 1-4
 ```
 
-The above will extract the first characters assuming they are all single byte
+The above will extract the first 4 characters assuming they are all single byte
 characters.
 
 ##### To replace delimiters

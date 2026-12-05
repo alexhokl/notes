@@ -26,7 +26,9 @@ ___
 - full file-system encryption
   * using the ChaCha20-Poly1305 cipher
 - native compression
-  * via LZ4, gzip, Zstandard, snapshots, CRC32C and 64-bit checksums
+  * via LZ4, gzip and Zstandard
+- checksums
+  * CRC32C and 64-bit checksums
 - it can span block devices including in RAID configurations
 - snapshots
   * not implemented by cloning a copy-on-write tree, but by adding a version

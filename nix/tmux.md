@@ -20,8 +20,8 @@ Note that the prefix key is <kbd>ctrl</kbd><kbd>z</kbd>.
 | , | rename the current window |
 | arrow keys | switch pane |
 | alt + arrow keys | resize pane |
-| alt-F | fullscreen |
-| alt-f | exit fullscreen |
+| f | toggle fullscreen (zoom) of the current pane |
+| ctrl-z | switch to the last window |
 | [ | to enter copy mode, <kbd>space</kbd> to start select visually, <kbd>enter</kbd> to end selection and copy |
 | ] | to paste the current buffer |
 | = | to select a buffer and paste its content |

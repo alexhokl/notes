@@ -23,14 +23,14 @@ ____
 
 ## Key generation
 
-###### To generate a cert for accessing a remote server via SSH
+###### To generate a key pair for accessing a remote server via SSH
 
 Assuming `app-test.aws.com` is the remote server to be accessed.
 
 ```sh
 SSH_KEY_NAME=app-test
 ssh-keygen -t ed25519 -C $SSH_KEY_NAME -f $HOME/.ssh/$SSH_KEY_NAME
-ssh-copy-id -i $SSH_KEY_NAME.pub app@app-test.aws.com
+ssh-copy-id -i $HOME/.ssh/$SSH_KEY_NAME.pub app@app-test.aws.com
 ssh -i $HOME/.ssh/$SSH_KEY_NAME app@app-test.aws.com
 ```
 
@@ -43,7 +43,7 @@ usually there is a web UI to add these public SSH keys.
 
 ## Key management
 
-##### To list public keys in the currently inserted Yubikeys
+##### To list public keys in the agent (including keys of inserted Yubikeys via gpg-agent)
 
 ```sh
 ssh-add -L
@@ -65,14 +65,17 @@ scp -i cert-to-server.pem -r app@app-test.aws.com:/server/path/ ./destination-pa
 
 ## Configuration
 
-###### To disable password loging
+###### To disable password login
 
-Edit `/etc/ssh/sshd_config` and create or change the following entries with `no` va lues
+Edit `/etc/ssh/sshd_config` and create or change the following entries with `no` values
 
 ```
-ChallengeResponseAuthentication no
+KbdInteractiveAuthentication no
 PasswordAuthentication no
 ```
+
+Note that `KbdInteractiveAuthentication` replaces the deprecated
+`ChallengeResponseAuthentication` since OpenSSH 8.7.
 
 and reload sshd
 
@@ -92,7 +95,7 @@ to map port 5601 from a remote machine to port 8080 of a local machine and
 without executing any commands
 
 ```sh
-ssh -LN 8080:127.0.0.1:5601 username@remote-machine
+ssh -N -L 8080:127.0.0.1:5601 username@remote-machine
 ```
 
 to map port 5601 from a local machine to port 8080 of a remote machine

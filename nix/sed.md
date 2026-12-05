@@ -2,6 +2,9 @@
 - [Specific cases](#specific-cases)
 ____
 
+Note that `-i` here is GNU sed. On macOS (BSD sed), `-i` takes a backup suffix
+(`sed -i '' -e ...`); `sed -i -e ...` creates a backup file ending with `-e`.
+
 ### General usage
 
 ##### replace words in a file
@@ -64,7 +67,7 @@ To extract 1st, 3rd, 5th, ... line from a file
 sed -n 1~2p some.txt
 ```
 
-To extract 2st, 5th, 8th, ... line from a file
+To extract 2nd, 5th, 8th, ... line from a file
 
 ```sh
 sed -n 2~3p some.txt

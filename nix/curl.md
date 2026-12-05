@@ -103,13 +103,13 @@ curl https://xyz.com/instructions.pdf -o guide.pdf
 curl -c issued_cookies.txt http://localhost/testing
 ```
 
-###### Slient mode
+###### Silent mode
 
 ```sh
 curl -s http://localhost/testing
 ```
 
-###### Slient mode but showing errors
+###### Silent mode but showing errors
 
 ```sh
 curl -sS http://localhost/testing

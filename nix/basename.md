@@ -19,7 +19,7 @@ basename /home/user/something.txt .txt
 returns `something`
 
 
-To return without newline (by default)
+To end the output with NUL instead of newline
 
 ```sh
 basename -z /home/user/something.txt

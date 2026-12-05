@@ -24,7 +24,7 @@ getent hosts alexhokl.com
 ###### To add an IP address to an interface
 
 ```sh
-sudo ip addr add 192.168.123.123 dev eth1
+sudo ip addr add 192.168.123.123/24 dev eth1
 ```
 
 Note that this does not override DHCP server and the IP might be lost once
@@ -36,16 +36,18 @@ after the interface is turned off.
 sudo ip addr del 192.168.123.123/24 dev eth1
 ```
 
-###### To change an interface to use static IP
+###### To change an interface to use static IP (until reboot)
 
 ```sh
-sudo ifconfig eth0 192.168.300.300 netmask 0.0.0.0 up
+sudo ip addr flush dev eth0
+sudo ip addr add 192.168.1.50/24 dev eth0
+sudo ip route add default via 192.168.1.1
 ```
 
 ###### To change an interface to use DHCP
 
 ```sh
-sudo ifconfig eth0 0.0.0.0 0.0.0.0 && sudo dhclient
+sudo ip addr flush dev eth0 && sudo dhclient eth0
 ```
 
 ###### To enable a network interface
@@ -66,10 +68,10 @@ sudo ip link set eth1 down
 ip route show
 ```
 
-or,
+or, with the deprecated `net-tools`,
 
 ```sh
-route
+route -n
 ```
 
 ###### To add a temporary static route
@@ -87,11 +89,11 @@ sudo ip route del 10.10.20.0/24
 ##### To direct all traffic to an interface
 
 ```sh
-route add default dev ppp0
+sudo ip route add default dev ppp0
 ```
 
 and, to remove such a rule
 
 ```sh
-route del default dev ppp0
+sudo ip route del default dev ppp0
 ```

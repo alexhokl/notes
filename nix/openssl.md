@@ -36,26 +36,27 @@ rm cert.pem selfsigned.key
 openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt
 ```
 
-or, to include a password
+or, to encrypt the private key with a password
 
 ```sh
-openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt -passin pass:YourSecurePassword
+openssl req -x509 -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt -passout pass:YourSecurePassword
 ```
 
 or, to include a configuration file to avoid command line prompts
 
 ```sh
-openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt -passin pass:YourSecurePassword -config gen.conf
+openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt -config gen.conf
 ```
 
 or, to include configurations as command line parameters
 
 ```sh
-openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt -passin pass:YourSecurePassword -subj "/C=US/ST=NY/L=NewYork/O=Testing/CN=localhost"
+openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out selfsigned.crt -subj "/C=US/ST=NY/L=NewYork/O=Testing/CN=localhost"
 ```
 
 Note that `-nodes` stands for "no DES" where the user will not be asked for
-a password to encrypt the private key.
+a password to encrypt the private key. In OpenSSL 3, `-nodes` is deprecated in
+favour of `-noenc`.
 
 ##### To generate key pair using elliptic curve P-256
 
@@ -67,17 +68,20 @@ openssl ec -in k.prv -pubout -out k.pub
 Note that this is equivalent to using [smallstep
 CLI](https://github.com/alexhokl/notes/blob/master/nix/step.md#to-generate-key-pair-using-elliptic-curve).
 
-##### To extract public key from a certficiate
+##### To extract public key from a certificate
 
 ```sh
 openssl x509 -pubkey -noout -in selfsigned.crt | tee selfsigned.pub
 ```
 
-##### To convert CRT TO PEM
+##### To convert a DER-encoded CRT to PEM
 
 ```sh
-openssl x509 -in selfsigned.crt -out selfsigned.pem -outform PEM
+openssl x509 -inform DER -in selfsigned.crt -out selfsigned.pem -outform PEM
 ```
+
+Note that a `.crt` file is often PEM-encoded already (it starts with
+`-----BEGIN CERTIFICATE-----`).
 
 ##### To generate pfx (or .p12) from a private key and its corresponding certificate
 
@@ -85,7 +89,8 @@ openssl x509 -in selfsigned.crt -out selfsigned.pem -outform PEM
 openssl pkcs12 -export -out selfsigned.pfx -inkey selfsigned.key -in selfsigned.crt
 ```
 
-or, if password is required for the key
+or, to protect the pfx with a password (use `-passin` if the private key is
+encrypted)
 
 ```sh
 openssl pkcs12 -export -out selfsigned.pfx -inkey selfsigned.key -in selfsigned.crt -passout pass:YourSecurePassword
@@ -100,7 +105,7 @@ openssl pkcs12 -in selfsigned.pfx -nocerts -out selfsigned.key
 Note that you will be asked the password for `pfx` and a new password for the
 extracted keys.
 
-##### To extract certifcate from pfx
+##### To extract certificate from pfx
 
 ```sh
 openssl pkcs12 -in selfsigned.pfx -clcerts -nokeys -out selfsigned.crt
@@ -123,5 +128,5 @@ strongP@ssw0rd
 ##### To generate a password conform to Apache
 
 ```sh
-openssl passwd -apr1 >> htpasswd
+printf 'your-username:%s\n' "$(openssl passwd -apr1)" >> htpasswd
 ```

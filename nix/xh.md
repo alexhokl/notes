@@ -22,7 +22,7 @@ xh post --auth $CLIENT_ID:$CLIENT_SECRET -b -f https://localhost/connect/token g
 where `-b` is to print response body only and `-f` is to serialise data as form
 data instead of JSON.
 
-##### To pass a bear token
+##### To pass a bearer token
 
 ```sh
 xh -A bearer -a $TOKEN http://localhost/testing
@@ -56,7 +56,7 @@ xh -h http://localhost/testing
 which is similar to
 
 ```sh
-curl -i http://localhost/testing
+curl -s -D - -o /dev/null http://localhost/testing
 ```
 
 ##### To show only response body in the output

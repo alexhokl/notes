@@ -31,7 +31,13 @@ nmcli dev wifi connect "Your SSID"
 or with password
 
 ```sh
-nmcli dev wifi connect "Your SSID" -a
+nmcli dev wifi connect "Your SSID" password "Your password"
+```
+
+or, to be prompted for the password
+
+```sh
+nmcli -a dev wifi connect "Your SSID"
 ```
 
 ### To establish a connection

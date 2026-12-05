@@ -10,7 +10,7 @@ grep "term1\|term2" some.txt
 ##### To find files with a wording and a particular extension
 
 ```sh
-grep search-term -r --include \*.{html,js} app/directory
+grep search-term -r --include=\*.{html,js} app/directory
 ```
 
 ##### To search for hidden files
@@ -18,6 +18,8 @@ grep search-term -r --include \*.{html,js} app/directory
 ```sh
 grep search-term --exclude-dir=.. -r .*
 ```
+
+Note that `.*` also matches `.` and `..` in bash older than 5.2.
 
 ##### To search and ignore binary files
 
@@ -49,7 +51,7 @@ grep -E '^token'
 grep -A 2 search-term
 ```
 
-This show 2 lines before the match (that is, a total of 3 lines).
+This shows 2 lines after the match (that is, a total of 3 lines).
 
 ##### To show lines before the match
 
@@ -57,7 +59,7 @@ This show 2 lines before the match (that is, a total of 3 lines).
 grep -B 2 search-term
 ```
 
-This show 2 lines before the match (that is, a total of 3 lines).
+This shows 2 lines before the match (that is, a total of 3 lines).
 
 ##### To show lines before and after the match
 
@@ -65,5 +67,5 @@ This show 2 lines before the match (that is, a total of 3 lines).
 grep -C 2 search-term
 ```
 
-This show 2 lines before and after the match (that is, a total of 5 lines).
+This shows 2 lines before and after the match (that is, a total of 5 lines).
 

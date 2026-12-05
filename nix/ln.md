@@ -13,8 +13,9 @@ to remove the file if it exists in the path of the link
 ln -sf /path/to/target /path/to/link
 ```
 
-to treat the link as a normal file
+to replace an existing link which points to a directory (without `-n`, a new
+link is created inside that directory)
 
 ```sh
-ln -sn /path/to/target /path/to/link
+ln -sfn /path/to/target /path/to/link
 ```

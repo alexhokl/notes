@@ -11,7 +11,7 @@ ____
 awk -F':' '{ print $1 }' /etc/passwd
 ```
 
-Note that the default delimiter is space.
+Note that the default delimiter is any run of whitespace (spaces and tabs).
 
 ### to extract certain lines in a file
 
@@ -20,10 +20,11 @@ awk '$9 == 500 {print $0} ' /var/log/httpd/access.log
 ```
 
 ```sh
-awk '/^Mem:/ { print $3 "/" $2 }'
+free -h | awk '/^Mem:/ { print $3 "/" $2 }'
 ```
 
-it prints the second and third element of the line started with `Mem:`
+it prints the third and the second element (used/total) of the line started
+with `Mem:`
 
 ### to find multiple words in a file
 

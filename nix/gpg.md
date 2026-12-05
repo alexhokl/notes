@@ -107,10 +107,9 @@ gpg --keyserver pgp.mit.edu --send-key $KEYID
 gpg --gen-key
 ```
 
-and select "RSA and RSA", select 4096 as keysize, select "key does not expire",
-    and enter email address for this key
+and enter name and email address; default algorithm and expiry are used.
 
-or, to generate a full featured key
+or, to choose the algorithm, key size and expiry
 
 ```sh
 gpg --full-generate-key
@@ -176,7 +175,7 @@ gpg --verify signature.asc content.txt
 gpg -c something.txt
 ```
 
-##### To encrypt with one of the store public keys
+##### To encrypt with one of the stored public keys
 
 ```sh
 gpg -e something.txt
@@ -224,7 +223,7 @@ system will have no keys.
 ##### To check if a local agent is running
 
 ```sh
-gpgconf --list-components | grep gpg-agent
+pgrep -l gpg-agent
 ```
 
 # Yubikey
@@ -237,25 +236,28 @@ gpgconf --list-components | grep gpg-agent
 
 ### PINs
 
-To reset admin PIN
+To change admin PIN
 
 ```sh
 ykman openpgp access change-admin-pin
 ```
 
-To reset PIN
+To change PIN
 
-```
+```sh
 ykman openpgp access change-pin
 ```
 
-Note that the deafult admin PIN is `12345678` and the default PIN is `123456`.
+Note that the default admin PIN is `12345678` and the default PIN is `123456`.
 
-To reset the admin PIN
+To reset the OpenPGP applet (all PINs back to default)
 
 ```sh
 ykman openpgp reset
 ```
+
+> [!WARNING]
+> This deletes all keys stored in the OpenPGP applet of the Yubikey.
 
 To unblock the PIN using admin PIN
 
@@ -264,7 +266,7 @@ ykman openpgp access unblock-pin --admin-pin -
 ```
 
 > [!NOTE]
-> This is old inforamtion.
+> This is old information.
 >
 > The GPG interface is separate from other modules on a Yubikey such as the PIV
 > interface. The GPG interface has its own PIN, Admin PIN, and Reset Code.
@@ -306,7 +308,7 @@ To add a new set of subkeys,
 
 ```sh
 KEY_TYPE=rsa4096
-EXPIRATION=2025-01-01
+EXPIRATION=2y
 CERTIFY_PASS=passphrase_of_master_key
 KEYFP=$(gpg -k --with-colons $KEYID | awk -F: '/^fpr:/ { print $10; exit }')
 for SUBKEY in sign encrypt auth ; do \
@@ -356,7 +358,7 @@ CONFIG_DIR=$(gpgconf --list-dirs homedir)
 gpg --with-keygrip --list-secret-keys $KEYID \
   | grep Keygrip \
   | awk '{print $3}' \
-  | xargs -n 1 -I % rm "$CONFIG_DIR/private-keys-v1.d/%.key" 2> /dev/null
+  | xargs -I % rm "$CONFIG_DIR/private-keys-v1.d/%.key" 2> /dev/null
 ```
 
 > [!NOTE]
@@ -398,9 +400,9 @@ EOF
 The exported public key can be uploaded onto a key server (Note that network
 connection of `pgp.mit.edu` can be pretty bad and upload via a browser can be
 used instead). Once upload has been completed, [import the public from key
-server](./gpg.md#to-upload-a-public-key-to-key-server) again and test if the
+server](./gpg.md#to-import-a-public-key-from-key-server) again and test if the
 Yubikey can be used properly. Once the tests looks good, the public key can be
-further uploaded onto sites such as `github.com`. Since the public contains
+further uploaded onto sites such as `github.com`. Since the public key contains
 information on the subkeys, update is required on those sites. To setup other
 machines, remove  the existing key and delete all keygrips and import the new
 public key from the key server.

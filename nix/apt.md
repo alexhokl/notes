@@ -62,14 +62,15 @@ apt dist-upgrade
 This ensures dependencies are properly installed but it may remove existing
 un-used packages.
 
-##### To list keys used by APT
+##### To add a key of a third-party repository
+
+`apt-key` is deprecated (and the SKS keyserver pool is shut down). Store the key
+in a keyring and reference it from the source entry instead.
 
 ```sh
-apt-key list
-```
-
-##### To add key to be used by APT from key server
-
-```sh
-apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 3653E21064B19D134466702E43D5C49532CBA1A9
+sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://example.com/repo-key.asc | sudo gpg --dearmor -o /etc/apt/keyrings/example.gpg
+echo "deb [signed-by=/etc/apt/keyrings/example.gpg] https://example.com/apt stable main" \
+  | sudo tee /etc/apt/sources.list.d/example.list
+sudo apt update
 ```

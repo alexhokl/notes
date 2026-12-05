@@ -1,7 +1,7 @@
 
 ____
 
-##### to list directories with tailing slash
+##### to list directories with trailing slash
 
 ```sh
 ls -F

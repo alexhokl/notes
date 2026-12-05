@@ -2,12 +2,12 @@
 - [To allow SSH traffic](#to-allow-ssh-traffic)
 - [To enable](#to-enable)
 - [To disable](#to-disable)
-- [To show routes configured](#to-show-routes-configured)
+- [To show rules configured](#to-show-rules-configured)
 - [To delete a rule](#to-delete-a-rule)
 - [To allow a port range](#to-allow-a-port-range)
 - [To allow a port from access from an IP range](#to-allow-a-port-from-access-from-an-ip-range)
 - [To allow access to a port using an interface](#to-allow-access-to-a-port-using-an-interface)
-- [To allow fast peer-to-peer access for Tailsacle](#to-allow-fast-peer-to-peer-access-for-tailsacle)
+- [To allow fast peer-to-peer access for Tailscale](#to-allow-fast-peer-to-peer-access-for-tailscale)
 ____
 
 ### To check status
@@ -34,7 +34,7 @@ sudo ufw enable
 sudo ufw disable
 ```
 
-### To show routes configured
+### To show rules configured
 
 ```sh
 sudo ufw status numbered
@@ -72,7 +72,7 @@ sudo ufw allow from 192.168.1.0/24 to any port 22
 sudo ufw allow in on tailscale0 to any port 22
 ```
 
-### To allow fast peer-to-peer access for Tailsacle
+### To allow fast peer-to-peer access for Tailscale
 
 ```sh
 sudo ufw allow 41641/udp

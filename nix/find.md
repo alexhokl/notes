@@ -1,7 +1,7 @@
 
 ____
 
-To avoid issues with root directory, enclose search term with quotes.
+Enclose search terms with quotes to stop the shell from expanding the glob.
 
 ##### to find files and directories with name
 
@@ -66,17 +66,26 @@ find . -name '*.md' -name 'README.*'
 ##### To limit the depth of search
 
 ```sh
-find . -name '*.json' -maxdepth 2
+find . -maxdepth 2 -name '*.json'
 ```
 
 ##### To limit the file size
+
+To find files of exactly 100 bytes
 
 ```sh
 find . -type f -size 100c
 ```
 
+To find files larger than 100 KiB (use `-` for smaller than)
+
+```sh
+find . -type f -size +100k
+```
+
 Note that `c` stands for byte, `w` stands for word (2 bytes), `k` stands for
-kilo-bytes, `M` stands for mega-bytes and `G` stands for giga-bytes.
+kibibytes, `M` stands for mebibytes and `G` stands for gibibytes; sizes are
+rounded up to the unit before comparison.
 
 ##### To find with last modified date
 
@@ -92,11 +101,14 @@ To look for files modified in the last 24 hours
 find . -type f -mtime -1
 ```
 
-To look for files modified more than 24 hours
+To look for files modified more than 24 hours ago
 
 ```sh
-find . -type f -mtime +1
+find . -type f -mtime +0
 ```
+
+Note that `-mtime +1` means at least 48 hours ago, as the age is rounded down
+to whole days.
 
 ##### To replace CRLF (Windows) line-endings with LF (Unix)
 

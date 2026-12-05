@@ -1,10 +1,10 @@
-- [Convertions](#convertions)
+- [Conversions](#conversions)
   * [From 1024-based numbers](#from-1024-based-numbers)
 - [Formatting](#formatting)
   * [Padding](#padding)
 ____
 
-# Convertions
+# Conversions
 
 ## From 1024-based numbers
 

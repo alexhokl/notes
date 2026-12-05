@@ -6,8 +6,6 @@ ___
 Note that this is referring to `column` on Linux and MacOS may not have all the
 options.
 
-```sh
-
 ##### To list items in columns
 
 ```sh

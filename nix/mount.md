@@ -23,6 +23,6 @@ sudo mount -t ntfs-3g /dev/sdc1 /home/current-user/hdd
 ##### To mount a NFS drive
 
 ```sh
-sudo mount -t nfs 192.168.300.300:/home/current-user/directory $HOME/remote-directory
+sudo mount -t nfs 192.168.1.100:/home/current-user/directory $HOME/remote-directory
 ```
 

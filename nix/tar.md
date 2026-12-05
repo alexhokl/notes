@@ -8,10 +8,10 @@ tar xvzf compressed.tar.gz -C some-directory
 ```
 
 ```sh
-tar xf compressed.xz -C some-directory/
+tar xf compressed.tar.xz -C some-directory/
 ```
 
-###### To create a zip from a directory
+###### To create a gzipped tarball from a directory
 
 ```sh
 tar cvzf compressed.tar.gz some-directory/
