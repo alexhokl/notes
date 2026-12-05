@@ -155,7 +155,7 @@ angular
 
 #### Migrating Angular 1.5 application in ES6 to Angular 2.0
 
-This documents the steps involved in such a migration (see [Migrating Angular 1 Applications to Angular2 in 5 Simple Steps](https://vsavkin.com/migrating-angular-1-applications-to-angular-2-in-5-simple-steps-40621800a25b)).
+This documents the steps involved in such a migration.
 
 See [Addicted to AngularJS?](https://www.youtube.com/watch?v=RyY8Brjs-Hg) for a brief introduction on mixing AngularJS and Angular
 

@@ -702,8 +702,7 @@ never `== nil` although its value can be `nil`.
 
 Thus, function parameters of interface type should not be a pointer as a normal
 interface parameter can accept both pointer and value. Function receiver (the
-parameter before function name) is the only exception. (see [Go interfaces and
-pointers](https://medium.com/@saiyerram/go-interfaces-pointers-4d1d98d5c9c6))
+parameter before function name) is the only exception.
 
 For examples on pointers, see
 [alexhokl/go-pointers](https://github.com/alexhokl/go-pointers)

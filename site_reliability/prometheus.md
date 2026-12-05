@@ -30,7 +30,6 @@ ____
 
 # Links
 
-- [A Deep Dive into Kubernetes Metrics](https://blog.freshtracks.io/a-deep-dive-into-kubernetes-metrics-b190cc97f0f6)
 - [API Docs of `prometheus-operator`](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api-reference/api.md)
 - [Kubernetes Metrics](https://help.sumologic.com/Metrics/Kubernetes_Metrics)
 - [cortex](https://github.com/cortexproject/cortex) - horizontally scalable,

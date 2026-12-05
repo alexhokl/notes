@@ -218,7 +218,6 @@ ____
 
 ### Cryptography
 
-- [CBOR playground](https://cbor.me/)
 - [GitHub user public keys](https://github.com/alexhokl.keys)
 
 ### Data
@@ -331,9 +330,6 @@ ____
 
 ### Monitoring
 
-- [Akita](https://www.akitasoftware.com/) - API monitoring (sort of like
-  proxying the endpoints); currently supports HTTP; gPRC and GraphQL are coming
-  soon
 - [logz.io](https://logz.io/) - log management, infrastructure monitoring,
   cloud SIEM
 

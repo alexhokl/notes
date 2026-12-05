@@ -687,9 +687,6 @@ buy?](https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88
 
 ## Bullshit detection
 
-Reference: [Introductory bullshit detection for non-technical
-managers](https://itsyourturnblog.com/introductory-bullshit-detection-for-non-technical-managers-7c7a9e54afee)
-
 - having a rough idea of how it works from the direct report is not good enough
   * it is better to understand how it works
 - What problem are you actually trying to solve?

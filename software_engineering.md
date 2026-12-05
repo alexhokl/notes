@@ -428,8 +428,8 @@ References
       can change the project focus and direction, and you need to hear about
       project status, but also how the team is taking in new information to
       inform future work.
-- [Five Ways to Optimise Your Team Performance - Without having to go full Agile
-  mode](https://medium.com/@danielapetruzalek/five-quick-wins-to-optimise-your-team-performance-21745a348c82)
+- Five Ways to Optimise Your Team Performance - Without having to go full Agile
+  mode
   - Ticket creation
     - When passing a ticket from one stage to another, it’s important to remove
       yourself from the ticket so everyone know that they can pick them up to

@@ -41,8 +41,6 @@ ____
 ### Kafka
 
 - [Documentation](https://kafka.apache.org/documentation/)
-- [Ecosystem](https://cwiki.apache.org/confluence/display/KAFKA/Ecosystem)
-- [Clients](https://cwiki.apache.org/confluence/display/KAFKA/Clients)
 
 ### Confluent
 

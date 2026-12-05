@@ -22,10 +22,6 @@ ____
   - [installation guides](https://community.torproject.org/relay/setup/bridge/)
   - [find a bridge and use a bridge](https://bridges.torproject.org/)
   - [manual](https://tb-manual.torproject.org/bridges/)
-  - [moat](https://support.torproject.org/glossary/moat/) - an interactive tool
-    you can use to get bridges from within Tor Browser. It uses domain fronting
-    to help you circumvent censorship. Moat also employs a Captcha to prevent
-    a censor from quickly blocking all of the bridges
 - [WebTunnel Bridge](https://community.torproject.org/relay/setup/webtunnel/)
   * pluggable transport designed to mimic encrypted web traffic (HTTPS)
   * by wrapping the payload connection into a WebSocket-like HTTPS connection,

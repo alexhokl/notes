@@ -41,7 +41,6 @@ ____
   commands](https://www.raspberrypi.org/documentation/usage/camera/raspicam/README.md)
 - [Getting started with camera - official
   guide](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
-- [Pimoroni Enviro pHAT](https://shop.pimoroni.com/products/enviro-phat)
 - [rpilocator](https://rpilocator.com/) - locates the availability of Raspbrerry
   Pi
 
@@ -64,7 +63,6 @@ ____
 - [Introduction to the Google Assistant Service](https://developers.google.com/assistant/sdk/guides/service/python/)
 - [Comparing Google Assistant Library and Service](https://developers.google.com/assistant/sdk/overview#features)
 - [Google Assistant SDK - Release Notes](https://developers.google.com/assistant/sdk/release-notes)
-- [Guide: Google Assistant on Raspbian](https://www.raspberrypi.org/forums/viewtopic.php?t=188958)
 - [Dialogflow Basics](https://docs.cloud.google.com/dialogflow/es/docs/basics)
 - [Dialogflow - Supported Languages](https://docs.cloud.google.com/dialogflow/es/docs/reference/language)
 - [Extending the Google Assistant with Google Actions](https://developers.google.com/actions/extending-the-assistant)

@@ -356,7 +356,6 @@ ____
     - [Feature API](https://github.com/etsy/feature) from Etsy
     - [vanity](https://github.com/assaf/vanity) using Ruby
     - [Optimizely](https://www.optimizely.com/)
-    - [Apptimize](https://apptimize.com/)
     - [Unbounce](https://unbounce.com/a-b-testing/)
     - [Visual Website Optimizer](https://vwo.com/)
 - one-person team
