@@ -42,6 +42,7 @@
   * [Supply chain](#supply-chain)
   * [Syntax highlight](#syntax-highlight)
   * [Testing](#testing)
+  * [Travel](#travel)
   * [Unicode](#unicode)
   * [Weather](#weather)
   * [Web development](#web-development)
@@ -433,6 +434,10 @@ ____
 - [Codecov](https://about.codecov.io/) - code coverage reporting
 - [TestRail](https://www.testrail.com/)
 - [BrowserStack](https://www.browserstack.com/)
+
+### Travel
+
+- [Ableten](https://ableten.xyz/) - a hybrid AI trip planner for group trips
 
 ### Unicode
 
