@@ -62,6 +62,8 @@ does not work on Mac yet.
 
 1. <kbd>ctrl</kbd><kbd>z</kbd> in the terminal running the process to pause it
 2. `bg` in the same terminal to continue the process in background
-3. `ps` to find out the pid
-4. start tmux or rejoin an existing session
-5. in the tmux session, run `reptyr 9876` (assuming the pid is `9876`)
+3. `disown` to detach the job from the shell so that it survives the terminal
+   closing
+4. `ps` to find out the pid
+5. start tmux or rejoin an existing session
+6. in the tmux session, run `reptyr 9876` (assuming the pid is `9876`)

@@ -34,7 +34,7 @@ jq '.[] | select(.name | contains("search-term"))'
 ##### To select items in an array not with a property containing a string
 
 ```sh
-jq '.[] | select(.name | strings | test("search-term") | not)'
+jq '.[] | select((.name // "") | test("search-term") | not)'
 ```
 
 Note that a property name containing `-` has to be quoted, such as

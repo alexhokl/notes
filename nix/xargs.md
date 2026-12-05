@@ -10,8 +10,9 @@ ____
 
 # Principles
 
-By default, `xargs` takes its input and generate token array where each token is
-separated by a space.
+By default, `xargs` takes its input and generate token array where tokens are
+separated by blanks (spaces or tabs) or newlines; quotes and backslashes are
+interpreted.
 
 # Examples
 
@@ -46,7 +47,7 @@ and it is equivalent to `rm $(find /path -type f)`
 or, for another example
 
 ```sh
-kubectl get pods --all-namespaces | grep Evicted | awk '{print $2 " --namespace=" $1}' | xargs kubectl delete pod
+kubectl get pods --all-namespaces | grep Evicted | awk '{print $2 " --namespace=" $1}' | xargs -L 1 kubectl delete pod
 ```
 
 ### Command substitution

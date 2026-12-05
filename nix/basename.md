@@ -10,7 +10,7 @@ basename /home/user/something.txt
 returns `something.txt`
 
 
-To remove any strings before / and after .
+To remove the leading directories and the given suffix (`.txt`)
 
 ```sh
 basename /home/user/something.txt .txt

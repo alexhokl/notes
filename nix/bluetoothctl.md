@@ -41,8 +41,10 @@ sudo bluetoothctl power on
 ### To list paired devices
 
 ```sh
-bluetoothctl devices
+bluetoothctl devices Paired
 ```
+
+or, in BlueZ older than 5.65, `bluetoothctl paired-devices`.
 
 ### To connect to a paired device
 

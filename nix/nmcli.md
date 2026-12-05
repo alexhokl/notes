@@ -43,5 +43,5 @@ nmcli -a dev wifi connect "Your SSID"
 ### To establish a connection
 
 ```sh
-nmcli c connect "Your Connection Name"
+nmcli c up "Your Connection Name"
 ```

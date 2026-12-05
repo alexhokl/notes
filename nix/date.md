@@ -21,7 +21,7 @@ The command will be installed as `gdate`.
 ## Week of year
 
 ```sh
-date +"%Y %V"
+date +"%G %V"
 ```
 
 ```sh
@@ -29,7 +29,8 @@ date +"%Y %U"
 ```
 
 where `%U` uses Sunday as first day of week and `%V` (ISO) uses Monday as first
-day of week.
+day of week. Pair `%V` with the ISO week-based year `%G`, not `%Y`; for
+2024-12-30, `%Y %V` gives `2024 01` while `%G %V` gives `2025 01`.
 
 ## RFC-3339
 

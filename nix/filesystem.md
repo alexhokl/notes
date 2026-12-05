@@ -43,6 +43,8 @@ sudo mkfs.vfat -F 32 /dev/sda2
 sudo e2label /dev/sda2 A_LABEL
 ```
 
+`e2label` works on ext2/3/4 only; for FAT use `sudo fatlabel /dev/sda2 A_LABEL`.
+
 ##### To list all partitions
 
 ```sh
@@ -130,7 +132,7 @@ sudo cryptsetup luksOpen /dev/sda3 old_hdd
 sudo vgdisplay --short
 sudo lvs -o lv_name,lv_size -S vg_name=debian-iMac-vg
 sudo lvchange -ay debian-iMac-vg/root
-mkdir old-hdd
+mkdir ~/old-hdd
 sudo mount /dev/debian-iMac-vg/root ~/old-hdd
 ```
 

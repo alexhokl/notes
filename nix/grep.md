@@ -16,10 +16,10 @@ grep search-term -r --include=\*.{html,js} app/directory
 ##### To search for hidden files
 
 ```sh
-grep search-term --exclude-dir=.. -r .*
+grep -r search-term .[!.]* ..?*
 ```
 
-Note that `.*` also matches `.` and `..` in bash older than 5.2.
+The globs match hidden entries but not `.` and `..`, in any bash version.
 
 ##### To search and ignore binary files
 

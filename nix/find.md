@@ -121,5 +121,5 @@ find ./ -type f -exec perl -pi -e 's/\r\n|\n|\r/\n/g' {} \;
 Or on linux,
 
 ```sh
-find . -type f -exec grep -qIP '\r\n' {} ';' -exec perl -pi -e 's/\r\n/\n/g' {} '+'
+find . -type f -exec grep -qIP '\r$' {} ';' -exec perl -pi -e 's/\r\n/\n/g' {} '+'
 ```

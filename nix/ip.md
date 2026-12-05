@@ -50,6 +50,9 @@ sudo ip route add default via 192.168.1.1
 sudo ip addr flush dev eth0 && sudo dhclient eth0
 ```
 
+Note that `dhclient` (ISC DHCP) is end-of-life; on newer systems use
+`sudo dhcpcd eth0`, `networkctl renew eth0` or `nmcli device reapply eth0`.
+
 ###### To enable a network interface
 
 ```sh
@@ -89,7 +92,7 @@ sudo ip route del 10.10.20.0/24
 ##### To direct all traffic to an interface
 
 ```sh
-sudo ip route add default dev ppp0
+sudo ip route replace default dev ppp0
 ```
 
 and, to remove such a rule

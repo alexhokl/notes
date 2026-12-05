@@ -2,14 +2,14 @@
 ____
 
 Note that `uniq` only compares adjacent lines; sort the input first (`sort
-some.txt | uniq`) unless it is already sorted (such as output of `ls`).
+some.txt | uniq`) unless it is already sorted.
 
 ###### find unique file prefixes
 
 if the files are named like Day1.00202.jpg, Day2.02311.jpg, ...
 
 ```sh
-ls | cut -d. -f1 | uniq
+ls | cut -d. -f1 | sort -u
 ```
 
 ###### create directories with unique file prefixes
@@ -17,7 +17,7 @@ ls | cut -d. -f1 | uniq
 if the files are named like Day1.00202.jpg, Day2.02311.jpg, ...
 
 ```sh
-mkdir $(ls | cut -d. -f1 | uniq)
+mkdir $(ls | cut -d. -f1 | sort -u)
 ```
 
 ###### to get only duplicate lines

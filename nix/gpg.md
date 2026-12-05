@@ -14,8 +14,8 @@ ____
 
 # Links
 
-- [GPG
-  forwarding](https://coder.com/docs/v1/guides/customization/gpg-forwarding)
+- [GPG agent
+  forwarding](https://github.com/drduh/YubiKey-Guide#remote-machines-gpg-agent-forwarding)
 
 # Key servers
 
@@ -80,7 +80,7 @@ ssh user_name@server_name gpg --export-secret-key $KEYID | gpg --import
 ##### To import a public key from key server
 
 ```sh
-gpg --keyserver hkps://pgp.mit.edu --recv-keys $KEYID
+gpg --keyserver hkps://keys.openpgp.org --recv-keys $KEYID
 ```
 
 or, from default set of servers
@@ -92,7 +92,7 @@ gpg --recv $KEYID
 or, using email address
 
 ```sh
-gpg --keyserver hkps://keys.openpgp.org --locate-keys user@example.com
+gpg --auto-key-locate keyserver --keyserver hkps://keys.openpgp.org --locate-keys user@example.com
 ```
 
 ##### To upload a (public) key to key server
@@ -343,7 +343,7 @@ has to be removed first (and only the key grips that has been transferred
 though). Find keygrips of the transferred subkeys (which is marked by `>`) by
 
 ```sh
-gpg -K
+gpg -K --with-keygrip
 ```
 
 Remove the keygrips by deleting the corresponding files in the directory

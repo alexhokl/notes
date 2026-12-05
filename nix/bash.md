@@ -453,13 +453,13 @@ lpstat -t
 ##### To convert a PNG file to an ICO file
 
 ```sh
-convert -background transparent image.png -define icon:auto-resize=16,32,48,64,256 favicon.ico
+magick -background transparent image.png -define icon:auto-resize=16,32,48,64,256 favicon.ico
 ```
 
 ##### To convert a JPG file with a lower quality
 
 ```sh
-convert source.jpg -quality 80 destination.jpg
+magick source.jpg -quality 80 destination.jpg
 ```
 
 ##### To convert a AVI file to MPEG-4 file

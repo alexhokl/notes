@@ -59,8 +59,8 @@ apt purge atom
 apt dist-upgrade
 ```
 
-This ensures dependencies are properly installed but it may remove existing
-un-used packages.
+This also handles changed dependencies (installing new packages as needed) and
+may remove installed packages to resolve conflicts.
 
 ##### To add a key of a third-party repository
 

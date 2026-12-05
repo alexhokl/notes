@@ -34,8 +34,6 @@ ssh-copy-id -i $HOME/.ssh/$SSH_KEY_NAME.pub app@app-test.aws.com
 ssh -i $HOME/.ssh/$SSH_KEY_NAME app@app-test.aws.com
 ```
 
-For Mac OSX, installation of `ssh-copy-id` may be required.
-
 If `ssh-copy-id` is not available or password authentication is disabled on the
 remote server, one can always copy the content of the public key generated and
 append it to `$HOME/.ssh/authorized_keys` on the remote server. On public cloud,
@@ -195,7 +193,7 @@ ssh-add ~\.ssh\your_key
 Note that ssh-agent service is disabled by default.
 
 Reference: [OpenSSH key management - User key
-generation](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement#user-key-generation_)
+generation](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement#user-key-generation)
 
 ## Well-known resource of a domain
 
