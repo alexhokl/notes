@@ -6,3 +6,13 @@ tasks:
     aliases: [list]
     cmds:
       - task --list
+
+  urls:
+    desc: Print all external URLs in Markdown links, one per line, deduplicated
+    silent: true
+    cmds:
+      - >-
+        rg --only-matching --no-filename --no-line-number --glob '*.md'
+        --replace '$1' '\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)' .
+        | grep -vE '^https?://(localhost|127\.|10\.|192\.168\.|[^/]*\.ts\.net|([^/]*\.)?example\.(com|org|net))([:/]|$)'
+        | sort -u
