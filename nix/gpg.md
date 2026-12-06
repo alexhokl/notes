@@ -320,6 +320,15 @@ done
 Note that to generate another set of subkeys, run the above `for` loop for
 another time.
 
+Keep `KEY_TYPE=rsa4096` and do not create or renew `ed25519`/`cv25519`
+subkeys (the existing set expires on 2027-01-01; let it lapse). The NSA
+advisory of December 2026 suggests that Ed25519 and X25519 are likely broken
+or much weaker than thought, while RSA 3072+ is still acceptable as a stopgap
+(see [The NSA Advisory](https://words.filippo.io/nsa-advisory/)). The
+post-quantum options are not usable yet: GnuPG 2.5 supports Kyber (ML-KEM)
+encryption subkeys but not ML-DSA signatures, and a YubiKey can hold neither.
+`gpg_add_subkey` in the dotfiles (`functions_gpg`) uses `rsa4096` only.
+
 Once all sets of new [subkeys](https://github.com/drduh/YubiKey-Guide#sub-keys)
 are generated, the [master key](./gpg.md#to-export-private-key),
 [subkeys](./gpg.md#to-export-sub-keys) and public key should be exported.
