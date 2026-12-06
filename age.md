@@ -6,8 +6,15 @@
     + [With Yubikey](#with-yubikey)
   * [Operations](#operations)
 - [Concepts](#concepts)
+  * [Key management](#key-management)
+    + [Plugins](#plugins)
+    + [age-plugin-yubikey](#age-plugin-yubikey)
   * [Age file](#age-file)
     + [Example of textual header](#example-of-textual-header)
+    + [X25519 recipient stanza](#x25519-recipient-stanza)
+    + [Scrypt recipient stanza](#scrypt-recipient-stanza)
+  * [Identity file](#identity-file)
+    + [Recipient types](#recipient-types)
   * [Conventions](#conventions)
 ____
 
@@ -132,6 +139,53 @@ age-plugin-yubikey --list
 - it supports seekable streaming encryption
 - key generation is not deterministic and it implies passphrase alone is not
   enough to decrypt data but the corresponding key file is needed as well
+
+## Key management
+
+- no keyring, key server, web of trust or expiry; a key is just a string,
+  usually kept in a file
+  * recipient (public key) `age1…`, used with `-r <string>` or `-R <file>`
+  * identity (private key) `AGE-SECRET-KEY-1…`, used with `-i <file>`
+- there is no master key concept like GPG (no master key certifying subkeys,
+  no revocation); every key pair is independent
+- encryption
+  * a random file key is generated per file
+  * the file key is wrapped once per recipient, each as a stanza in the header
+    + multiple recipients (e.g. a backup key) means multiple stanzas
+  * the payload is encrypted with the file key
+- decryption tries each given identity against each stanza until one unwraps
+  the file key; otherwise `no identity matched any of the recipients`
+- other key types: SSH keys, passphrase (scrypt), and post-quantum hybrid keys
+  in newer versions (`age` 1.4 warns when encrypting to classic keys only)
+
+### Plugins
+
+- keys with prefix `age1<name>1…` or `AGE-PLUGIN-<NAME>-1…` are plugin keys
+- `age` runs `age-plugin-<name>` from `PATH` and talks to it over stdin/stdout
+- a plugin only wraps and unwraps the file key; `age` still encrypts and
+  decrypts the payload itself
+
+### age-plugin-yubikey
+
+- the private key is a P-256 key generated in a PIV slot of the Yubikey and
+  cannot be exported
+- an identity is tied to a particular Yubikey (serial) and slot
+  * a file encrypted to it can only be decrypted with that Yubikey
+  * losing or resetting the Yubikey, or regenerating the slot (`--generate`,
+    `--force`), makes every file encrypted to it unreadable
+  * there is no master key to restore it from; add a backup recipient when
+    encrypting instead
+- recipient `age1yubikey1…` is the public key of the slot
+  * encryption needs no Yubikey: an ephemeral key pair does ECDH with the
+    recipient and the result wraps the file key into a `piv-p256` stanza
+- identity file `AGE-PLUGIN-YUBIKEY-1…` is only a stub, not a secret
+  * it records the Yubikey serial, the slot and a tag matching its stanzas
+  * it can be recreated with `age-plugin-yubikey --identity --slot <slot>`
+- decryption
+  * the plugin finds the Yubikey and asks for the PIN (per PIN policy)
+  * the Yubikey performs the ECDH after a touch (per touch policy)
+  * the plugin unwraps the file key and hands it back to `age`
+  * the private key never leaves the Yubikey
 
 ## Age file
 
