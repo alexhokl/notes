@@ -9,6 +9,7 @@
   * [Key management](#key-management)
     + [Plugins](#plugins)
     + [age-plugin-yubikey](#age-plugin-yubikey)
+    + [PIV slot key types](#piv-slot-key-types)
   * [Age file](#age-file)
     + [Example of textual header](#example-of-textual-header)
     + [X25519 recipient stanza](#x25519-recipient-stanza)
@@ -186,6 +187,20 @@ age-plugin-yubikey --list
   * the Yubikey performs the ECDH after a touch (per touch policy)
   * the plugin unwraps the file key and hands it back to `age`
   * the private key never leaves the Yubikey
+
+### PIV slot key types
+
+- each PIV slot holds one private key and its certificate
+  * primary slots `9a`, `9c`, `9d`, `9e` and 20 retired slots `82` to `95`
+  * `age-plugin-yubikey` uses the retired slots only (its slot 1 is `82`)
+- key types a slot accepts depend on the firmware, which cannot be upgraded
+  * all YubiKey 4 and 5: RSA 1024, RSA 2048, ECC P-256, ECC P-384
+  * firmware 5.7 and later: also RSA 3072, RSA 4096, Ed25519, X25519
+  * check with `ykman info` (`Firmware version`); generate with
+    `ykman piv keys generate -a <algorithm>`
+- `age` can only use P-256
+  * `age-plugin-yubikey` generates and reads P-256 keys only (`piv-p256`
+    stanzas) and ignores other key types in a slot
 
 ## Age file
 
