@@ -26,7 +26,6 @@
   * [easyocr](#easyocr)
     + [Links](#links-4)
     + [Commands](#commands-2)
-  * [pdftotext](#pdftotext)
   * [Jupyter Notebook](#jupyter-notebook)
     + [Installation](#installation)
     + [Start notebook management interface](#start-notebook-management-interface)
@@ -65,16 +64,6 @@ ____
 - [Common Voice](https://commonvoice.mozilla.org/en) - a service for sharing,
   creating and curating text and speech datasets
   * it is a source of data set
-- [Garfield.Law](https://www.garfield.law/) - AI law firm regulated by the
-  Solicitors Regulation Authority (SRA) for recovering unpaid invoices of up
-  to £10,000 through the small claims court
-  * England and Wales only (not US)
-- [Graphite](https://graphite.com/) - code review platform for GitHub built
-  around stacked pull requests
-  * `gt` CLI to create, submit and restack stacks of small pull requests
-  * AI reviews, an agent on the PR page to fix CI failures, PR inbox,
-    stack-aware merge queue and CI optimizer
-  * free for personal repositories; paid per user for organisations
 
 ### Google Gemini
 
@@ -268,11 +257,6 @@ or with detail of coordinates of text locations
 ```sh
 easyocr -l en -f image.jpg --detail=1 --gpu=True
 ```
-
-## pdftotext
-
-- [poppler](https://poppler.freedesktop.org/)
-- [pdftotext-go](https://github.com/heussd/pdftotext-go)
 
 ## Jupyter Notebook
 
