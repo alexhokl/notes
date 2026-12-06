@@ -2587,10 +2587,40 @@ ____
 
 - [Conditional form ば](./verbs.md#conditional-form-%E3%81%B0)
 - [なら](./particles.md#%E3%81%AA%E3%82%89)
+- stative condition
+  * a condition describing a state
+    + change of state controlled by the subject is not included
+  * noun
+  * Na-adjective
+  * い-adjective
+  * Vない
+  * Vれる
+  * Vたい
+  * ある
+  * いる
+  * some intransitive verbs (cannot be controlled by the subject)
+    + 降る
+    + 当たる
+    + なる
+    + 終わる
+    + 晴れる
+    + 止む
+    + 治る
+    + 届く
+    + 見つかる
+    + 分かる
+    + 見える
+    + 聞こえる
+  * some transitive verbs
+    + 思う
+    + 考える
+    + 感じる
+    + 信じる
+    + 望む
 - used to describe
   * logical consequences of a generic condition
     + similar to と and と is about natural consequences
-    + most of the time と and ば can be used interchangeably
+    + most of the time と and ば can be used interchangeably in this scenario
     + not for a specific person or thing
     + plain form is used for the condition and the result
   * repetition or habit
@@ -2598,22 +2628,16 @@ ____
     + past tense for past habit
   * hypothetical situations
     + general condition is applied to a particular situation
-  * intention of speaker if the condition is stative
-    + stative condition can be indicated by
-      + な-adjective
-      + い-adjective
-      + Vた + ことがある
-      + Vない
+    + the result is not yet realised
+    + usually ends with conjecture such as だろう, でしょう, かもしれない, と思う
+      or はずだ
+  * intention, command or permission from speaker if the condition is stative
   * intention of speaker if the verb is not stative and the subjects are
     different
-  * commands and permission (due to its formality)
-    + stative condition is required and is indicated by
-      + ある
-      + Vない
-      + Vたい
   * asking question for a binary answer
   * asking question for the required condition to be met
   * rhetorical question ends with のか, のだ or のだろう
+    + question word is in the condition (ば clause)
   * counterfactual condition
     + the desired situation has not been realized or impossible to be realized
     + usually ends with
@@ -2647,42 +2671,20 @@ ____
   * 飲めば -> 飲みゃ
   * なければ -> なけりゃ
   * Aければ -> Aけりゃ
-- (もし)雨が降れば、私はハイキングに行きません。
-- (もし)マーク・シックスに当(あ)たれば、私は大きい家(いえ)を買います。
-- (もし)このコンサートのチケットが買えれば、ぜひ行ってみたいです。
-- (もし)田中さんが行かなければ、私も行きません。
-- (もし)天気が悪ければ、試合は中止(ちゅうし)になるでしょう。
-- (もし)あまり高くなければ、新しいスマホを買おうと思います。
-- (もし)その車が丈夫でなければ、いくら安くても買いません。
-- (もし)その人がいい人なら、一緒に仕事をしたいです。
-- 強(つよ)い風が吹(ふ)けば、海が荒(あ)れます。
-- 酸素(さんそ)がなければ、動物は死にます。
-- 不況(ふきょう)になれば、犯罪(はんざい)が増加(ぞうか)するそうです。
-- ちりも積(つ)もれば山となる
-- 祖母(そぼ)は天気がよければ毎朝公園を散歩します。
-- ビールは冷(つめ)たくなければ、おいしくありません。
-- 駅に近いアパートなら、家賃(やちん)が高いです。
+- 強(つよ)い風が吹(ふ)けば、海が荒(あ)れます。 (logical consequence)
+- 酸素(さんそ)がなければ、動物は死にます。 (logical consequence)
+- 不況(ふきょう)になれば、犯罪(はんざい)が増加(ぞうか)するそうです。 (logical
+  consequence)
+- ちりも積(つ)もれば山となる (logical consequence)
+- ビールは冷(つめ)たくなければ、おいしくありません。 (logical consequence)
+- 駅に近いアパートなら、家賃(やちん)が高いです。 (logical consequence)
 - この学校には男の子は入れません。女の子でなければ、入学(にゅうがく)できません。
-- 危険だと思えば、すぐ逃げなさい。
-- 一生懸命練習すれば、上手になります。
-- 練習しなければ、上手になりません。
-- 天気が良ければ、行くつもりです。 (state and intention)
-- 天気が良くなければ、行きません。
-- 日本語が上手なら、このアルバイトはできるでしょう。
-- 日本語が上手でなければ、このアルバイトはできないでしょう。
-- 明日いい天気なら、私は山に登ります。
-- 明日いい天気でなければ、私は山に登りません。
-- この薬を飲めば、病気が治ります。
-- 今すぐ送れば、願書(がんしょ)の締め切りに間に合います。
-- この試験で60点取れば、あの大学に入れます。
-- 辞書を使えば、新聞が読めます。
-- 明日暇なら、映画を見に行きませんか。
-  * invitation is acceptable because 暇 describes a state
-  * ⭕️時間があれば、映画を見に行こう。
-  * ⭕️私がそこにいなければ、後で連絡します。
-  * ⭕️スケジュールが良ければ、明日会いましょう。
+  (logical consequence)
+- 一生懸命練習すれば、上手になります。 (logical consequence)
+- 練習しなければ、上手になりません。 (logical consequence)
+- 辞書を使えば、新聞が読めます。 (logical consequence)
 - 北海道に行けば、
-  * ⭕️カニが食べられる。
+  * ⭕️カニが食べられる。 (logical consequence)
   * ❌カニを食べた。
   * ❌カニを食べよう。
   * ❌カニを食べたい。
@@ -2691,48 +2693,73 @@ ____
   * ❌カニを食べろ。
   * ❌カニを食べてはいけない。
   * ❌カニを食べてもいい。
-- 彼が日本に行けば、彼自身も視野が広がるだろう。
+- 祖母(そぼ)は天気がよければ毎朝公園を散歩します。 (repetition or habit)
+- (もし)天気が悪ければ、試合は中止(ちゅうし)になるでしょう。 (hypothetical
+  situations)
+- 日本語が上手なら、このアルバイトはできるでしょう。 (hypothetical situations)
+- 日本語が上手でなければ、このアルバイトはできないでしょう。 (hypothetical
+  situations)
+- 彼が日本に行けば、彼自身も視野が広がるだろう。 (hypothetical situations)
   * condition and consequence share the same subject; the result is natural or
     non-volitional
   * condition and consequence share the same subject; the result is volitional
     + ❌日本に行けば、お土産を買います。
     + ❌日本に行けば、お土産を買おう。
-- 食事を減らせばあなたも痩せるんだろう。 (not-yet-realised result)
-- もし私が彼の立場なら、やっぱり同じように考えるだろう。 (not-yet-realised result)
-- もし天気が悪ければ、試合は中止になるかもしれない。 (not-yet-realised result)
-- 手術をすれば助かるでしょう。 (not-yet-realised result)
-- こんなに安ければ、きっとたくさん売れると思う。 (not-yet-realised result)
-- それだけ成績が良ければ、どの大学にでも入学できるはずです。 (not-yet-realised
-  result)
+- 食事を減らせばあなたも痩せるんだろう。 (hypothetical situations)
+- もし私が彼の立場なら、やっぱり同じように考えるだろう。 (hypothetical
+  situations)
+- もし天気が悪ければ、試合は中止になるかもしれない。 (hypothetical situations)
+- 手術をすれば助かるでしょう。 (hypothetical situations)
+- こんなに安ければ、きっとたくさん売れると思う。 (hypothetical situations)
+- それだけ成績が良ければ、どの大学にでも入学できるはずです。 (hypothetical
+  situations)
+- (もし)雨が降れば、私はハイキングに行きません。 (state and intention)
+- (もし)マーク・シックスに当(あ)たれば、私は大きい家(いえ)を買います。 (state and
+  intention)
+- (もし)このコンサートのチケットが買えれば、ぜひ行ってみたいです。 (state and
+  intention)
+- (もし)田中さんが行かなければ、私も行きません。 (state and intention)
+- (もし)あまり高くなければ、新しいスマホを買おうと思います。 (state and
+  intention)
+- (もし)その車が丈夫でなければ、いくら安くても買いません。 (state and intention)
+- (もし)その人がいい人なら、一緒に仕事をしたいです。 (state and intention)
+- 天気が良ければ、行くつもりです。 (state and intention)
+- 天気が良くなければ、行きません。 (state and intention)
+- 明日いい天気なら、私は山に登ります。 (state and intention)
+- 明日いい天気でなければ、私は山に登りません。 (state and intention)
+- 時間があれば、映画を見に行こう。 (state and intention)
+- 私がそこにいなければ、後で連絡します。 (state and intention)
+- スケジュールが良ければ、明日会いましょう。 (state and intention)
 - 安ければ買うつもりです。 (state and intention)
 - 今度の日曜日、天気が良ければハイキングに行こうよ。 (state and intention)
 - 何か飲む。
   * そうだな、ビールがあれば飲みたいな。 (state and intention)
 - レポートを提出しなければ、合格点はあげません。 (state and intention)
 - 田中さんが行かなければ、私も行かない。 (state and intention)
-- もし、今学期中にこの本を読み終えなければ、次にあの本を読みます。 (non-state
-  and intention)
-  * ❌この本を読めば、次にあの本を読みます。 (sequence of events
-    cannot be used)
-  * ⭕️この本を読んだら、次にあの本を読みます。
-- やりたくなければやるな。 (command)
-- 宿題を済ませなければ遊びに行ってはいけない。 (command)
-- 飲みたくなければ飲まなくてもいい。 (permission)
-- お時間があれば、もう少しゆっくりしていってくださいよ。 (command)
-- 明日、天気が良ければ海に行きませんか。 (permission)
-- 七時までに仕事が終われば、来てください。 (command)
-- ❌駅に着けば迎えに来てください。 (change of state (or action) condition cannot be used
-  with command)
+- 明日暇なら、映画を見に行きませんか。 (state and intention)
+- やりたくなければやるな。 (state and command)
+- 宿題を済ませなければ遊びに行ってはいけない。 (state and command)
+- お時間があれば、もう少しゆっくりしていってくださいよ。 (state and command)
+- 七時までに仕事が終われば、来てください。 (state and command)
+- 危険だと思えば、すぐ逃げなさい。 (state and command)
+- 飲みたくなければ飲まなくてもいい。 (state and permission)
+- 明日、天気が良ければ海に行きませんか。 (state and permission)
+- ❌駅に着けば迎えに来てください。 (change of state (or action) condition cannot
+  be used with command)
   * ⭕️駅に着いたら迎えに来てください。
-- ❌お酒を飲めば運転するな。 (change of state (or action) condition cannot be used with command)
+- ❌お酒を飲めば運転するな。 (change of state (or action) condition cannot be
+  used with command)
   * ⭕️お酒を飲んだら運転するな。
-- 学生ならば、料金は安くなりますか。 (question)
-- この病気は手術をすれば治りますか。 (question)
-- どのぐらい入院すればよくなるでしょうか。 (question)
-- どこに行けばその本を見つけることができるでしょうか。 (question)
-- ❌雨が降ればどうしますか。 (non-binary question cannot be used)
+- 学生ならば、料金は安くなりますか。 (binary question)
+- この病気は手術をすれば治りますか。 (binary question)
+- どのぐらい入院すればよくなるでしょうか。 (question for required condition)
+- どこに行けばその本を見つけることができるでしょうか。 (question for required
+  condition)
+- ❌雨が降ればどうしますか。 (question word in the result cannot be used)
+  * ⭕️雨が降ったらどうしますか。
 - いったいどういうふうに説明すれば分かってもらえるのか。 (rhetorical question)
-- 何年勉強すればあんなに上手に英語がしゃべれるようになるのだろう。 (rhetorical question)
+- 何年勉強すればあんなに上手に英語がしゃべれるようになるのだろう。 (rhetorical
+  question)
 - どれだけ待てば、手紙は来るのか。 (rhetorical question)
 - 宿題がなければ夏休みはもっと楽しいのに。 (counterfactual condition)
 - お金があれば買えたんだが。 (counterfactual condition)
@@ -2741,8 +2768,10 @@ ____
 - 安ければ買った。 (counterfactual condition)
 - ボタンを押せば、爆発した。- if I had pressed the button, it would have
   exploded. (counterfactual condition)
-  * ボタンを押したら、爆発した。- when I pressed the button, it exploded. (actual event)
-- もし、お差し支えなければ、ご住所とお名前をお聞かせください。 (introductory utterance)
+  * ボタンを押したら、爆発した。- when I pressed the button, it exploded.
+    (actual event)
+- もし、お差し支えなければ、ご住所とお名前をお聞かせください。 (introductory
+  utterance)
 - よろしければ、もう一杯いかがですか。 (introductory utterance)
 - これなんかどうかなあ。
   * 着てみれば。 (suggestion or recommendation)
@@ -2750,6 +2779,14 @@ ____
   * そんなに痛いの。会社休めば。 (suggestion or recommendation)
 - あ、これ間違ってる。
   * 教えてあげれば。 (suggestion or recommendation)
+- この薬を飲めば、病気が治ります。
+- 今すぐ送れば、願書(がんしょ)の締め切りに間に合います。
+- この試験で60点取れば、あの大学に入れます。
+- もし、今学期中にこの本を読み終えなければ、次にあの本を読みます。 (non-state
+  and intention)
+  * ❌この本を読めば、次にあの本を読みます。 (sequence of events
+    cannot be used)
+  * ⭕️この本を読んだら、次にあの本を読みます。
 
 ### if (a causal/hypothetical relationship)
 
