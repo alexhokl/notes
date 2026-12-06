@@ -37,3 +37,31 @@ tasks:
         [ -z "$broken" ] && exit 0
         echo "$broken"
         exit 1
+
+  epub:
+    desc: Pick a Markdown file with gum and write it as an EPUB to ~/Desktop
+    silent: true
+    interactive: true
+    vars:
+      SPLIT: '{{.SPLIT | default 2}}'
+    preconditions:
+      - sh: command -v markdown-to-epub
+        msg: markdown-to-epub is not installed
+      - sh: command -v gum
+        msg: gum is not installed
+      - sh: command -v fd
+        msg: fd is not installed
+    cmds:
+      - |
+        file=$(fd --type f --extension md | gum filter --limit=1 --placeholder "Markdown file")
+        [ -z "$file" ] && exit 0
+        # spoken_languages/japanese/patterns.md -> spoken_languages_japanese_patterns.epub
+        name=$(printf '%s' "${file%.md}" | tr '/ ' '__')
+        out="$HOME/Desktop/$name.epub"
+        case "$file" in spoken_languages/japanese/*) lang=ja ;; *) lang=en ;; esac
+        lang="${LANG_CODE:-$lang}"
+        if [ -e "$out" ]; then
+          gum confirm "Overwrite $out?" || exit 0
+        fi
+        markdown-to-epub generate -i "$file" -o "$out" -l "$lang" -s {{.SPLIT}} -f
+        echo "$out"
