@@ -29,10 +29,37 @@ Assuming `app-test.aws.com` is the remote server to be accessed.
 
 ```sh
 SSH_KEY_NAME=app-test
-ssh-keygen -t ed25519 -C $SSH_KEY_NAME -f $HOME/.ssh/$SSH_KEY_NAME
+ssh-keygen -t mldsa44-ed25519 -C $SSH_KEY_NAME -f $HOME/.ssh/$SSH_KEY_NAME
 ssh-copy-id -i $HOME/.ssh/$SSH_KEY_NAME.pub app@app-test.aws.com
 ssh -i $HOME/.ssh/$SSH_KEY_NAME app@app-test.aws.com
 ```
+
+If the remote server does not accept `ssh-mldsa44-ed25519` keys (it needs a
+recent OpenSSH; check with `ssh -Q key` on the server), generate an RSA 4096
+key instead. As of December 2026, GitHub and Bitbucket do not accept
+`ssh-mldsa44-ed25519` keys, nor does OpenSSH 10.4 or older. To see the key
+types a server accepts without logging in, look for `server-sig-algs` in
+
+```sh
+ssh -vvv -o BatchMode=yes -o PreferredAuthentications=none git@github.com 2>&1 \
+  | grep -o 'server-sig-algs=<[^>]*>'
+```
+
+To generate an RSA 4096 key
+
+```sh
+ssh-keygen -t rsa -b 4096 -C $SSH_KEY_NAME -f $HOME/.ssh/$SSH_KEY_NAME
+```
+
+New keys are either `ssh-mldsa44-ed25519` or `rsa4096`; do not generate
+`ed25519` (the default of `ssh-keygen`) or `ecdsa` keys. The NSA advisory of
+December 2026 suggests that Ed25519 and P-256 are likely broken or much weaker
+than thought, while RSA 3072+ is still acceptable as a stopgap (see [The NSA
+Advisory](https://words.filippo.io/nsa-advisory/)). `ssh-mldsa44-ed25519` is a
+hybrid of ML-DSA-44 (post-quantum) and Ed25519, so a signature is forged only
+if both are broken. It cannot be stored on a YubiKey, so it is a key file
+protected by a passphrase; keys on a YubiKey (via gpg-agent) stay RSA 4096
+(see [GPG key management](./gpg.md#key-management-1)).
 
 If `ssh-copy-id` is not available or password authentication is disabled on the
 remote server, one can always copy the content of the public key generated and

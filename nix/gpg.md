@@ -104,16 +104,18 @@ gpg --keyserver pgp.mit.edu --send-key $KEYID
 ##### To generate a key
 
 ```sh
-gpg --gen-key
+gpg --quick-generate-key "Name <name@example.com>" rsa4096 cert 2y
 ```
 
-and enter name and email address; default algorithm and expiry are used.
+This creates a certify-only master key; add subkeys as in [Key
+management](#key-management-1). Alternatively, `gpg --full-generate-key` asks
+for the algorithm, key size and expiry; choose RSA with 4096 bits.
 
-or, to choose the algorithm, key size and expiry
-
-```sh
-gpg --full-generate-key
-```
+New keys and subkeys are `rsa4096`; do not use the default algorithm of
+`gpg --gen-key`, nor `ed25519`/`cv25519` (see the note in [Key
+management](#key-management-1)). GnuPG has no ML-DSA, so `ssh-mldsa44-ed25519`
+keys are generated with `ssh-keygen` instead (see [SSH key
+generation](./ssh.md#key-generation)).
 
 ##### To edit a key
 
