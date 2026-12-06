@@ -16,3 +16,24 @@ tasks:
         --replace '$1' '\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)' .
         | grep -vE '^https?://(localhost|127\.|10\.|192\.168\.|[^/]*\.ts\.net|([^/]*\.)?example\.(com|org|net))([:/]|$)'
         | sort -u
+
+  urls:check:
+    desc: Check external URLs with curl; print broken ones as "<status> <url>"
+    silent: true
+    vars:
+      PARALLEL: '{{.PARALLEL | default 16}}'
+      TIMEOUT: '{{.TIMEOUT | default 20}}'
+    cmds:
+      - |
+        broken=$(task urls </dev/null \
+          | tr '\n' '\0' \
+          | xargs -0 -n 1 -P {{.PARALLEL}} sh -c '
+              code=$(curl --silent --location --output /dev/null \
+                --max-time {{.TIMEOUT}} --user-agent "Mozilla/5.0" \
+                --write-out "%{http_code}" "$1")
+              case "$code" in 2??) ;; *) echo "$code $1" ;; esac
+            ' _ \
+          | sort)
+        [ -z "$broken" ] && exit 0
+        echo "$broken"
+        exit 1
