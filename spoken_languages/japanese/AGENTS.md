@@ -76,9 +76,8 @@ by shared stroke-difference pattern with `## Others` for uncategorised entries.
 
 - Check all sections before adding; keep each kanji unique across the file.
 - Format:
-  `- <kanji> - [mojinavi](https://mojinavi.com/d/u<hex>#i-2) | [jisho](https://jisho.org/search/<encoded>%20%23kanji)`
-  where `<hex>` is the lower-case Unicode code point (e.g. `挙` → `6319`) and
-  `<encoded>` is the upper-case UTF-8 percent-encoding (e.g. `挙` →
+  `- <kanji> - [jisho](https://jisho.org/search/<encoded>%20%23kanji)`
+  where `<encoded>` is the upper-case UTF-8 percent-encoding (e.g. `挙` →
   `%E6%8C%99`).
 
 ## Sentence Structures (`patterns.md`)
