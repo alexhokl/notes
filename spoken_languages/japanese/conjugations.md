@@ -273,7 +273,7 @@ only); 来さされる (こさされる) is colloquial or dialectal.
 | い-adjective | 小さいながら |
 | verb         | 言いながらも |
 
-# なら if/given
+# なら given/as for
 
 | Form                | Affirmative    | Negative             |
 | ---                 | ---            | ---                  |

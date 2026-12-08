@@ -201,9 +201,9 @@
     + [impressive or unexpectedly large amount](#impressive-or-unexpectedly-large-amount)
     + [that much](#that-much)
   * [Chapter 19](#chapter-19)
-    + [if or when](#if-or-when)
-    + [if (a causal/hypothetical relationship)](#if-a-causalhypothetical-relationship)
-    + [if something is the topic](#if-something-is-the-topic)
+    + [if (general or stative condition)](#if-general-or-stative-condition)
+    + [if (particular condition)](#if-particular-condition)
+    + [as for](#as-for)
     + [given](#given)
     + [affirmative advice](#affirmative-advice)
     + [negative advice](#negative-advice)
@@ -2583,7 +2583,7 @@ ____
 
 ## Chapter 19
 
-### if or when
+### if (general or stative condition)
 
 - [Conditional form ば](./verbs.md#conditional-form-%E3%81%B0)
 - [なら](./particles.md#%E3%81%AA%E3%82%89)
@@ -2655,8 +2655,8 @@ ____
 - slightly more formal than たら
   * used more in written form
   * it is less used to express speaker's personal matters
-- although なら can be used with い-adjective and verb, it is only used with
-  affirmative form of な-adjective and noun for now
+- although なら can be used with い-adjective and verb, it has a different
+  meaning
 - [conjugations](./conjugations.md)
   * noun/Na + なら
     + noun/Na + であれば (formal)
@@ -2744,11 +2744,11 @@ ____
 - 危険だと思えば、すぐ逃げなさい。 (state and command)
 - 飲みたくなければ飲まなくてもいい。 (state and permission)
 - 明日、天気が良ければ海に行きませんか。 (state and permission)
-- ❌駅に着けば迎えに来てください。 (change of state (or action) condition cannot
-  be used with command)
+- ❌駅に着けば迎えに来てください。 (change of state condition cannot be used
+  with command)
   * ⭕️駅に着いたら迎えに来てください。
-- ❌お酒を飲めば運転するな。 (change of state (or action) condition cannot be
-  used with command)
+- ❌お酒を飲めば運転するな。 (change of state condition cannot be used with
+  command)
   * ⭕️お酒を飲んだら運転するな。
 - 学生ならば、料金は安くなりますか。 (binary question)
 - この病気は手術をすれば治りますか。 (binary question)
@@ -2766,11 +2766,9 @@ ____
 - 発見がもう少し遅ければ助からなかったかもしれない。 (counterfactual condition)
 - もう少し若ければ、私が自分で行くところだ。 (counterfactual condition)
 - 安ければ買った。 (counterfactual condition)
-- ボタンを押せば、爆発した。- if I had pressed the button, it would have
-  exploded. (counterfactual condition)
-  * ボタンを押したら、爆発した。- when I pressed the button, it exploded.
-    (actual event)
-- もし、お差し支えなければ、ご住所とお名前をお聞かせください。 (introductory
+- ボタンを押せば、爆発した。 (counterfactual condition)
+  * ボタンを押したら、爆発した。 (actual event)
+- もし、お差し支(つか)えなければ、ご住所とお名前をお聞かせください。 (introductory
   utterance)
 - よろしければ、もう一杯いかがですか。 (introductory utterance)
 - これなんかどうかなあ。
@@ -2784,20 +2782,15 @@ ____
 - この試験で60点取れば、あの大学に入れます。
 - もし、今学期中にこの本を読み終えなければ、次にあの本を読みます。 (non-state
   and intention)
-  * ❌この本を読めば、次にあの本を読みます。 (sequence of events
-    cannot be used)
+  * ❌この本を読めば、次にあの本を読みます。 (sequence of events cannot be used)
   * ⭕️この本を読んだら、次にあの本を読みます。
 
-### if (a causal/hypothetical relationship)
+### if (particular condition)
 
 - [たら](./particles.md#%E3%81%9F%E3%82%89)
 - used to describe
   * a particular isolated matter rather than a general condition
     + general condition is only used in spoken language
-  * when
-    + the condition is realized
-    + indicated by a result in past tense
-    + the result has to be a discovery rather than an action by the speaker
   * a hypothetical condition
   * a determined condition
     + a condition has not happened yet but it is certain
@@ -2806,60 +2799,67 @@ ____
     + どうか in たらどうか is omitted
     + although ば can be used, たら gives a more personal nuance
 - used more in spoken language
+- conjugations
+  * noun/Na + だったら
+  * noun/Na + でなかったら (not ではなかったら)
+  * Aかったら
+  * Aくなかったら
+  * Vたら
+  * Vなかったら
 - polite form such as noun/Na + でしたら, R- + ましたら can be used
-- (もし)急(いそ)いだら、8時の電車に間に合うでしょう。
-- (もし)この薬を飲んだら、せきはすぐとまると思います。
-- (もし)そんなにたくさん粽(ちまき)を食べたら、おなかを壊しますよ。
-- (もし)約束(やくそく)の時間に友達が来なかったら、すぐ帰ります。
-- (もし)暑(あつ)かったら、窓を開けてください。
-- (もし)翻訳機(ほんやくき)が高くなかったら、私も1台買いたいです。
-- (もし)女の子だったら、「あやか」という名前をつけましょう。
-- (もし)明日雨でなかったら、海へ遊びに行きましょう。
-  * ❌明日雨でなければ、海へ遊びに行きましょう。
-    + request but not command
+- (もし)急(いそ)いだら、8時の電車に間に合うでしょう。 (hypothetical condition)
+- (もし)この薬を飲んだら、せきはすぐとまると思います。 (hypothetical condition)
+- (もし)そんなにたくさん粽(ちまき)を食べたら、おなかを壊しますよ。 (hypothetical
+  condition)
+- (もし)約束(やくそく)の時間に友達が来なかったら、すぐ帰ります。 (hypothetical
+  condition)
+- (もし)暑(あつ)かったら、窓を開けてください。 (hypothetical condition)
+- (もし)翻訳機(ほんやくき)が高くなかったら、私も1台買いたいです。 (hypothetical
+  condition)
+- (もし)女の子だったら、「あやか」という名前をつけましょう。 (hypothetical
+  condition)
+- (もし)明日雨でなかったら、海へ遊びに行きましょう。 (hypothetical condition)
 - お父さんは夜(よる)8時に帰りますよ。お父さんが帰ってきたら、相談しましょう。
+  (determined condition)
 - 明日の午後(ごご)ロンドンに着(つ)くと思います。
-  * 向(む)こうに着いたら、すぐ電話をください。
+  * 向(む)こうに着いたら、すぐ電話をください。 (determined condition)
 - 来週の水曜日に試験が終わりますね。
-  * 試験が終わったら、キャンプに行きましょう。
+  * 試験が終わったら、キャンプに行きましょう。 (determined condition)
 - 会議(かいぎ)はいつ始めますか。
-  * 全員がそろったら、すぐ始めます。
+  * 全員がそろったら、すぐ始めます。 (determined condition)
 - 大学を卒業(そつぎょう)したら、お父さんの仕事を手伝(てつだ)いますか。
+  (determined condition)
   * いいえ、留学して、もう少し勉強したいと思います。
-- 雨が降ったら、ハイキングはやめましょう。
-- 雨が降らなかったら、ハイキングに行きましょう。
-- 忙しかったら、来なくてもいいですよ。
-- 忙しくなかったら、ちょっと手伝ってください。
-- お寿司が好きだったら、たくさん食べてください。
-- お寿司が好きでなかったら、サンドイッチを持ってきます。
-- 明日いい天気だったら、散歩に行きませんか。
-- 明日いい天気でなかったら、部屋で音楽を聴きましょう。
+- 雨が降ったら、ハイキングはやめましょう。 (hypothetical condition)
+- 雨が降らなかったら、ハイキングに行きましょう。 (hypothetical condition)
+- 忙しかったら、来なくてもいいですよ。 (hypothetical condition)
+- 忙しくなかったら、ちょっと手伝ってください。 (hypothetical condition)
+- お寿司が好きだったら、たくさん食べてください。 (hypothetical condition)
+- お寿司が好きでなかったら、サンドイッチを持ってきます。 (hypothetical
+  condition)
+- 明日いい天気だったら、散歩に行きませんか。 (hypothetical condition)
+- 明日いい天気でなかったら、部屋で音楽を聴きましょう。 (hypothetical condition)
 - ❌海外旅行に行ったら、旅行保険に入った方がいいですよ。
-  * the result (buying insurance) has to happen before the condition
-    (travel)
+  * the result (buying insurance) cannot happen before the condition (travel)
   * ⭕️海外旅行に行くなら、旅行保険に入った方がいいですよ。
-- 夏休みになったら、国へ帰るつもりです。 (when)
-- ❌結婚すれば仕事を辞めたい。 (change of state (or action) condition cannot be used with intention)
+- 夏休みになったら、国へ帰るつもりです。 (determined condition)
+- ❌結婚すれば仕事を辞めたい。 (change of state condition cannot be used with
+  intention)
   * ⭕️結婚したら仕事を辞めたい。
-- ❌お風呂に入ればすぐ寝なさい。 (change of state (or action) condition cannot be used with command)
+- ❌お風呂に入ればすぐ寝なさい。 (change of state condition cannot be used with
+  command)
   * ⭕️お風呂に入ったらすぐ寝なさい。
 - 社長はただ今出かけておりますが。
-  * 何時頃電話したらいいでしょうか。
-- どのぐらい勉強したら日本語の新聞が読めるようになりますか？
-- ❌大学を卒業すればどうしますか。
+  * 何時頃電話したらいいでしょうか。 (question for required condition)
+- どのぐらい勉強したら日本語の新聞が読めるようになりますか？ (question for
+  required condition)
+- ❌大学を卒業すればどうしますか。 (question word in the result cannot be used
+  with ば)
   * ⭕️大学を卒業したらどうしますか。
-- 何度言ったらわかるんだ。
-- 何回繰り返したら覚えるのか。
+- 何度言ったらわかるんだ。 (rhetorical question)
+- 何回繰り返したら覚えるのか。 (rhetorical question)
 - あの時彼と結婚していたら、私の人生は幸せだったはずだ。 (counterfactual)
 - 点数が10点高かったらこの大学に合格できるんだけど。 (counterfactual)
-- 空港に着いたら友達が迎えに来ていた。 (when; a discovery rather than an action by the speaker)
-- お風呂に入っていたら、電話がかかってきた。 (when)
-- 五月に入ったら急に暑くなった。 (when)
-- 薬を飲んだら熱が下がった。 (when)
-- ❌隣の部屋に行ったら、私はねずみを見た。 (it is an action by speaker rather than a discovery)
-  * ⭕️隣の部屋に行ったら、ねずみを見た。 (when)
-- ❌男は部屋に入ったら友達に電話した。 (it is not related to a discovery of speaker)
-  * ⭕️男は部屋に入ると友達に電話した。
 - もし差し支えなかったら事情を聞かせてください。 (introductory utterance)
 - よろしかったら、もう一度お電話くださいませんか。 (introductory utterance)
 - 良かったら、週末、家にいらっしゃいませんか。 (introductory utterance)
@@ -2867,10 +2867,10 @@ ____
 - 危ないから辞めといたら。 (suggestion or recommendation)
 - こんなに疲れているなら、少し休んだら。 (suggestion or recommendation)
 
-### if something is the topic
+### as for
 
 - [なら](./particles.md#%E3%81%AA%E3%82%89)
-- noun + なら + ...
+- question word + なら + ...
 - アルバイトを雇うには金がかかりますよ。
   * お金のことなら心配しなくていいですよ。
 - usage is similar to は (but not the same)
@@ -2896,7 +2896,7 @@ ____
   * noun/nounだった/Naだった/A/V + (の/ん) + なら
   * Naだ + なら
     + だ can be dropped if the adjective is present and affirmative
-  * use of の/ん usually gives a sense of
+  * use of の/ん usually gives a sense of counterfactual
     + "if you say so"
     + "if that is the actual situation"
 - 来週京都へ行くつもりです。
@@ -2913,8 +2913,7 @@ ____
   * パソコンが壊れたなら、新しいのを買うしかないね。
 - 私のスマホ見なかった？
   * ⭕️スマホなら、キッチンのテーブルの上にあったよ。
-  * ❌スマホなら、見なかったよ。
-    + as there is no new knowledge shared
+  * ❌スマホなら、見なかったよ。 (as there is no new knowledge shared)
 - ❌春が来るなら花が咲きます。 (general truth cannot be used)
   * ⭕️春が来たら、花が咲きます。
   * ⭕️春が来れば、花が咲くでしょう。
@@ -3107,6 +3106,10 @@ ____
 ### when (for unexpected and surprise in the past)
 
 - [たら](./particles.md#%E3%81%9F%E3%82%89)
+- when
+  * the condition is realized
+  * indicated by a result in past tense
+  * the result has to be a discovery rather than an action by the speaker
 - ... + Vたら、 + ... + Vた。
 - 宝(たから)くじを買ったら、当(あ)たりました。
 - 久(ひさ)しぶりにテニスをしたら、体(からだ)が痛くなりました。
@@ -3120,6 +3123,17 @@ ____
 - うちへ帰ったら、手紙が来ていました。
 - ⭕️屋上に上がったら、富士山が見えました。
   * ❌屋上に上がったら、富士山を見ました。 (not something unexpected)
+- 空港に着いたら友達が迎えに来ていた。 (a discovery rather than an action by the
+  speaker)
+- お風呂に入っていたら、電話がかかってきた。
+- 五月に入ったら急に暑くなった。
+- 薬を飲んだら熱が下がった。
+- ❌隣の部屋に行ったら、私はねずみを見た。 (it is an action by speaker rather
+  than a discovery)
+  * ⭕️隣の部屋に行ったら、ねずみを見た。
+- ❌男は部屋に入ったら友達に電話した。 (it is not related to a discovery of
+  speaker)
+  * ⭕️男は部屋に入ると友達に電話した。
 
 ### ask for instruction or advice for speaker's action
 
