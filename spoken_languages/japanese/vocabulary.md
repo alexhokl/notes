@@ -53,6 +53,7 @@
     + [expressions](#expressions)
   * [N4](#n4)
     + [particles](#particles-1)
+    + [auxiliary](#auxiliary)
     + [conjunctions](#conjunctions-1)
     + [adverbs](#adverbs-1)
     + [onomatopoeia](#onomatopoeia)
@@ -215,7 +216,7 @@
     + [expressions](#expressions-4)
   * [N0](#n0)
     + [particles](#particles-5)
-    + [auxiliary](#auxiliary)
+    + [auxiliary](#auxiliary-1)
     + [conjunctions](#conjunctions-5)
     + [adverbs](#adverbs-5)
     + [rentaishi (連体詞)](#rentaishi-%E9%80%A3%E4%BD%93%E8%A9%9E-3)
@@ -929,6 +930,10 @@ ____
 
 ### particles
 
+### auxiliary
+
+- はず - should (be); bound (to be); expected (to be); must (be); aka 筈
+
 ### conjunctions
 
 - けど - but; however (usually at the end of the sentence in a phone call, and
@@ -1438,6 +1443,7 @@ ____
 ### conjunctions
 
 - さて - well; now; then; aka 偖
+- しかも - moreover; furthermore; nevertheless; and yet; aka 然も
 - したがって - therefore; consequently; accordingly; aka 従って
 - それとも - or; or else; aka 其れとも
 - だけど - however; but; although
