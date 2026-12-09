@@ -2873,7 +2873,6 @@ ____
 - question word + なら + ...
 - アルバイトを雇うには金がかかりますよ。
   * お金のことなら心配しなくていいですよ。
-- usage is similar to は (but not the same)
 - ⭕️何時なら都合がいいですか。
   * ❌何時は都合がいいですか。
 - ⭕️誰となら結婚してもいいですか。
@@ -2890,7 +2889,6 @@ ____
   * counterfactual
     + the usage is different from たら or ば since the condition is realised
       but not the result
-  * usage is different from ば
 - conjugations
   * plain form + (の/ん) + なら
   * noun/nounだった/Naだった/A/V + (の/ん) + なら
