@@ -1788,7 +1788,8 @@ ____
 
 ### to express speaker's intention or expectation
 
-- Vる/Vない + つもり + だ
+- Vる + つもり + だ
+- Vない + つもり + だ
 - つもり is a noun
 - it can be used in
   * describing speaker's intention
@@ -1861,7 +1862,8 @@ ____
 
 ### apparently / they say that
 
-- (noun + によると +) nounだ/nounだった/Naだ/Naだった/A/V + そうだ
+- (noun + によると +) nounだ/Naだ/A/V + そうだ
+- (noun + によると +) nounだった/Naだった + そうだ
 - there is no negative form of そうだ
   * ❌今年の冬は寒いそうではない。
   * ⭕️今年の冬は寒くないそうだ。
@@ -2388,7 +2390,8 @@ ____
 - this cannot be used to express speaker's intention such as commands or requests
   * たら should be used instead
 - conjugations
-  * nounだ/nounでない/Naだ/Naでない/A/Aくない/Vる/Vない + と + ...
+  * nounだ/Naだ/A/Vる + と + ...
+  * nounでない/Naでない/Aくない/Vない + と + ...
     + no ではない
 - past tense cannot be used before と since this pattern is describing a natural
   consequence which always happens
@@ -2449,7 +2452,8 @@ ____
 - conjugations
   * nounでも/Naでも、 + ...
   * nounでなくても/Naでなくても、 + ... (not ではなくても)
-  * Aくても/Aくなくても/Vても/Vなくても、 + ...
+  * Aくても/Vても、 + ...
+  * Aくなくても/Vなくても、 + ...
 - it is not the same as のに
   * as ても is more factual and does not have the nuance of "unexpectedness"
 - facts or expectation or action can be used
@@ -2891,7 +2895,8 @@ ____
       but not the result
 - conjugations
   * plain form + (の/ん) + なら
-  * noun/nounだった/Naだった/A/V + (の/ん) + なら
+  * noun/A/V + (の/ん) + なら
+  * nounだった/Naだった + (の/ん) + なら
   * Naだ + なら
     + だ can be dropped if the adjective is present and affirmative
   * use of の/ん usually gives a sense of counterfactual
@@ -3078,7 +3083,8 @@ ____
 
 - [のに](./particles.md#%E3%81%AE%E3%81%AB)
 - conjugations
-  * nounな/nounだった/Naな/Naだった/A/V + のに
+  * nounな/Naな/A/V + のに
+  * nounだった/Naだった + のに
 - もう秋なのに、涼しくなりません。
 - 弟は歌が下手なのに、大きい声(こえ)で歌っています。
 - 彼は健康なのに、仕事をしていません。
@@ -3286,7 +3292,8 @@ ____
 
 ### to convey the content of a command, instruction, or advice
 
-- Vる/Vない + ように + (と) + ...
+- Vる + ように + (と) + ...
+- Vない + ように + (と) + ...
 - 医者に野菜をたくさん食べるようにと言われました。
 - 会社を休むときは、必(かなら)ず電話で連絡するようにと課長(かちょう)に注意されました。
 - 子どもの時、よく先生に字をきれいに書くようにと言われました。
