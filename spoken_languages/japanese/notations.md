@@ -18,6 +18,10 @@
   * plain negative form of a noun predicate with は
   * 学生ではない
   * 本ではない
+- nounではなかった
+  * plain past negative form of a noun predicate with は
+  * 学生ではなかった
+  * 本ではなかった
 - nounな
   * noun followed by な (before の, ので, のに)
   * 学生な
@@ -67,6 +71,11 @@
   * 綺麗ではない
   * 静かではない
   * 元気ではない
+- Naではなかった
+  * plain past negative form of a な-adjective with は
+  * 綺麗ではなかった
+  * 静かではなかった
+  * 元気ではなかった
 - Naじゃない
   * casual plain negative form of a な-adjective
   * 綺麗じゃない
@@ -117,6 +126,11 @@
   * 暑かった
   * 面白かった
   * 楽しかった
+- Aくなかった
+  * past negative form of an い-adjective
+  * 暑くなかった
+  * 面白くなかった
+  * 楽しくなかった
 - Aかろう
   * conjectural form of an い-adjective
   * 暑かろう
@@ -147,6 +161,11 @@
   * 暑くなく
   * 面白くなく
   * 楽しくなく
+- Aくなくて
+  * negative て-form of an い-adjective
+  * 暑くなくて
+  * 面白くなくて
+  * 楽しくなくて
 - Aくても
   * ても-form of an い-adjective
   * 暑くても
@@ -218,6 +237,13 @@
   * 見ない
   * 来ない
   * しない
+- Vなかった
+  * past negative form of a verb
+  * 書かなかった
+  * 読まなかった
+  * 見なかった
+  * 来なかった
+  * しなかった
 - Vなく
   * く-form of the negative form of a verb
   * 書かなく
@@ -225,6 +251,13 @@
   * 見なく
   * 来なく
   * しなく
+- Vなくて
+  * negative て-form of a verb (used for a cause)
+  * 書かなくて
+  * 読まなくて
+  * 見なくて
+  * 来なくて
+  * しなくて
 - Vなければ
   * negative ば-form of a verb
   * 書かなければ

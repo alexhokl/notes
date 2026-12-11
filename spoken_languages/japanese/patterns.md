@@ -441,8 +441,10 @@ ____
 
 ### not very
 
-- あまり + Aくない
 - あまり + Naではない/Naじゃない
+- あまり + Naではなかった
+- あまり + Aくない
+- あまり + Aくなかった
   * このカレーはあまり美味しくないです。
   * 私の部屋はあまり綺麗じゃないです。
 
@@ -1050,7 +1052,11 @@ ____
 - ... + V
 - ... + A
 - ... + Naだ
+- ... + Naではない
+- ... + Naだった/Naではなかった
 - ... + nounだ
+- ... + nounではない
+- ... + nounだった/nounではなかった
 
 ### I think
 
@@ -1158,18 +1164,19 @@ ____
 
 - conjugations
 
-| item | affirmative      | negative                |
-| ---  | ---              | ---                     |
-| noun | noun + でしょう  | nounではない + でしょう |
-| Na   | Na + でしょう    | Naではない + でしょう   |
-| A    | Aい + でしょう    | Aくない + でしょう      |
-| verb | Vる + でしょう   | Vない + でしょう        |
+| item | affirmative     | negative                | past affirmative        | past negative                |
+| ---  | ---             | ---                     | ---                     | ---                          |
+| noun | noun + でしょう | nounではない + でしょう | nounだった + でしょう   | nounではなかった + でしょう  |
+| Na   | Na + でしょう   | Naではない + でしょう   | Naだった + でしょう     | Naではなかった + でしょう    |
+| A    | Aい + でしょう  | Aくない + でしょう      | Aかった + でしょう      | Aくなかった + でしょう       |
+| verb | Vる + でしょう  | Vない + でしょう        | Vた + でしょう          | Vなかった + でしょう         |
 
 - examples
   * 私は多分雨が降るでしょう。
   * 今日は日曜日ですから、あの公園は多分賑やかでしょう。
   * 田中さんのお父さんは多分五十歳ぐらいでしょう。
 - to make past tense, change the form of the words that come before でしょう
+  (see the past columns above)
 - plain of でしょう is だろう
   * ... + だろうと思います。
     + 私は多分雨が降るだろうと思います。
@@ -1369,7 +1376,10 @@ ____
 ### explanatory sentence
 
 - conjugations
-  * nounな/Naな/A/V + のです/んです
+  * nounな/Naな/A/V + (の/ん) + です
+  * noun/Na + ではない + (の/ん) + です
+  * noun/Na + だった + (の/ん) + です
+  * noun/Na + ではなかった + (の/ん) + です
 - [のだ](./grammar.md#%E3%81%AE%E3%81%A0)
 - 昨日、家にいませんでしたね。どこへ行ったのですか。
   * 保証人のうちへ行ったのです。
@@ -1424,6 +1434,7 @@ ____
 ### の to reference an understood noun from the context
 
 - ... + Naな/V/A + の + は/を/が
+- ... + Naではない/Naだった/Naではなかった + の + は/を/が
 - 新宿へ行くバスはどれですか。
   * 新宿へ行くのはあれです。
 - どんな傘を買いましたか。
@@ -1592,6 +1603,7 @@ ____
 - question word + Na + か + ...
 - question word + A + か + ...
 - question word + V + か + ...
+- question word + nounだった/Naだった + か + ...
 - question word + か + ...
 - この薬の研究はもう10年間続けていますが、いつ成功するか、分かりません。
 - この電子辞書の値段はいくらか、インターネットで調べましょう。
@@ -1603,6 +1615,7 @@ ____
 
 - conjugations
   * noun/Na/A/V + かどうか + ...
+  * nounだった/Naだった + かどうか + ...
 - この牛乳は日本産ですか。
   * 日本産かどうか、店員に聞きましょう。
 - その仕事は今日中に完成できますか。
@@ -1859,11 +1872,16 @@ ____
 
 - conjugations
   * nounだ/Naだ/A/V + と思う
+  * nounではない/Naではない + と思う
+  * noun/Na + だった + と思う
+  * noun/Naではなかった + と思う
 
 ### apparently / they say that
 
 - (noun + によると +) nounだ/Naだ/A/V + そうだ
-- (noun + によると +) nounだった/Naだった + そうだ
+- (noun + によると +) nounではない/Naではない + そうだ
+- (noun + によると +) noun/Na + だった + そうだ
+- (noun + によると +) noun/Na + ではなかった + そうだ
 - there is no negative form of そうだ
   * ❌今年の冬は寒いそうではない。
   * ⭕️今年の冬は寒くないそうだ。
@@ -1887,6 +1905,9 @@ ____
 - [かも知れない](./grammar.md#%E3%81%8B%E3%82%82%E7%9F%A5%E3%82%8C%E3%81%AA%E3%81%84)
 - conjugations
   * noun/Na/A/V + かもしれない
+  * nounではない/Naではない + かもしれない
+  * noun/Na + だった + かもしれない
+  * noun/Na + ではなかった + かもしれない
 - 先生も海子さんの結婚式に出られるかもしれません。
 - 上田さんは7時半の電車に間に合わなかったかもしれません。7時15分に家を出たそう
   ですから。
@@ -1953,8 +1974,11 @@ ____
 - [時 (とき)](./grammar.md#%E6%99%82-%E3%81%A8%E3%81%8D)
 - conjugations
   * Vて + いる + とき
+  * Vない + とき
   * noun + の + とき
   * Naな/A + とき
+  * noun/Na + ではない + とき
+  * noun/Na + だった + とき
 - 昨日私が勉強しているとき、友達が遊びに来ました。
 - 数学が分からないとき、いつも兄に聞きます。
 - 母は若いとき、水泳の選手でした。
@@ -2152,6 +2176,7 @@ ____
 - part to be stressed + のは + ... + です。
 - conjugations
   * Naな/A/V + のは + ... + です。
+  * Naではない/Naだった/Naではなかった + のは + ... + です。
 - 陳さんが住んでいるのはあのアパートです。
 - あのアパートに住んでいるのは陳さんです。
 - 私が日本へ来たのは3月です。
@@ -2183,6 +2208,9 @@ ____
 - [ので](./particles.md#%E3%81%AE%E3%81%A7)
 - conjugations
   * nounな/Naな/A/V + ので
+  * nounではない/Naではない + ので
+  * noun/Na + だった + ので
+  * noun/Na + ではなかった + ので
 - 昨日は雨が降っていたので、一日中うちにいました。
 - 図書館は静かなので、私はいつも図書館で勉強します。
 - 今日は日曜日なので、学校は休みです。
@@ -2321,6 +2349,8 @@ ____
 
 - [し](./particles.md#%E3%81%97)
 - ... + も + nounだ/Naだ/A/V + し、... + も + ...
+- ... + も + nounではない/Naではない + し、... + も + ...
+- ... + も + nounだった/nounではなかった/Naだった/Naではなかった + し、... + も + ...
   * where も replaces が or を
   * the usage of も depends on whether the subject or object needs to be stated
 - 小林さんは頭もいいし、スポーツもできます。
@@ -2450,8 +2480,8 @@ ____
 
 - condition + ても、 + ...
 - conjugations
-  * nounでも/Naでも、 + ...
-  * nounでなくても/Naでなくても、 + ... (not ではなくても)
+  * noun/Na + でも、 + ...
+  * noun/Na + でなくても、 + ... (not ではなくても)
   * Aくても/Vても、 + ...
   * Aくなくても/Vなくても、 + ...
 - it is not the same as のに
@@ -2575,6 +2605,7 @@ ____
 ### that much
 
 - そんなに + Naな/A/V + のですか。
+- そんなに + Naだった + のですか。
 - 私のうちから学校まで2時間もかかります。
   * そんなにかかるのですか。
   * そんなに遠(とお)いのですか。
@@ -2896,7 +2927,9 @@ ____
 - conjugations
   * plain form + (の/ん) + なら
   * noun/A/V + (の/ん) + なら
-  * nounだった/Naだった + (の/ん) + なら
+  * noun/Na + ではない + (の/ん) + なら
+  * noun/Na + だった + (の/ん) + なら
+  * noun/Na + ではなかった + (の/ん) + なら
   * Naだ + なら
     + だ can be dropped if the adjective is present and affirmative
   * use of の/ん usually gives a sense of counterfactual
@@ -3052,7 +3085,8 @@ ____
 ### cause and its natural result
 
 - conjugations
-  * Vて / Aくて / Na + で / noun + で + expression
+  * Vて / Aくて / Naで / nounで + expression
+  * noun + でなくて / Na + でなくて / Aくなくて / Vなくて + expression
     + where expression is either
       + a natural emotion expression
       + an outcome or course of events
@@ -3084,7 +3118,9 @@ ____
 - [のに](./particles.md#%E3%81%AE%E3%81%AB)
 - conjugations
   * nounな/Naな/A/V + のに
-  * nounだった/Naだった + のに
+  * nounではない/Naではない + のに
+  * noun/Na + だった + のに
+  * noun/Na + ではなかった + のに
 - もう秋なのに、涼しくなりません。
 - 弟は歌が下手なのに、大きい声(こえ)で歌っています。
 - 彼は健康なのに、仕事をしていません。
@@ -3165,6 +3201,9 @@ ____
 
 - conjugations
   * noun/Na/A/V + でしょうか。
+  * noun/Na + ではない + でしょうか。
+  * noun/Na + だった + でしょうか。
+  * noun/Na + ではなかった + でしょうか。
 - 今何時でしょうか。
   * 6時半です。
 - 日本留学試験の願書(がんしょ)はいつからもらえるでしょうか。
@@ -3315,7 +3354,9 @@ ____
 
 - conjugations
   * noun/Na/Aい/Vる + らしい
+  * nounではない / Naではない / Aくない / Vない + らしい
   * nounだった / Naだった / Aかった / Vた + らしい
+  * nounではなかった / Naではなかった / Aくなかった / Vなかった + らしい
 - らしい is an adjective
 - the basis can be
   * objective situations or grounds observed by the speaker
