@@ -1353,7 +1353,8 @@ ____
 ### verb (transitive)
 
 - いたす - to do (humble language); aka 致す
-- 受ける (うける) - to receive; to take (an exam / a lesson)
+- 受ける (うける) - to receive; to take (an exam / a lesson); to answer; to
+  respond
 - 選ぶ (えらぶ) - to choose
 - 送る (おくる) - to send; to escort; to say goodbye to; to dispatch
 - 行う (おこなう) - to perform; to do; to conduct oneself; to carry out
