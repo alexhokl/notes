@@ -172,6 +172,10 @@ ____
   extensions from 20 browsers (Chromium-based, Firefox, Safari) on Windows,
   macOS and Linux; meant for authorised security research, incident response
   and DFIR
+- [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) - a self-hosted
+  reverse proxy (Go, MIT) that weighs the soul of each incoming HTTP request
+  with a proof-of-work challenge to stop AI scrapers and bots from reaching a
+  website
 
 ### git
 
