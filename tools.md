@@ -166,6 +166,12 @@ ____
 - [meli](https://meli-email.org/) - a terminal email client
 - [11ty/eleventy](https://www.11ty.dev/) - a static site generator like Jekyll
   or Hugo but it is written in Node.js
+- [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - a
+  CLI tool (Go, MIT) to decrypt and export passwords, cookies, history,
+  bookmarks, credit cards, downloads, localStorage, sessionStorage and
+  extensions from 20 browsers (Chromium-based, Firefox, Safari) on Windows,
+  macOS and Linux; meant for authorised security research, incident response
+  and DFIR
 
 ### git
 
