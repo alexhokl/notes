@@ -324,12 +324,32 @@ another time.
 
 Keep `KEY_TYPE=rsa4096` and do not create or renew `ed25519`/`cv25519`
 subkeys (the existing set expires on 2027-01-01; let it lapse). The NSA
-advisory of December 2026 suggests that Ed25519 and X25519 are likely broken
-or much weaker than thought, while RSA 3072+ is still acceptable as a stopgap
-(see [The NSA Advisory](https://words.filippo.io/nsa-advisory/)). The
-post-quantum options are not usable yet: GnuPG 2.5 supports Kyber (ML-KEM)
-encryption subkeys but not ML-DSA signatures, and a YubiKey can hold neither.
-`gpg_add_subkey` in the dotfiles (`functions_gpg`) uses `rsa4096` only.
+advisory of December 2026 leaves EdDSA and 256-bit curves out of its approved
+algorithms. Filippo Valsorda reads this as Ed25519 and X25519 being likely
+broken or much weaker than thought, with RSA 3072+ acceptable only as a
+stopgap (see [What to Make of the NSA
+Advisory](https://words.filippo.io/nsa-advisory/)). `gpg_add_subkey` in the
+dotfiles (`functions_gpg`) uses `rsa4096` only.
+
+Expiry does not protect files already encrypted to a `cv25519` subkey, as a
+copy can be kept and decrypted later. Re-encrypt the ones that matter and
+rotate any secrets in copies that others may hold. `gpg -e` picks the newest
+valid encryption subkey, so until the `cv25519` one lapses, select an RSA
+subkey explicitly with a trailing `!`.
+
+```sh
+gpg -r "$RSA_ENCRYPT_SUBKEY_ID"! -e something.txt
+```
+
+Post-quantum support in GnuPG 2.5 is partial.
+
+- Encryption: Kyber (ML-KEM) subkeys work, always paired with an elliptic
+  curve, but a YubiKey cannot hold the Kyber part. Use GnuPG 2.5.25 or later,
+  as 2.5.24 stores the Kyber part of the private key without passphrase
+  protection. Prefer `kyber1024_bp384` or `kyber768_bp384` over the `bp256`
+  and `cv25519` variants.
+- Signing and authentication: there is no ML-DSA for OpenPGP keys (2.5.25 adds
+  it to `gpgsm` only), so these stay `rsa4096`.
 
 Once all sets of new [subkeys](https://github.com/drduh/YubiKey-Guide#sub-keys)
 are generated, the [master key](./gpg.md#to-export-private-key),
