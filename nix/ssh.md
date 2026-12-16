@@ -61,7 +61,9 @@ Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)).
 signature is forged only if both are broken. It cannot be stored on a YubiKey,
 so it is a key file protected by a passphrase; keys on a YubiKey (via
 gpg-agent) stay RSA 4096 (see [GPG key
-management](./gpg.md#key-management-1)).
+management](./gpg.md#key-management-1)). OpenSSH 10.6 has no ML-DSA type for
+security keys either; `ecdsa-sk` and `ed25519-sk` are the only ones (see
+[YubiKey post-quantum support](../yubikey.md#post-quantum-support)).
 
 If `ssh-copy-id` is not available or password authentication is disabled on the
 remote server, one can always copy the content of the public key generated and

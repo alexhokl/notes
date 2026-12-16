@@ -350,6 +350,10 @@ Post-quantum support in GnuPG 2.5 is partial.
   and `cv25519` variants.
 - Signing and authentication: there is no ML-DSA for OpenPGP keys (2.5.25 adds
   it to `gpgsm` only), so these stay `rsa4096`.
+- [RFC 9980](https://www.rfc-editor.org/rfc/rfc9980.html) (June 2026) defines
+  ML-DSA and ML-KEM for OpenPGP, but there is no specification for using them on
+  an OpenPGP card such as a YubiKey (see [YubiKey post-quantum
+  support](../yubikey.md#post-quantum-support)).
 
 Once all sets of new [subkeys](https://github.com/drduh/YubiKey-Guide#sub-keys)
 are generated, the [master key](./gpg.md#to-export-private-key),

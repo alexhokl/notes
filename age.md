@@ -70,6 +70,10 @@ such as identity name, slot number and policies.
 age-plugin-yubikey --generate
 ```
 
+Since 0.6.0, this creates a hybrid (post-quantum) identity. To create a P-256
+only identity, add `--type tag`. Do not use `--pin-policy never` for a hybrid
+identity (see [age-plugin-yubikey](#age-plugin-yubikey)).
+
 ##### to export identity to a file for later decryption processes
 
 ```sh
@@ -84,7 +88,7 @@ age-plugin-yubikey --identity --slot 1 > someone.txt
 #      Created: Sat, 01 Jan 2023 08:00:00 +0000
 #   PIN policy: Once   (A PIN is required once per session, if set)
 # Touch policy: Always (A physical touch is required for every decryption)
-#    Recipient: age1yubikey1qdpzh5suu99aak6w7ejwh8tlafvkvuleyhwnvecnhppsz0duukqhgpgm5k4
+#    Recipient: age1tagpq1...
 AGE-PLUGIN-YUBIKEY-2ABCDEF
 ```
 
@@ -170,23 +174,44 @@ age-plugin-yubikey --list
 
 - the private key is a P-256 key generated in a PIV slot of the Yubikey and
   cannot be exported
+- since 0.6.0, an identity is hybrid by default: ML-KEM-768 (post-quantum) and
+  P-256 combined
+  * no Yubikey on sale runs ML-KEM (see [YubiKey post-quantum
+    support](./yubikey.md#post-quantum-support)), so its private seed is only
+    stored on the Yubikey, as a PIV data object
+  * the seed can be extracted; it is encrypted with PIN policy `once` or
+    `always`, but in plaintext with `never`
+  * touch policy does not protect the seed
+  * an existing P-256 identity cannot be converted; generate a new one and
+    re-encrypt the files
 - an identity is tied to a particular Yubikey (serial) and slot
   * a file encrypted to it can only be decrypted with that Yubikey
   * losing or resetting the Yubikey, or regenerating the slot (`--generate`,
     `--force`), makes every file encrypted to it unreadable
   * there is no master key to restore it from; add a backup recipient when
     encrypting instead
-- recipient `age1yubikey1…` is the public key of the slot
-  * encryption needs no Yubikey: an ephemeral key pair does ECDH with the
-    recipient and the result wraps the file key into a `piv-p256` stanza
+  * a hybrid recipient cannot be mixed with a non-hybrid one in the same file,
+    so the backup recipient of a hybrid identity has to be post-quantum as well
+- the recipient is the public key and its prefix shows the type
+  * `age1tagpq1…` - hybrid
+  * `age1tag1…` - P-256 only
+  * `age1yubikey1…` - P-256 only, from 0.5.1 or earlier; still decrypted
+- encryption needs no Yubikey
+  * for P-256, an ephemeral key pair does ECDH with the recipient and the
+    result wraps the file key into a stanza (`p256tagv2`, or `piv-p256` for
+    `age1yubikey1…`)
+  * hybrid recipients use `mlkem768p256tagv2` stanzas
 - identity file `AGE-PLUGIN-YUBIKEY-1…` is only a stub, not a secret
   * it records the Yubikey serial, the slot and a tag matching its stanzas
   * it can be recreated with `age-plugin-yubikey --identity --slot <slot>`
+  * a file written by 0.5.1 or earlier cannot decrypt files encrypted to
+    `age1tag1…`; recreate it to do so
 - decryption
   * the plugin finds the Yubikey and asks for the PIN (per PIN policy)
   * the Yubikey performs the ECDH after a touch (per touch policy)
   * the plugin unwraps the file key and hands it back to `age`
-  * the private key never leaves the Yubikey
+  * the P-256 private key never leaves the Yubikey; the ML-KEM seed of a hybrid
+    identity does, as the plugin runs ML-KEM on the machine
 
 ### PIV slot key types
 
@@ -198,9 +223,10 @@ age-plugin-yubikey --list
   * firmware 5.7 and later: also RSA 3072, RSA 4096, Ed25519, X25519
   * check with `ykman info` (`Firmware version`); generate with
     `ykman piv keys generate -a <algorithm>`
-- `age` can only use P-256
-  * `age-plugin-yubikey` generates and reads P-256 keys only (`piv-p256`
-    stanzas) and ignores other key types in a slot
+- `age` can only use P-256 keys in a slot
+  * `age-plugin-yubikey` generates and reads P-256 keys only and ignores other
+    key types in a slot
+  * the ML-KEM seed of a hybrid identity is in a data object, not in the slot
 
 ## Age file
 
