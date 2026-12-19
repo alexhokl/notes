@@ -494,8 +494,79 @@ To find the socket on remote machine
 gpgconf --list-dirs agent-socket
 ```
 
+To forward the local extra socket to the remote agent socket (in
+`~/.ssh/config`; the path on the remote machine contains the UID of the remote
+user, check it with `id -u` there)
+
+```
+Host remote
+  RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
+  StreamLocalBindUnlink yes
+```
+
 To copy public keys to the remote machine
 
 ```sh
 scp ~/.gnupg/pubring.kbx remote:~/.gnupg/
+```
+
+To copy only own public key to the remote machine and trust it ultimately
+(without it, signing on the remote machine fails with `no default secret key:
+No public key`)
+
+```sh
+gpg --export --export-options export-minimal $KEYID | ssh remote gpg --import
+ssh remote "gpg --with-colons --fingerprint $KEYID | awk -F: '\$1==\"fpr\" {print \$10\":6:\"; exit}' | gpg --import-ownertrust"
+```
+
+To check that the forwarded agent is used on the remote machine (subkeys on
+the card are listed as `ssb>`)
+
+```sh
+gpg --list-secret-keys $KEYID
+echo test | gpg --clearsign | gpg --verify
+```
+
+- The extra socket runs in restricted mode (`gpg-connect-agent` prints
+  `connection to the agent is in restricted mode`). Signing and decryption
+  work, but smartcard commands are refused, so on the remote machine
+  * `gpg --card-status` fails with `OpenPGP card not available: Forbidden`
+    (run it on the local machine instead)
+  * signing prints `problem with fast path key listing: Forbidden - ignored`,
+    which is harmless
+- The PIN is entered on the local machine.
+
+To stop the remote machine from starting its own agent (in place of the
+forwarded one)
+
+```sh
+echo no-autostart >> ~/.gnupg/common.conf
+systemctl --user mask --now gpg-agent.service gpg-agent.socket gpg-agent-extra.socket gpg-agent-ssh.socket gpg-agent-browser.socket
+```
+
+- Every SSH connection binds the same socket path, and `StreamLocalBindUnlink`
+  lets a new connection take it over from an open one. Once that connection
+  closes, nothing listens on the path, and the next `gpg` (or
+  `gpg-connect-agent` in `.bashrc`) in the remaining session starts a local
+  agent without the keys. Signing then fails with `skipped "<key ID>": No
+  secret key` (`INV_SGNR 9`) until the local agent is stopped.
+- With `no-autostart` it fails with `No agent running` instead; reconnect
+  with SSH to bind the forwarded socket again.
+- `common.conf` is used here because `gpg.conf` is shared with the local
+  machine through dotfiles. `keyboxd` (from `use-keyboxd`) keeps working, as
+  systemd starts it from `keyboxd.socket`.
+- Scripts that connect to the remote machine should pass `-o
+  ClearAllForwardings=yes` so that they do not take the socket over.
+
+To check which agent is in use on the remote machine (the version of the local
+machine means the forwarded one)
+
+```sh
+gpg-connect-agent "getinfo version" "getinfo pid" /bye
+```
+
+To stop a local agent that took the socket over, then reconnect with SSH
+
+```sh
+pkill -x gpg-agent
 ```
