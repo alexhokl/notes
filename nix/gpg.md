@@ -575,6 +575,7 @@ nothing, so its shells use the socket of the Rex tunnel (in `~/.ssh/config`)
 ```
 Host vm-rex
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
+  RemoteForward /run/user/1000/gnupg/S.gpg-agent.ssh /Users/alex/.gnupg/S.gpg-agent.ssh
   StreamLocalBindUnlink yes
 
 Host vm vm-rex
@@ -596,6 +597,33 @@ rex hosts edit vm --endpoint ssh://vm-rex
 - A dead socket shows as `Connection refused` when connecting to the path,
   while `ss -xlp` on the remote machine still lists an `sshd-session`
   listening on its old, unlinked socket.
+- To apply a change of `Host vm-rex` without quitting Rex, kill only the
+  tunnel's `ssh` process (`pgrep -fl -- '-- ssh://vm-rex'`); Rex starts a new
+  one within seconds and the terminals on `vm` stay open.
+
+The second `RemoteForward` gives Rex terminals on `vm` an SSH agent (the keys
+GitHub accepts are on the Yubikey, so `git pull` needs it). Each Rex terminal
+sets `SSH_AUTH_SOCK` to a link under `/run/user/1000/rex/agent/`, which leads
+somewhere only while `rex forward ssh-agent` runs on the Mac. Otherwise the
+link dangles and `git pull` fails with `Permission denied (publickey)`. The
+dotfiles `.bashrc` then switches to `/run/user/<uid>/gnupg/S.gpg-agent.ssh`
+(it checks that `SSH_AUTH_SOCK` is not a socket and the forwarded one is).
+
+To check it in a Rex terminal on `vm`
+
+```sh
+echo $SSH_AUTH_SOCK
+ssh-add -l
+ssh -T git@github.com
+```
+
+- The extra socket (`S.gpg-agent`) does not speak the ssh-agent protocol, so
+  the ssh socket needs its own forward.
+- The choice is made when a shell starts: open terminals keep the old value
+  until `exec bash`, and a shell started while a `rex forward ssh-agent` runs
+  keeps the Rex link, which dangles again once the forward stops.
+- While the tunnel is up, any process of `alex` on `vm` can use the agent
+  (only while the Yubikey is inserted in the Mac).
 
 To check which agent is in use on the remote machine (the version of the local
 machine means the forwarded one)
