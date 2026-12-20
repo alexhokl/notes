@@ -567,6 +567,36 @@ systemctl --user mask --now gpg-agent.service gpg-agent.socket gpg-agent-extra.s
 - Scripts that connect to the remote machine should pass `-o
   ClearAllForwardings=yes` so that they do not take the socket over.
 
+To keep the forwarded socket alive for every session, let one long-lived
+connection own it. On `vm` that is the Rex tunnel: `RemoteForward` sits only
+in a `vm-rex` alias, which the Rex host uses, and plain `ssh vm` forwards
+nothing, so its shells use the socket of the Rex tunnel (in `~/.ssh/config`)
+
+```
+Host vm-rex
+  RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
+  StreamLocalBindUnlink yes
+
+Host vm vm-rex
+  Hostname 100.97.48.46
+  User alex
+  ForwardAgent yes
+  IdentitiesOnly yes
+  IdentityAgent /Users/alex/.gnupg/S.gpg-agent.ssh
+```
+
+```sh
+rex hosts edit vm --endpoint ssh://vm-rex
+```
+
+- The Rex desktop app starts the tunnel (`rex __internal ssh-tunnel`) and
+  keeps the endpoint it started with; quit and reopen Rex after changing the
+  host.
+- Without Rex running, `ssh vm` has no agent; use `ssh vm-rex` then.
+- A dead socket shows as `Connection refused` when connecting to the path,
+  while `ss -xlp` on the remote machine still lists an `sshd-session`
+  listening on its old, unlinked socket.
+
 To check which agent is in use on the remote machine (the version of the local
 machine means the forwarded one)
 
