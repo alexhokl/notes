@@ -553,8 +553,17 @@ systemctl --user mask --now gpg-agent.service gpg-agent.socket gpg-agent-extra.s
 - With `no-autostart` it fails with `No agent running` instead; reconnect
   with SSH to bind the forwarded socket again.
 - `common.conf` is used here because `gpg.conf` is shared with the local
-  machine through dotfiles. `keyboxd` (from `use-keyboxd`) keeps working, as
-  systemd starts it from `keyboxd.socket`.
+  machine through dotfiles.
+- `common.conf` must not also hold `use-keyboxd`. `keyboxd` reads
+  `common.conf` too and refuses to start with `no-autostart` ("not starting
+  in supervised mode due to no-autostart"); after the next reboot every key
+  lookup fails with `No Keybox daemon running`. Keep the public keys in
+  `pubring.kbx`, which gpg reads without a daemon. To move keys out of a
+  keyboxd database, copy `public-keys.d` to a temporary `GNUPGHOME` with a
+  `common.conf` of only `use-keyboxd`, run
+  `gpg --export --export-options backup` there, and import the result with
+  `gpg --import --import-options restore` in the real home after removing
+  `use-keyboxd`.
 - Scripts that connect to the remote machine should pass `-o
   ClearAllForwardings=yes` so that they do not take the socket over.
 
