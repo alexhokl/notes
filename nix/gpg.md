@@ -573,7 +573,7 @@ in a `vm-rex` alias, which the Rex host uses, and plain `ssh vm` forwards
 nothing, so its shells use the socket of the Rex tunnel (in `~/.ssh/config`)
 
 ```
-Host vm-rex
+Match originalhost vm-rex exec "ps -o command= -p $(ps -o ppid= -p $PPID) | grep -q '__internal ssh-tunnel'"
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
   RemoteForward /run/user/1000/gnupg/S.gpg-agent.ssh /Users/alex/.gnupg/S.gpg-agent.ssh
   StreamLocalBindUnlink yes
@@ -593,12 +593,22 @@ rex hosts edit vm --endpoint ssh://vm-rex
 - The Rex desktop app starts the tunnel (`rex __internal ssh-tunnel`) and
   keeps the endpoint it started with; quit and reopen Rex after changing the
   host.
-- Without Rex running, `ssh vm` has no agent; use `ssh vm-rex` then.
+- Every `rex -S vm ...` CLI call opens its own short `ssh` to `vm-rex` (its
+  parent is `rex -S vm ...`). With a plain `Host vm-rex`, that connection took
+  both sockets over and left them dead when it exited, so signing on `vm`
+  failed with `No agent running` right after a CLI call. The `Match exec`
+  applies the forwards only when the parent of `ssh` is the Rex app's tunnel
+  (`rex __internal ssh-tunnel`); `ssh -G vm-rex` from a shell shows no
+  `remoteforward`.
+- Without Rex running, nothing forwards the sockets; forward them for one
+  connection with
+  `ssh -o StreamLocalBindUnlink=yes -R /run/user/1000/gnupg/S.gpg-agent:$HOME/.gnupg/S.gpg-agent.extra vm`.
 - A dead socket shows as `Connection refused` when connecting to the path,
   while `ss -xlp` on the remote machine still lists an `sshd-session`
   listening on its old, unlinked socket.
-- To apply a change of `Host vm-rex` without quitting Rex, kill only the
-  tunnel's `ssh` process (`pgrep -fl -- '-- ssh://vm-rex'`); Rex starts a new
+- To apply a change of the `vm-rex` forwards without quitting Rex, kill only the
+  tunnel's `ssh` process (`pgrep -fl 'ServerAliveCountMax=20.*ssh://vm-rex'`;
+  the CLI's use `ServerAliveCountMax=5`); Rex starts a new
   one within seconds and the terminals on `vm` stay open.
 
 The second `RemoteForward` gives Rex terminals on `vm` an SSH agent (the keys
