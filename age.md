@@ -4,6 +4,7 @@
   * [Key generation](#key-generation)
     + [Without Yubikey](#without-yubikey)
     + [With Yubikey](#with-yubikey)
+    + [Moving to a hybrid identity on Yubikey](#moving-to-a-hybrid-identity-on-yubikey)
   * [Operations](#operations)
 - [Concepts](#concepts)
   * [Key management](#key-management)
@@ -93,6 +94,61 @@ AGE-PLUGIN-YUBIKEY-2ABCDEF
 ```
 
 `Recipient` is the public key to be shared by encryption purpose.
+
+### Moving to a hybrid identity on Yubikey
+
+Files encrypted to a P-256 identity (`age1tag1…` or `age1yubikey1…`) can be
+decrypted without the Yubikey by a future quantum computer. A hybrid
+identity (`age1tagpq1…`) needs `age-plugin-yubikey` 0.6.0 or later and works on
+YubiKey 4 and 5 (see [age-plugin-yubikey](#age-plugin-yubikey) for how it
+stores its keys).
+
+##### to generate a hybrid identity
+
+```sh
+age-plugin-yubikey --generate --type tagpq --slot 2
+```
+
+- `tagpq` is the default type, so `--type tagpq` can be left out
+- choose a free slot; `--force` overwrites a used one and makes the files
+  encrypted to it unreadable
+- keep PIN policy `once` or `always`; with `never` the ML-KEM seed is stored in
+  plaintext
+- do not run another PIV tool at the same time when creating the first hybrid
+  identity, as it can overwrite the key that seals the seed
+
+##### to check the identity
+
+```sh
+age-plugin-yubikey --list
+```
+
+If it warns that the seed is missing, do not encrypt to that recipient, as the
+Yubikey cannot decrypt the file.
+
+##### to export the new identity
+
+```sh
+age-plugin-yubikey --identity --slot 2 > someone_pq.txt
+```
+
+An identity file written by 0.5.1 or earlier cannot decrypt files encrypted to
+tagged recipients; recreate it with the same command.
+
+##### to re-encrypt a file to the hybrid recipient
+
+```sh
+age --decrypt -i someone.txt something.txt.age \
+  | age -r $AGE_PQ_PUBLIC_KEY > something.txt.age.new \
+  && mv something.txt.age.new something.txt.age
+```
+
+where `someone.txt` is the old identity and `AGE_PQ_PUBLIC_KEY` the
+`age1tagpq1…` recipient
+
+- every recipient of a file has to be post-quantum, including a backup
+  recipient (`age-keygen` creates post-quantum keys since `age` 1.4)
+- keep the old identity until every file is re-encrypted
 
 ## Operations
 
