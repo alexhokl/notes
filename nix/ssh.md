@@ -141,6 +141,9 @@ Press <kbd>enter</kbd> <kbd>~</kbd> <kbd>.</kbd> in sequence.
 
 ## Agent forwarding
 
+![gpg-agent serving GPG and SSH with keys on a YubiKey, compared with a
+plain ssh-agent](./gpg_agent_local.svg)
+
 ### SSH agent
 
 ```sh
@@ -154,6 +157,8 @@ ForwardAgent yes
 ```
 
 ### GPG agent
+
+![Forwarding gpg-agent sockets from the Mac to vm](./gpg_agent_forwarding.svg)
 
 On the remote server, add the following line to `/etc/ssh/sshd_config`.
 

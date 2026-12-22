@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 620" role="img" aria-label="The Rex tunnel ssh vm-rex forwards two sockets. On vm, /run/user/1000/gnupg/S.gpg-agent leads to the Mac's S.gpg-agent.extra, used by gpg and git commit -S. /run/user/1000/gnupg/S.gpg-agent.ssh leads to the Mac's S.gpg-agent.ssh, used by git pull. The local gpg-agent on vm is masked and gpg has no-autostart. The PIN is entered on the Mac, where the YubiKey is.">
+  <style>
+    svg { --fg:#1d1d1b; --muted:#6b6b66; --bg:#fbfaf6; --panel:#f1efe7; --gpg:#3d6a9e; --ssh:#2f7d4f; --card:#c46a10; --bad:#b23a3a;
+      --sans:-apple-system,"Helvetica Neue",Arial,sans-serif; --mono:Menlo,"SF Mono",Consolas,monospace; }
+    @media (prefers-color-scheme: dark) {
+      svg { --fg:#e8e6dc; --muted:#9c9a90; --bg:#26261f; --panel:#1f1f1a; --gpg:#7fa8d9; --ssh:#6cc58f; --card:#f0a54a; --bad:#e07a7a; }
+    }
+    .t { fill:var(--fg); font:600 15px var(--sans); }
+    .h { fill:var(--fg); font:600 13px var(--sans); }
+    .s { fill:var(--muted); font:11px var(--sans); }
+    .m { fill:var(--fg); font:12px var(--mono); }
+    .ms { fill:var(--muted); font:10.5px var(--mono); }
+    .box { fill:var(--bg); stroke:var(--muted); stroke-width:1.2; }
+    .panel { fill:var(--panel); stroke:var(--muted); stroke-width:1; }
+    .a { fill:none; stroke-width:1.6; }
+    .dash { stroke-dasharray:5 4; }
+  </style>
+  <defs>
+    <marker id="arrow-card" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--card)"/>
+    </marker>
+    <marker id="arrow-gpg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--gpg)"/>
+    </marker>
+    <marker id="arrow-ssh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--ssh)"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="28" class="t">Forwarding gpg-agent from the Mac to vm over the Rex tunnel</text>
+
+  <!-- Mac panel -->
+  <rect x="20" y="48" width="270" height="402" rx="10" class="panel"/>
+  <text x="36" y="72" class="h">Mac (local)</text>
+  <text x="36" y="88" class="ms">~/.gnupg/</text>
+
+  <rect x="36" y="110" width="96" height="220" rx="8" class="box" style="stroke:var(--fg);stroke-width:1.6"/>
+  <text x="46" y="134" class="h">gpg-agent</text>
+  <text x="46" y="158" class="s">pinentry:</text>
+  <text x="46" y="172" class="s">PIN typed</text>
+  <text x="46" y="186" class="s">on the Mac</text>
+  <text x="46" y="214" class="s">scdaemon:</text>
+  <text x="46" y="228" class="s">card commands</text>
+  <text x="46" y="242" class="s">local only</text>
+
+  <rect x="150" y="128" width="128" height="50" rx="6" class="box" style="stroke:var(--gpg)"/>
+  <text x="158" y="148" class="m" style="font-size:11px">S.gpg-agent</text>
+  <text x="158" y="148" class="m" dy="14" style="font-size:11px">  .extra</text>
+  <text x="158" y="190" class="s">restricted mode</text>
+
+  <rect x="150" y="258" width="128" height="50" rx="6" class="box" style="stroke:var(--ssh)"/>
+  <text x="158" y="278" class="m" style="font-size:11px">S.gpg-agent</text>
+  <text x="158" y="278" class="m" dy="14" style="font-size:11px">  .ssh</text>
+  <text x="158" y="320" class="s">ssh-agent protocol</text>
+
+  <path marker-end="url(#arrow-gpg)" d="M148,153 L134,153" class="a" style="stroke:var(--gpg)"/>
+  <path marker-end="url(#arrow-ssh)" d="M148,283 L134,283" class="a" style="stroke:var(--ssh)"/>
+
+  <rect x="36" y="356" width="242" height="78" rx="8" class="box" style="stroke:var(--card);stroke-width:1.8"/>
+  <text x="48" y="378" class="h">YubiKey</text>
+  <text x="48" y="396" class="ms">sig / enc / auth  rsa4096</text>
+  <text x="48" y="414" class="s">must be inserted in the Mac</text>
+  <text x="48" y="428" class="s">gpg --card-status works only here</text>
+  <path marker-end="url(#arrow-card)" d="M84,332 L84,354" class="a" style="stroke:var(--card)"/>
+
+  <!-- tunnel -->
+  <rect x="300" y="110" width="270" height="220" rx="10" class="box dash" style="fill:none"/>
+  <text x="312" y="128" class="h">ssh vm-rex (Rex tunnel)</text>
+  <text x="312" y="144" class="ms">rex __internal ssh-tunnel</text>
+
+  <path marker-end="url(#arrow-gpg)" d="M598,166 L280,166" class="a" style="stroke:var(--gpg);stroke-width:2.2"/>
+  <text x="312" y="186" class="ms">RemoteForward</text>
+  <text x="312" y="200" class="ms">…/gnupg/S.gpg-agent</text>
+  <text x="312" y="214" class="ms">← ~/.gnupg/S.gpg-agent.extra</text>
+
+  <path marker-end="url(#arrow-ssh)" d="M598,283 L280,283" class="a" style="stroke:var(--ssh);stroke-width:2.2"/>
+  <text x="312" y="238" class="ms">RemoteForward</text>
+  <text x="312" y="252" class="ms">…/gnupg/S.gpg-agent.ssh</text>
+  <text x="312" y="266" class="ms">← ~/.gnupg/S.gpg-agent.ssh</text>
+  <text x="312" y="304" class="ms">StreamLocalBindUnlink yes</text>
+  <text x="312" y="320" class="s">applied only when the parent is the Rex tunnel</text>
+
+  <!-- vm panel -->
+  <rect x="590" y="48" width="270" height="402" rx="10" class="panel"/>
+  <text x="606" y="72" class="h">vm (remote)</text>
+  <text x="606" y="88" class="ms">/run/user/1000/gnupg/</text>
+
+  <rect x="600" y="141" width="128" height="50" rx="6" class="box" style="stroke:var(--gpg)"/>
+  <text x="610" y="170" class="m">S.gpg-agent</text>
+
+  <rect x="600" y="258" width="128" height="50" rx="6" class="box" style="stroke:var(--ssh)"/>
+  <text x="610" y="279" class="m" style="font-size:11px">S.gpg-agent</text>
+  <text x="610" y="279" class="m" dy="14" style="font-size:11px">  .ssh</text>
+
+  <rect x="742" y="128" width="108" height="76" rx="6" class="box" style="stroke:var(--gpg)"/>
+  <text x="750" y="148" class="m" style="font-size:11px">gpg</text>
+  <text x="750" y="164" class="m" style="font-size:11px">git commit -S</text>
+  <text x="750" y="182" class="s">needs own public</text>
+  <text x="750" y="196" class="s">key, ultimate trust</text>
+  <path marker-end="url(#arrow-gpg)" d="M740,166 L730,166" class="a" style="stroke:var(--gpg)"/>
+
+  <rect x="742" y="236" width="108" height="94" rx="6" class="box" style="stroke:var(--ssh)"/>
+  <text x="750" y="256" class="m" style="font-size:11px">git pull</text>
+  <text x="750" y="272" class="m" style="font-size:11px">ssh -T github</text>
+  <text x="750" y="290" class="s">picked by .bashrc</text>
+  <text x="750" y="304" class="s">if the Rex agent</text>
+  <text x="750" y="318" class="s">link dangles</text>
+  <path marker-end="url(#arrow-ssh)" d="M740,283 L730,283" class="a" style="stroke:var(--ssh)"/>
+
+  <rect x="600" y="356" width="250" height="78" rx="8" class="box dash" style="stroke:var(--bad)"/>
+  <text x="612" y="378" class="h" style="fill:var(--bad);text-decoration:line-through">local gpg-agent</text>
+  <text x="612" y="396" class="ms">systemctl --user mask …</text>
+  <text x="612" y="410" class="ms">no-autostart (common.conf)</text>
+  <text x="612" y="426" class="s">else it starts without keys</text>
+
+  <!-- notes -->
+  <text x="20" y="482" class="h">Notes</text>
+  <text x="20" y="504" class="s">• The extra socket is restricted: signing and decryption work, but gpg --card-status on vm fails with Forbidden.</text>
+  <text x="20" y="524" class="s">• Every SSH connection with RemoteForward takes the socket over; when it closes the path is dead (No agent running).</text>
+  <text x="32" y="540" class="s">So only the long-lived Rex tunnel forwards. Plain ssh vm and rex -S vm CLI calls forward nothing.</text>
+  <text x="20" y="560" class="s">• Without Rex running, forward for one connection with ssh -o StreamLocalBindUnlink=yes -R &lt;remote&gt;:&lt;local&gt; vm.</text>
+  <text x="20" y="580" class="s">• Check on vm: gpg-connect-agent "getinfo version" /bye shows the Mac's version; gpg -K lists ssb&gt;; ssh-add -l lists the card key.</text>
+  <text x="20" y="600" class="s">• Data flow: requests on vm travel back through the tunnel; the private keys and the PIN never leave the Mac.</text>
+</svg>

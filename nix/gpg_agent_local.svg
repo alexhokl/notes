@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" role="img" aria-label="On the Mac, gpg and ssh talk to gpg-agent through sockets in ~/.gnupg; gpg-agent asks for the PIN through pinentry and uses scdaemon to sign, decrypt and authenticate with the rsa4096 subkeys on the YubiKey. A plain ssh-agent instead holds private keys loaded from files.">
+  <style>
+    svg { --fg:#1d1d1b; --muted:#6b6b66; --bg:#fbfaf6; --gpg:#3d6a9e; --ssh:#2f7d4f; --card:#c46a10; --extra:#8a5aa8;
+      --sans:-apple-system,"Helvetica Neue",Arial,sans-serif; --mono:Menlo,"SF Mono",Consolas,monospace; }
+    @media (prefers-color-scheme: dark) {
+      svg { --fg:#e8e6dc; --muted:#9c9a90; --bg:#26261f; --gpg:#7fa8d9; --ssh:#6cc58f; --card:#f0a54a; --extra:#c39be0; }
+    }
+    .t { fill:var(--fg); font:600 15px var(--sans); }
+    .h { fill:var(--fg); font:600 13px var(--sans); }
+    .s { fill:var(--muted); font:11px var(--sans); }
+    .m { fill:var(--fg); font:12px var(--mono); }
+    .ms { fill:var(--muted); font:10.5px var(--mono); }
+    .box { fill:var(--bg); stroke:var(--muted); stroke-width:1.2; }
+    .gpg { stroke:var(--gpg); } .ssh { stroke:var(--ssh); } .card { stroke:var(--card); } .extra { stroke:var(--extra); }
+    .a { fill:none; stroke-width:1.6; }
+    .dash { stroke-dasharray:5 4; }
+  </style>
+  <defs>
+    <marker id="arrow-card" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--card)"/>
+    </marker>
+    <marker id="arrow-extra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--extra)"/>
+    </marker>
+    <marker id="arrow-gpg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--gpg)"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/>
+    </marker>
+    <marker id="arrow-ssh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--ssh)"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="28" class="t">gpg-agent on the Mac: one agent for GPG and SSH, keys on the YubiKey</text>
+
+  <!-- column headers -->
+  <text x="20" y="62" class="s">clients</text>
+  <text x="260" y="62" class="s">sockets in ~/.gnupg/ (gpgconf --list-dirs)</text>
+  <text x="540" y="62" class="s">agent</text>
+  <text x="740" y="62" class="s">hardware</text>
+
+  <!-- clients -->
+  <rect x="20" y="72" width="190" height="48" rx="6" class="box gpg"/>
+  <text x="32" y="93" class="m">gpg -s / -e / -d</text>
+  <text x="32" y="110" class="s">sign, encrypt, decrypt</text>
+
+  <rect x="20" y="146" width="190" height="48" rx="6" class="box gpg"/>
+  <text x="32" y="167" class="m">git commit -S</text>
+  <text x="32" y="184" class="s">runs gpg to sign</text>
+  <path marker-end="url(#arrow-gpg)" d="M115,146 L115,122" class="a gpg" style="stroke:var(--gpg)"/>
+
+  <rect x="20" y="236" width="190" height="62" rx="6" class="box ssh"/>
+  <text x="32" y="257" class="m">ssh / git pull</text>
+  <text x="32" y="274" class="ms">SSH_AUTH_SOCK</text>
+  <text x="32" y="289" class="s">or IdentityAgent in ~/.ssh/config</text>
+
+  <rect x="20" y="326" width="190" height="48" rx="6" class="box extra dash"/>
+  <text x="32" y="347" class="h">remote machine</text>
+  <text x="32" y="364" class="s">over SSH RemoteForward</text>
+
+  <!-- sockets -->
+  <rect x="260" y="72" width="220" height="48" rx="6" class="box gpg"/>
+  <text x="272" y="93" class="m">S.gpg-agent</text>
+  <text x="272" y="110" class="s">Assuan protocol, full access</text>
+
+  <rect x="260" y="243" width="220" height="48" rx="6" class="box ssh"/>
+  <text x="272" y="264" class="m">S.gpg-agent.ssh</text>
+  <text x="272" y="281" class="s">ssh-agent protocol</text>
+
+  <rect x="260" y="326" width="220" height="48" rx="6" class="box extra"/>
+  <text x="272" y="347" class="m">S.gpg-agent.extra</text>
+  <text x="272" y="364" class="s">restricted: no smartcard commands</text>
+
+  <path marker-end="url(#arrow-gpg)" d="M210,96 L258,96" class="a" style="stroke:var(--gpg)"/>
+  <path marker-end="url(#arrow-ssh)" d="M210,267 L258,267" class="a" style="stroke:var(--ssh)"/>
+  <path marker-end="url(#arrow-extra)" d="M210,350 L258,350" class="a" style="stroke:var(--extra)"/>
+
+  <!-- gpg-agent -->
+  <rect x="540" y="72" width="160" height="302" rx="8" class="box" style="stroke:var(--fg);stroke-width:1.6"/>
+  <text x="552" y="95" class="t">gpg-agent</text>
+  <text x="552" y="113" class="ms">gpgconf --launch</text>
+  <text x="552" y="127" class="ms">  gpg-agent</text>
+
+  <rect x="555" y="148" width="130" height="58" rx="5" class="box"/>
+  <text x="566" y="169" class="h">pinentry</text>
+  <text x="566" y="186" class="s">asks for the card PIN</text>
+  <text x="566" y="200" class="s">(always on the Mac)</text>
+
+  <rect x="555" y="300" width="130" height="58" rx="5" class="box card"/>
+  <text x="566" y="321" class="h">scdaemon</text>
+  <text x="566" y="338" class="s">talks to the card</text>
+  <text x="566" y="352" class="ms">gpg --card-status</text>
+
+  <path marker-end="url(#arrow-gpg)" d="M480,96 L538,96" class="a" style="stroke:var(--gpg)"/>
+  <path marker-end="url(#arrow-ssh)" d="M480,267 L538,267" class="a" style="stroke:var(--ssh)"/>
+  <path marker-end="url(#arrow-extra)" d="M480,350 L538,350" class="a" style="stroke:var(--extra)"/>
+  <path marker-end="url(#arrow-card)" d="M620,236 L620,298" class="a" style="stroke:var(--card)"/>
+  <text x="628" y="262" class="s">sign, decrypt,</text>
+  <text x="628" y="276" class="s">authenticate</text>
+
+  <!-- YubiKey -->
+  <rect x="740" y="210" width="125" height="164" rx="8" class="box card" style="stroke-width:1.8"/>
+  <text x="752" y="233" class="t">YubiKey</text>
+  <text x="752" y="250" class="s">OpenPGP applet</text>
+  <text x="752" y="274" class="ms">sig  rsa4096</text>
+  <text x="752" y="292" class="ms">enc  rsa4096</text>
+  <text x="752" y="310" class="ms">auth rsa4096</text>
+  <text x="752" y="333" class="s">listed as ssb&gt;</text>
+  <text x="752" y="348" class="s">auth key is what</text>
+  <text x="752" y="362" class="ms">ssh-add -L</text>
+  <path marker-end="url(#arrow-card)" d="M685,329 L738,329" class="a" style="stroke:var(--card)"/>
+
+  <!-- on-disk files -->
+  <rect x="740" y="72" width="125" height="114" rx="6" class="box dash"/>
+  <text x="752" y="93" class="h">on disk</text>
+  <text x="752" y="112" class="ms">pubring.kbx</text>
+  <text x="752" y="126" class="s">public keys, trust</text>
+  <text x="752" y="146" class="ms">private-keys-v1.d</text>
+  <text x="752" y="160" class="s">stubs pointing to</text>
+  <text x="752" y="174" class="s">the card, no secrets</text>
+  <path marker-end="url(#arrow-muted)" d="M700,130 L738,130" class="a dash" style="stroke:var(--muted)"/>
+
+  <!-- comparison: plain ssh-agent -->
+  <line x1="20" y1="410" x2="860" y2="410" style="stroke:var(--muted);stroke-width:.8"/>
+  <text x="20" y="438" class="h">Compare: plain ssh-agent with key files</text>
+
+  <rect x="20" y="456" width="190" height="48" rx="6" class="box ssh"/>
+  <text x="32" y="477" class="m">ssh / git pull</text>
+  <text x="32" y="494" class="ms">SSH_AUTH_SOCK</text>
+
+  <rect x="260" y="456" width="220" height="48" rx="6" class="box ssh"/>
+  <text x="272" y="477" class="m">ssh-agent</text>
+  <text x="272" y="494" class="s">keeps decrypted keys in memory</text>
+
+  <rect x="540" y="456" width="320" height="48" rx="6" class="box dash"/>
+  <text x="552" y="477" class="m">~/.ssh/app-test</text>
+  <text x="552" y="494" class="s">key file with passphrase, e.g. ssh-mldsa44-ed25519</text>
+
+  <path marker-end="url(#arrow-ssh)" d="M210,480 L258,480" class="a" style="stroke:var(--ssh)"/>
+  <path marker-end="url(#arrow-muted)" d="M538,480 L482,480" class="a dash" style="stroke:var(--muted)"/>
+  <text x="488" y="472" class="ms">ssh-add</text>
+
+  <text x="20" y="534" class="s">gpg-agent: the private keys never leave the YubiKey, and every operation needs the card (and its PIN once per session).</text>
+  <text x="20" y="552" class="s">ssh-agent: the private key is read from the file by ssh-add and held by the agent, so it works without hardware.</text>
+  <text x="20" y="570" class="s">Forward either agent with ssh -A (ForwardAgent yes); forward the GPG sockets with RemoteForward (see the forwarding diagram).</text>
+</svg>

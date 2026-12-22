@@ -199,6 +199,8 @@ gpg -o something.txt --decrypt something.txt.gpg
 
 ## Configuration
 
+![gpg-agent serving GPG and SSH with keys on a YubiKey](./gpg_agent_local.svg)
+
 ##### To find the configuration directory
 
 ```sh
@@ -481,6 +483,8 @@ non-relevant subkeys (that is, keeping only one set of subkeys).
 
 Reference: [drduh/YubiKey-Guide - Remote Machines (GPG Agent
 Forwarding)](https://github.com/drduh/YubiKey-Guide#remote-machines-gpg-agent-forwarding)
+
+![Forwarding gpg-agent sockets from the Mac to vm](./gpg_agent_forwarding.svg)
 
 To find the socket on local machine
 
