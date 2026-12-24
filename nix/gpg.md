@@ -639,6 +639,27 @@ ssh -T git@github.com
 - While the tunnel is up, any process of `alex` on `vm` can use the agent
   (only while the Yubikey is inserted in the Mac).
 
+To sign git commits on `vm` from the phone (Pixel 10), which has no GPG key,
+`gpg.program` on `vm` is `git-sign-auto` (in `bin` of dotfiles). At each
+signature it looks for a forwarded SSH agent holding `pixel10_rsa` and signs in
+SSH format with it; otherwise it runs `gpg`, which uses the Yubikey in the Mac.
+
+```sh
+git log -1 --format='%G? %GK'
+GIT_SIGN=gpg git commit
+```
+
+- The first command shows which key signed the last commit; the second forces
+  the Yubikey. The phone wins when both are connected.
+- The SSH app on the phone must forward its agent (`ssh-add -L` on `vm` lists
+  the key).
+- On `vm`, `~/.gitconfig_local` sets `gpg.program` and `~/.ssh/pixel10_rsa.pub`
+  names the key. Delete `~/.gitconfig_local` to go back to plain `gpg`.
+- `~/.ssh/allowed_signers` (on both machines) lists the SSH keys git accepts
+  when it verifies a commit.
+- GitHub shows such commits as verified only if the key is also added there
+  with key type "Signing Key".
+
 To check which agent is in use on the remote machine (the version of the local
 machine means the forwarded one)
 
