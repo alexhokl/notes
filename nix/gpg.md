@@ -641,8 +641,8 @@ ssh -T git@github.com
 
 To sign git commits on `vm` from the phone (Pixel 10), which has no GPG key,
 `gpg.program` on `vm` is `git-sign-auto` (in `bin` of dotfiles). At each
-signature it looks for a forwarded SSH agent holding `pixel10_rsa` and signs in
-SSH format with it; otherwise it runs `gpg`, which uses the Yubikey in the Mac.
+signature it looks for a forwarded SSH agent holding `pixel10_rsa_agent` and
+signs in SSH format with it; otherwise it runs `gpg`, which uses the Yubikey in the Mac.
 
 ```sh
 git log -1 --format='%G? %GK'
@@ -652,8 +652,15 @@ GIT_SIGN=gpg git commit
 - The first command shows which key signed the last commit; the second forces
   the Yubikey. The phone wins when both are connected.
 - The SSH app on the phone must forward its agent (`ssh-add -L` on `vm` lists
-  the key).
-- On `vm`, `~/.gitconfig_local` sets `gpg.program` and `~/.ssh/pixel10_rsa.pub`
+  the key). In ConnectBot, turn on "Use SSH auth agent" of the host and
+  "Remember keys in memory" in the settings.
+- A ConnectBot key with fingerprint protection does not work for this:
+  ConnectBot drops it from memory 30 seconds after the unlock, and `git pull`
+  then fails with `Permission denied (publickey)` while `ssh-add -l` prints
+  `The agent has no identities` ([issue
+  2212](https://github.com/connectbot/connectbot/issues/2212)). Use a key with a
+  password instead.
+- On `vm`, `~/.gitconfig_local` sets `gpg.program` and `~/.ssh/pixel10_rsa_agent.pub`
   names the key. Delete `~/.gitconfig_local` to go back to plain `gpg`.
 - `~/.ssh/allowed_signers` (on both machines) lists the SSH keys git accepts
   when it verifies a commit.
