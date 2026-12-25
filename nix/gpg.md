@@ -301,6 +301,15 @@ a machine to minimise the effort in managing the keygrips. Thus, if there are
 3 Yubikeys to be setup, 3 set of subkeys (9 keys; signing, encryption and
 authentication for each set) will be generated.
 
+#### Rotate subkeys with `gpg_rotate_subkeys`
+
+Bash function `gpg_rotate_subkeys` in
+[functions_gpg](https://github.com/alexhokl/dotfiles/blob/master/functions_gpg)
+guides through the whole rotation. The steps [by hand](#rotate-subkeys-by-hand)
+are kept below as a reference.
+
+#### Rotate subkeys by hand
+
 Assuming the offline master key is stored in
 `/mnt/encrypted-storage/key-$KEYID/mastersub.key`, import the master key by
 
@@ -453,20 +462,6 @@ ssh-add -L
 
 The public keys can then be uploaded to various services and remote server
 machines.
-
-#### Upload the public keys to GitHub
-
-```sh
-gh ssh-key add <(ssh-add -L) --title "yubikey $(ssh-add -L | tr -d '\n' | tail -c 3) - $(date +%Y)"
-gh gpg-key add <(gpg --export -a $KEYID) --title "yubikey-$(date +%Y)"
-```
-
-#### Upload the public keys to Bitbucket
-
-```sh
-bb create ssh-key < <(ssh-add -L) -l "yubikey $(ssh-add -L | tr -d '\n' | tail -c 3) - $(date +%Y)"
-bb create gpg-key < <(gpg --export -a $KEYID) -n "yubikey-$(date +%Y)"
-```
 
 #### On a machine where Yubikey cannot be used
 
