@@ -4,7 +4,7 @@
 
 - source: [豚肉 ロースと肩ロースと肩の違い](https://ryouribiyori.com/differences-in-pork-parts/)
 
-![豚肉の部位](./images/pork_cuts.png)
+![豚肉の部位](./images/pork_cuts.svg)
 
 - ミミ - ear
 - カシラ - head; cheek
@@ -27,7 +27,7 @@
 
 - source: [牛肉 カルビとバラ肉って違うの？](https://ryouribiyori.com/differences-in-beef-parts/)
 
-![牛肉の部位](./images/beef_cuts.png)
+![牛肉の部位](./images/beef_cuts.svg)
 
 - タン - tongue
 - ネック - neck
@@ -50,7 +50,7 @@
 
 - source: [鶏肉 もも肉とむね肉の違い](https://ryouribiyori.com/difference-between-chicken-breast-and-thigh/)
 
-![鶏肉の部位](./images/chicken_cuts.png)
+![鶏肉の部位](./images/chicken_cuts.svg)
 
 - セセリ - neck meat
 - 皮 (かわ) - skin
