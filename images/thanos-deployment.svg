@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="859" height="314" viewBox="0 0 859 314" role="img" aria-label="Thanos deployment architecture" font-family="'Proxima Nova', Montserrat, Helvetica, Arial, sans-serif">
+  <style>
+    .n { fill:#111; text-anchor:middle; }
+    .num { fill:#f00000; font-size:16px; text-anchor:middle; }
+    .line { stroke:#434343; }
+    .head, .dots { fill:#434343; }
+    @media (prefers-color-scheme: dark) {
+      .line { stroke:#c9c7be; }
+      .head, .dots { fill:#c9c7be; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="7" refY="2.5" orient="auto"><path class="head" d="M0 0L7 2.5L0 5z"/></marker>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%"><feDropShadow dx="1.5" dy="1.5" stdDeviation="1.5" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <g class="line" fill="none" stroke-width="1.1">
+    <path d="M340 85.5H297" marker-end="url(#arrow)"/>
+    <path d="M581 82.5L454 85.5" marker-end="url(#arrow)"/>
+    <path d="M677 99L374 236.5" marker-end="url(#arrow)"/>
+    <path d="M677 99L678.3 236" marker-end="url(#arrow)"/>
+    <path d="M231 168L120 233" marker-end="url(#arrow)"/>
+    <path d="M372 236L232 168.5" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+    <path d="M196 167L95 233" stroke-dasharray="4 3"/>
+  </g>
+  <g filter="url(#shadow)" stroke="#434343">
+    <path d="M165.5 22V151.5A65 16.5 0 0 0 295.5 151.5V22z" fill="#737373"/>
+    <ellipse cx="230.5" cy="22" rx="65" ry="16.5" fill="#ababab"/>
+    <rect x="340.5" y="63.5" width="112" height="43" rx="14" fill="#d9d9d9"/>
+    <rect x="597.5" y="48.5" width="192" height="32" rx="11" fill="#d9d9d9"/>
+    <rect x="589.5" y="58.5" width="192" height="32" rx="11" fill="#d9d9d9"/>
+    <rect x="581.5" y="66.5" width="192" height="32" rx="11" fill="#d9d9d9"/>
+    <rect x="22.5" y="233.5" width="192" height="32" rx="10" fill="#d9d9d9"/>
+    <rect x="333.5" y="237.5" width="210" height="65" rx="7" fill="#fff"/>
+    <rect x="638.5" y="237.5" width="210" height="65" rx="7" fill="#fff"/>
+  </g>
+  <path d="M333.5 280.5V244.5a7 7 0 0 1 7-7H413.5V280.5z" fill="#d9d9d9" stroke="#434343"/>
+  <path d="M413.5 280.5V237.5H536.5a7 7 0 0 1 7 7V280.5z" fill="#eee" stroke="#434343"/>
+  <text x="374.0" y="265.5" class="n" font-size="15.5">Sidecar</text>
+  <text x="477.5" y="266" class="n" font-size="15.5">Prometheus</text>
+  <text x="438.0" y="296" class="n" font-size="14">SSD</text>
+  <path d="M638.5 280.5V244.5a7 7 0 0 1 7-7H718.5V280.5z" fill="#d9d9d9" stroke="#434343"/>
+  <path d="M718.5 280.5V237.5H841.5a7 7 0 0 1 7 7V280.5z" fill="#eee" stroke="#434343"/>
+  <text x="679.0" y="265.5" class="n" font-size="15.5">Sidecar</text>
+  <text x="782.5" y="266" class="n" font-size="15.5">Prometheus</text>
+  <text x="743.0" y="296" class="n" font-size="14">SSD</text>
+  <text x="230" y="66" class="n" font-size="18" style="fill:#fff">Bucket</text>
+  <text x="396" y="93" class="n" font-size="18">Store</text>
+  <text x="677" y="90.5" class="n" font-size="18">Querier</text>
+  <text x="118.5" y="257" class="n" font-size="18">Compactor</text>
+  <g class="dots"><circle cx="583.5" cy="271.5" r="1.3"/><circle cx="589.5" cy="271.5" r="1.3"/><circle cx="595.5" cy="271.5" r="1.3"/></g>
+  <ellipse cx="257.5" cy="157" rx="16.5" ry="13.5" fill="#fff" stroke="#e8383d"/>
+  <text x="259.0" y="163" class="num">3</text>
+  <ellipse cx="437.5" cy="104.5" rx="16.5" ry="13.5" fill="#fff" stroke="#e8383d"/>
+  <text x="439.0" y="110.5" class="num">4</text>
+  <ellipse cx="724.5" cy="99.5" rx="16.5" ry="13.5" fill="#fff" stroke="#e8383d"/>
+  <text x="726.0" y="105.5" class="num">2</text>
+  <ellipse cx="406" cy="242.5" rx="16.5" ry="13.5" fill="#fff" stroke="#e8383d"/>
+  <text x="407.5" y="248.5" class="num">1</text>
+  <ellipse cx="710" cy="242.5" rx="16.5" ry="13.5" fill="#fff" stroke="#e8383d"/>
+  <text x="711.5" y="248.5" class="num">1</text>
+  <ellipse cx="182" cy="263" rx="16.5" ry="13.5" fill="#fff" stroke="#e8383d"/>
+  <text x="183.5" y="269" class="num">5</text>
+</svg>

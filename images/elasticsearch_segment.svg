@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1222" height="732" viewBox="0 0 1222 732" role="img" aria-label="Contents of an Elasticsearch segment" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <style>
+    .ink { fill:#000; }
+    .soft { fill:#404040; }
+    .b { font-weight:700; }
+    .i { font-style:italic; }
+    .m { font-family:Menlo, 'DejaVu Sans Mono', Consolas, monospace; white-space:pre; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill:#e8e6dc; }
+      .soft { fill:#cfcdc4; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="2" refY="8" orient="auto"><path d="M0 0L18 8L0 16z" fill="#3ebdb0"/></marker>
+  </defs>
+  <rect x="21.5" y="17.5" width="1188" height="699" fill="none" stroke="#3ebdb0" stroke-width="4"/>
+  <text x="615" y="57" class="ink b" font-size="32" text-anchor="middle">segment_0</text>
+  <rect x="39" y="93" width="676" height="342" fill="none" stroke="#e0478c" stroke-width="2.5"/>
+  <rect x="46" y="452" width="206" height="188" fill="none" stroke="#e0478c" stroke-width="2.5"/>
+  <rect x="266" y="449" width="449" height="247" fill="none" stroke="#e0478c" stroke-width="2.5"/>
+  <rect x="56.5" y="157.5" width="289" height="129" fill="none" stroke="#09a7e4" stroke-width="5"/>
+  <rect x="56.5" y="311.5" width="289" height="100" fill="none" stroke="#09a7e4" stroke-width="5"/>
+  <rect x="370.5" y="157.5" width="329" height="253" fill="none" stroke="#09a7e4" stroke-width="5"/>
+  <rect x="57" y="512" width="185" height="110" fill="none" stroke="#09a7e4" stroke-width="5"/>
+  <rect x="280" y="497" width="422" height="188" fill="none" stroke="#09a7e4" stroke-width="5"/>
+  <text x="377" y="130" class="ink b i" font-size="32" text-anchor="middle">term dictionary and frequency</text>
+  <text x="149" y="489" class="ink b i" font-size="32" text-anchor="middle">field names</text>
+  <text x="491" y="486" class="ink b i" font-size="32" text-anchor="middle">title term proximity</text>
+  <text x="200" y="194" class="soft b" font-size="28" text-anchor="middle">author</text>
+  <text x="201" y="348" class="soft b" font-size="28" text-anchor="middle">category</text>
+  <text x="534" y="194" class="soft b" font-size="28" text-anchor="middle">title</text>
+  <text x="66" y="243" class="soft m" font-size="23" xml:space="preserve">rasmus    1      14</text>
+  <text x="66" y="268" class="soft m" font-size="23" xml:space="preserve">uri       1      27</text>
+  <text x="66" y="397" class="soft m" font-size="23" xml:space="preserve">releases  2   14,27</text>
+  <text x="380" y="243" class="soft m" font-size="23" xml:space="preserve">1             1     14</text>
+  <text x="380" y="268" class="soft m" font-size="23" xml:space="preserve">apm           1     14</text>
+  <text x="380" y="292" class="soft m" font-size="23" xml:space="preserve">beta          2  14,27</text>
+  <text x="380" y="317" class="soft m" font-size="23" xml:space="preserve">cloud         1     27</text>
+  <text x="380" y="341" class="soft m" font-size="23" xml:space="preserve">elastic       2  14,27</text>
+  <text x="380" y="366" class="soft m" font-size="23" xml:space="preserve">enterprise    1     27</text>
+  <text x="380" y="389" class="soft m" font-size="23" xml:space="preserve">enters        1     14</text>
+  <text x="288" y="528" class="soft m" font-size="23" xml:space="preserve">1          (14: 4,5)</text>
+  <text x="288" y="552" class="soft m" font-size="23" xml:space="preserve">apm        (14:   1)</text>
+  <text x="288" y="577" class="soft m" font-size="23" xml:space="preserve">beta       (14:   3) (27: 3)</text>
+  <text x="288" y="602" class="soft m" font-size="23" xml:space="preserve">cloud      (27:   1)</text>
+  <text x="288" y="626" class="soft m" font-size="23" xml:space="preserve">elastic    (14:   0) (27: 0)</text>
+  <text x="288" y="651" class="soft m" font-size="23" xml:space="preserve">enterprise (27:   2)</text>
+  <text x="288" y="675" class="soft m" font-size="23" xml:space="preserve">enters     (14:   2)</text>
+  <text x="149" y="547" class="soft m" font-size="28.3" text-anchor="middle" xml:space="preserve">author</text>
+  <text x="149" y="576" class="soft m" font-size="28.3" text-anchor="middle" xml:space="preserve">category</text>
+  <text x="149" y="605" class="soft m" font-size="28.3" text-anchor="middle" xml:space="preserve">title</text>
+  <rect x="779.5" y="97.5" width="378" height="56" fill="none" stroke="#09a7e4" stroke-width="2.5"/>
+  <text x="969" y="136" class="ink b i" font-size="32" text-anchor="middle">deleted documents</text>
+  <rect x="779.5" y="174.5" width="378" height="56" fill="none" stroke="#09a7e4" stroke-width="2.5"/>
+  <text x="969" y="212" class="ink b i" font-size="32" text-anchor="middle">stored field values</text>
+  <rect x="779.5" y="250.5" width="378" height="55" fill="none" stroke="#09a7e4" stroke-width="2.5"/>
+  <text x="969" y="288" class="ink b i" font-size="32" text-anchor="middle">BKD trees</text>
+  <rect x="779.5" y="327" width="378" height="61" fill="none" stroke="#09a7e4" stroke-width="2.5"/>
+  <text x="969" y="364" class="ink b i" font-size="32" text-anchor="middle">normalization factors</text>
+  <rect x="779.5" y="407" width="378" height="60" fill="none" stroke="#09a7e4" stroke-width="2.5"/>
+  <text x="969" y="445" class="ink b i" font-size="32" text-anchor="middle">doc_values</text>
+  <rect x="777" y="558" width="383" height="114" fill="#3ebdb0"/>
+  <text x="969" y="595.0" font-size="31" text-anchor="middle" fill="#fff">Used for sorting and other</text>
+  <text x="969" y="627.5" font-size="31" text-anchor="middle" fill="#fff">operations that require an</text>
+  <text x="969" y="660.0" font-size="31" text-anchor="middle" fill="#fff">index to be “uninverted”</text>
+  <path d="M1002 558C1004 530 1000 508 991 487" fill="none" stroke="#3ebdb0" stroke-width="4" marker-end="url(#arrow)"/>
+</svg>

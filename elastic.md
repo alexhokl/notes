@@ -1167,7 +1167,7 @@ to restore `my_index` from `my_index_snapshot_1` in `my_local_repo`
 }
 ```
 
-![segment](./images/elasticsearch_segment.webp)
+![segment](./images/elasticsearch_segment.svg)
 
 - assuming the following documents are stored in the same shard and segment
   - normalization factors

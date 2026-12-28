@@ -48,7 +48,7 @@ In bullets
 
 ```
 #figure(
-  image("images/thanos-deployment.jpg", width: 80%),
+  image("images/thanos-deployment.svg", width: 80%),
   caption: [
     Thanos deployment
   ]

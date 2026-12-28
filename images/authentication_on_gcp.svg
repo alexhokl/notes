@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2710" height="1368" viewBox="0 0 2576 1300.4" role="img" aria-label="Decision tree of authentication methods on Google Cloud" font-family="'Google Sans', 'Product Sans', Roboto, Helvetica, Arial, sans-serif">
+  <style>
+    .ink { fill:#1a1a1a; }
+    .on { fill:#14181f; }
+    .label { font-size:45px; font-weight:500; text-anchor:middle; }
+    .pill { font-size:37px; font-weight:700; text-anchor:middle; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill:#e8e6dc; }
+    }
+  </style>
+  <defs>
+    <marker id="green" markerUnits="userSpaceOnUse" markerWidth="80" markerHeight="60" refX="0" refY="29.5" orient="auto"><path d="M0 0L78 29.5L0 59z" fill="#50a25b"/></marker>
+    <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="80" markerHeight="60" refX="0" refY="29.5" orient="auto"><path d="M0 0L78 29.5L0 59z" fill="#4a79eb"/></marker>
+  </defs>
+  <text x="45" y="121" class="ink" font-size="101">Authentication</text>
+  <text x="45" y="240" class="ink" font-size="101">methods</text>
+  <path d="M1362 216V294" fill="none" stroke="#50a25b" stroke-width="12" marker-end="url(#green)"/>
+  <path d="M1000 470H844V562" fill="none" stroke="#50a25b" stroke-width="12" marker-end="url(#green)"/>
+  <path d="M1740 470H1986V562" fill="none" stroke="#4a79eb" stroke-width="12" marker-end="url(#blue)"/>
+  <path d="M530 753H478V920" fill="none" stroke="#4a79eb" stroke-width="12" marker-end="url(#blue)"/>
+  <path d="M1176 742H1230V920" fill="none" stroke="#50a25b" stroke-width="12" marker-end="url(#green)"/>
+  <path d="M1672 753H1646V920" fill="none" stroke="#50a25b" stroke-width="12" marker-end="url(#green)"/>
+  <path d="M2314 742H2347V920" fill="none" stroke="#4a79eb" stroke-width="12" marker-end="url(#blue)"/>
+  <rect x="1157" y="107" width="411" height="109" rx="20" fill="none" stroke="#50a25b" stroke-width="12"/>
+  <text x="1362" y="178" class="ink label">Start</text>
+  <rect x="1158" y="356" width="423" height="241" rx="24" fill="#4a79eb"/>
+  <text x="1369" y="464" class="on label">Running on</text>
+  <text x="1369" y="521" class="on label">Google Cloud?</text>
+  <rect x="686" y="627" width="332" height="240" rx="24" fill="#4a79eb"/>
+  <text x="852" y="734" class="on label">Running on</text>
+  <text x="852" y="791" class="on label">GKE?</text>
+  <rect x="1834" y="633" width="319" height="228" rx="20" fill="none" stroke="#4a79eb" stroke-width="12"/>
+  <text x="1993" y="734" class="ink label">ID Token</text>
+  <text x="1993" y="791" class="ink label">available?</text>
+  <rect x="324" y="1001" width="319" height="229" rx="20" fill="none" stroke="#dea83f" stroke-width="12"/>
+  <text x="483" y="1074" class="ink label">Attach</text>
+  <text x="483" y="1131" class="ink label">service</text>
+  <text x="483" y="1188" class="ink label">account</text>
+  <rect x="1059" y="995" width="332" height="241" rx="24" fill="#dea83f"/>
+  <text x="1225" y="1103" class="on label">Use Workload</text>
+  <text x="1225" y="1160" class="on label">Identity</text>
+  <rect x="1491" y="1001" width="319" height="229" rx="20" fill="none" stroke="#dea83f" stroke-width="12"/>
+  <text x="1650" y="1074" class="ink label">Use Workload</text>
+  <text x="1650" y="1131" class="ink label">Identity</text>
+  <text x="1650" y="1188" class="ink label">Federation</text>
+  <rect x="2183" y="1001" width="319" height="229" rx="20" fill="none" stroke="#dea83f" stroke-width="12"/>
+  <text x="2342" y="1074" class="ink label">Create</text>
+  <text x="2342" y="1131" class="ink label">service</text>
+  <text x="2342" y="1188" class="ink label">account key</text>
+  <rect x="1000" y="417.5" width="160" height="87" rx="43.5" fill="#fff" stroke="#50a25b" stroke-width="12"/>
+  <text x="1080" y="475" class="pill" fill="#50a25b">Yes</text>
+  <rect x="1579" y="417.5" width="160" height="87" rx="43.5" fill="#fff" stroke="#d54538" stroke-width="12"/>
+  <text x="1659" y="475" class="pill" fill="#d54538">No</text>
+  <rect x="528" y="703.5" width="160" height="87" rx="43.5" fill="#fff" stroke="#d54538" stroke-width="12"/>
+  <text x="608" y="761" class="pill" fill="#d54538">No</text>
+  <rect x="1016" y="703.5" width="160" height="87" rx="43.5" fill="#fff" stroke="#50a25b" stroke-width="12"/>
+  <text x="1096" y="761" class="pill" fill="#50a25b">Yes</text>
+  <rect x="1673" y="703.5" width="160" height="87" rx="43.5" fill="#fff" stroke="#50a25b" stroke-width="12"/>
+  <text x="1753" y="761" class="pill" fill="#50a25b">Yes</text>
+  <rect x="2153" y="703.5" width="160" height="87" rx="43.5" fill="#fff" stroke="#d54538" stroke-width="12"/>
+  <text x="2233" y="761" class="pill" fill="#d54538">No</text>
+</svg>

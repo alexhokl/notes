@@ -10,7 +10,7 @@ ____
 
 ### Layers of file system
 
-![file system](../images/file_system.webp)
+![file system](../images/file_system.svg)
 
 Source: [Command Line
 Magic](https://mastodon.social/@climagic/110248394464668802)
