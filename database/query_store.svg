@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="500" viewBox="0 0 408 500" role="img" aria-label="Query Store folder and its reports in Object Explorer of SQL Server Management Studio" font-family="'Segoe UI', 'Open Sans', 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16">
+  <style>
+    .ink { fill:#1a1a1a; }
+    .drum { fill:#383838; }
+    .highlight { fill:none; stroke:#1220e0; stroke-width:2.5; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill:#e8e6dc; }
+      .drum { fill:#8a8a8a; }
+      .highlight { stroke:#6b8cff; }
+    }
+  </style>
+  <defs>
+    <g id="collapse"><rect x=".5" y=".5" width="12" height="12" rx="1.5" fill="#f4f4f4" stroke="#919191"/><path d="M3.5 6.5H9.5" stroke="#2b3a9e" stroke-width="1.4"/></g>
+    <g id="expand"><use href="#collapse"/><path d="M6.5 3.5V9.5" stroke="#2b3a9e" stroke-width="1.4"/></g>
+    <g id="folder"><path d="M0 3H6L8.5 .5H19V16H0z" fill="#dbac73"/><path d="M8.5 2.5H17.5" stroke="#fff" stroke-width="1.2"/></g>
+    <g id="database"><path d="M0 4V16.5A8.5 3.5 0 0 0 17 16.5V4z" class="drum"/><ellipse cx="8.5" cy="4" rx="7.8" ry="3" fill="#f0f0f0" stroke="#383838" stroke-width="1.4"/></g>
+    <g id="report"><rect x=".5" y=".5" width="21.5" height="18.5" fill="#f7f7f7" stroke="#8f8f8f"/><circle cx="10.5" cy="9.5" r="6.3" fill="#e3dede" stroke="#3a3a3a" stroke-width="1.5"/><path d="M15 14L20.5 18" stroke="#3a3a3a" stroke-width="2.2"/><path d="M5 10.5H7.5L10.5 7L13 9.5L16 9" fill="none" stroke="#3a3a3a" stroke-width="1.2"/></g>
+  </defs>
+  <use href="#collapse" x="9" y="33.1"/>
+  <use href="#database" x="33" y="27"/>
+  <rect x="57.5" y="25.5" width="192" height="24" fill="#0a6cd6" stroke="#1a1a1a" stroke-dasharray="1 1"/>
+  <text x="61" y="43.1" fill="#fff">AdventureWorksDW2019</text>
+  <use href="#expand" x="36" y="59.3"/>
+  <use href="#folder" x="60" y="54.7"/>
+  <text x="88" y="68.7" class="ink">Database Diagrams</text>
+  <use href="#expand" x="36" y="84.9"/>
+  <use href="#folder" x="60" y="80.3"/>
+  <text x="88" y="94.3" class="ink">Tables</text>
+  <use href="#expand" x="36" y="110.5"/>
+  <use href="#folder" x="60" y="105.9"/>
+  <text x="88" y="119.9" class="ink">Views</text>
+  <use href="#expand" x="36" y="136.1"/>
+  <use href="#folder" x="60" y="131.5"/>
+  <text x="88" y="145.5" class="ink">External Resources</text>
+  <use href="#expand" x="36" y="161.7"/>
+  <use href="#folder" x="60" y="157.1"/>
+  <text x="88" y="171.1" class="ink">Synonyms</text>
+  <use href="#expand" x="36" y="187.3"/>
+  <use href="#folder" x="60" y="182.7"/>
+  <text x="88" y="196.7" class="ink">Programmability</text>
+  <use href="#collapse" x="36" y="212.9"/>
+  <use href="#folder" x="60" y="208.3"/>
+  <text x="88" y="222.3" class="ink">Query Store</text>
+  <use href="#report" x="84.5" y="232.4"/>
+  <text x="115" y="247.9" class="ink">Regressed Queries</text>
+  <use href="#report" x="84.5" y="258.0"/>
+  <text x="115" y="273.5" class="ink">Overall Resource Consumption</text>
+  <use href="#report" x="84.5" y="283.6"/>
+  <text x="115" y="299.1" class="ink">Top Resource Consuming Queries</text>
+  <use href="#report" x="84.5" y="309.2"/>
+  <text x="115" y="324.7" class="ink">Queries With Forced Plans</text>
+  <use href="#report" x="84.5" y="334.8"/>
+  <text x="115" y="350.3" class="ink">Queries With High Variation</text>
+  <use href="#report" x="84.5" y="360.4"/>
+  <text x="115" y="375.9" class="ink">Query Wait Statistics</text>
+  <use href="#report" x="84.5" y="386.0"/>
+  <text x="115" y="401.5" class="ink">Tracked Queries</text>
+  <use href="#expand" x="36" y="417.7"/>
+  <use href="#folder" x="60" y="413.1"/>
+  <text x="88" y="427.1" class="ink">Service Broker</text>
+  <use href="#expand" x="36" y="443.3"/>
+  <use href="#folder" x="60" y="438.7"/>
+  <text x="88" y="452.7" class="ink">Storage</text>
+  <use href="#expand" x="36" y="468.9"/>
+  <use href="#folder" x="60" y="464.3"/>
+  <text x="88" y="478.3" class="ink">Security</text>
+  <rect x="24.5" y="200.5" width="352" height="214" class="highlight"/>
+</svg>

@@ -420,7 +420,7 @@ WHERE type_desc LIKE '%CONSTRAINT'
   * to enable `ALTER DATABASE your_database SET QUERY_STORE = ON (WAIT_STATS_CAPTURE_MODE = ON);`
   * after enabling query store, the statistics should be available via
     Management Studio in a few minutes
-    + ![query store in Management Studio](./query_store.webp)
+    + ![query store in Management Studio](./query_store.svg)
 - if adding `NO LOCK` to queries helps reducing contention and speeding things
   up, it is probably a good idea to take a look at Read Committed Snapshot
   Isolation (RCSI)
