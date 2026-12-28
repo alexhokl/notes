@@ -7,7 +7,7 @@
 - Prefer small, focused additions to existing topic files.
 - Give new topic files generic names that can hold related future content (e.g.
   `meat_cuts.md` with `## 豚肉`, `## 牛肉`, and `## 鶏肉` sections, not
-  `pork.md`). Store supporting diagrams in `./images/`.
+  `pork.md`). Store supporting diagrams next to the topic file.
 - Update `README.md` when adding a new topic file or a substantial new section.
 
 ## Vocabulary (`vocabulary.md`)

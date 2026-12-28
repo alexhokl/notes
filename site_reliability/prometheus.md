@@ -531,7 +531,7 @@ In `manifests/thanos-store-statefulSet.yaml`, remove flag
 kubectl create -f manifest/
 ```
 
-![thanos architecture](../images/thanos-deployment.svg)
+![thanos architecture](./thanos-deployment.svg)
 
 To add [Prometheus Pushgateway](https://github.com/prometheus/pushgateway)
 and its `serviceMonitor`.

@@ -895,7 +895,7 @@ gcloud beta device-run sessions cancel $SESSION --location=us-central1
 
 ### Authentication on GCP
 
-![authentication options on GCP](./images/authentication_on_gcp.svg)
+![authentication options on GCP](./authentication_on_gcp.svg)
 
 ### SAML
 
