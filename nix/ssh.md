@@ -36,9 +36,14 @@ ssh -i $HOME/.ssh/$SSH_KEY_NAME app@app-test.aws.com
 
 If the remote server does not accept `ssh-mldsa44-ed25519` keys (it needs a
 recent OpenSSH; check with `ssh -Q key` on the server), generate an RSA 4096
-key instead. As of December 2026, GitHub and Bitbucket do not accept
-`ssh-mldsa44-ed25519` keys, nor does OpenSSH 10.4 or older. To see the key
-types a server accepts without logging in, look for `server-sig-algs` in
+key instead.
+
+> [!NOTE]
+> As of December 2026, GitHub and Bitbucket do not accept `ssh-mldsa44-ed25519`
+> keys, nor does OpenSSH 10.4 or older.
+
+To see the key types a server accepts without logging in, look for
+`server-sig-algs` in
 
 ```sh
 ssh -vvv -o BatchMode=yes -o PreferredAuthentications=none git@github.com 2>&1 \
