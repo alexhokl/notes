@@ -1384,9 +1384,12 @@ disable IPv6.
 ### `System.Drawing.Common`
 
 If the .NET app uses the `System.Drawing.Common` assembly, `libgdiplus` will
-also need to be installed. Because `System.Drawing.Common` is no longer
-supported on Linux, this only works on .NET 6 and requires setting the
-`System.Drawing.EnableUnixSupport` runtime configuration switch.
+also need to be installed.
+
+> [!NOTE]
+> Because `System.Drawing.Common` is no longer supported on Linux, this only
+> works on .NET 6 and requires setting the `System.Drawing.EnableUnixSupport`
+> runtime configuration switch.
 
 In `runtimeconfig.template.json`, specify the property like
 
@@ -1754,7 +1757,7 @@ following steps may be needed to get the stuff compile.
 - nuget packages
   * `Microsoft.Extensions.Resilience` (general usages)
   * `Microsoft.Extensions.Http.Resilience` (for `HttpClient`)
-  * `Microsoft.Extensions.Http.Polly` (deprecated)
+  * `Microsoft.Extensions.Http.Polly`
   * `Polly.Core` (core abstractions and built-in strategies)
   * `Polly.Extensions` (telemetry and dependency injection)
   * `Polly.RateLimiting` (integration with `System.Threading.RateLimiting`)
@@ -1775,6 +1778,9 @@ following steps may be needed to get the stuff compile.
     + do more than one thing at the same time and take the fastest one
   * bulkhead isolation
 - the concept of resilience pipeline is similar to a policy
+
+> [!NOTE]
+> `Microsoft.Extensions.Http.Polly` is deprecated.
 
 ```cs
 services.AddResiliencePipeline(key, static builder =>

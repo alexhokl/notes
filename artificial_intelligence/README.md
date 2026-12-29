@@ -78,8 +78,11 @@ ____
   quickstart](https://github.com/google-gemini/proxy-to-gemini/blob/main/docs/quickstart.md)
   * a Docker proxy exposing Gemini models through OpenAI-compatible
     (`/v1/chat/completions`, `/v1/embeddings`) and Ollama-compatible APIs
-  * deprecated for the OpenAI case as Gemini API now supports OpenAI
-    compatibility natively; still useful for Ollama-only tools
+
+> [!NOTE]
+> `google-gemini/proxy-to-gemini` is deprecated for the OpenAI case as Gemini
+> API now supports OpenAI compatibility natively; it is still useful for
+> Ollama-only tools.
 
 ### GitHub Copilot
 

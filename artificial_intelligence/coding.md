@@ -96,9 +96,6 @@ markdown format, if the server (such as cloudflare) supports it.
 
 - "Get Shit Done", now "Git. Ship. Done."; a light meta-prompting, context
   engineering and spec-driven development system
-- the original repository `gsd-build/get-shit-done` was archived in June
-  2026; development continues as
-  [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
 - the problem it targets is context rot: output gets worse as the context
   window fills (earlier decisions are contradicted, conventions drift, files
   are hallucinated)
@@ -136,6 +133,11 @@ markdown format, if the server (such as cloudflare) supports it.
 - rule of thumb from its docs: if a task fits one short prompt and one agent
   turn, skip the phase loop
 - install: `npx @opengsd/gsd-core@latest`
+
+> [!NOTE]
+> The original repository `gsd-build/get-shit-done` was archived in June 2026;
+> development continues as
+> [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core).
 
 ### BMAD vs GSD
 

@@ -57,8 +57,11 @@ tmux new-session -d -s your-session-name -n your-window-name
 
 ##### To transfer a long running process from a terminal to tmux
 
-Note that [reptyr](https://github.com/nelhage/reptyr) has to be installed and it
-does not work on Mac yet.
+[reptyr](https://github.com/nelhage/reptyr) has to be installed.
+
+> [!NOTE]
+> As of December 2026, `reptyr` supports Linux and FreeBSD only. It does not
+> work on Mac.
 
 1. <kbd>ctrl</kbd><kbd>z</kbd> in the terminal running the process to pause it
 2. `bg` in the same terminal to continue the process in background

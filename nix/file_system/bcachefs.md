@@ -14,10 +14,13 @@ ___
 ## Notes
 
 - included in Linux 6.7 kernel in January 2024
-- removed from the mainline Linux kernel in v6.18 (late 2025) and now
-  maintained out-of-tree (distributed via DKMS and distro packages)
-- dropped the "experimental" label in mid-2026 (v1.38.6+), though caution and
-  backups are still advised due to its out-of-tree kernel status
+
+> [!NOTE]
+> Bcachefs was removed from the mainline Linux kernel in v6.18 (late 2025) and
+> is now maintained out-of-tree (distributed via DKMS and distro packages).
+>
+> It dropped the "experimental" label in mid-2026 (v1.38.6+), though caution and
+> backups are still advised due to its out-of-tree kernel status.
 
 ## Features
 

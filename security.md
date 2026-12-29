@@ -527,10 +527,15 @@ email addresses, IP addresses, and URIs. Note also that Web PKI allows for
 multiple names to be bound in a certificate and allows for wildcards in names.
 A certificate can have multiple SANs, and can have SANs like *.smallstep.com.
 
-There is a slow but ongoing transition from RSA to elliptic curve keys (ECDSA
-or EdDSA). If you decide to use RSA keys make them at least 2048 bits, and
-don’t bother with anything bigger than 4096 bits. If you use ECDSA, the P-256
-curve is probably best (`secp256k1` or `prime256v1` in `openssl`).
+> [!NOTE]
+> There is a slow but ongoing transition from RSA to elliptic curve keys (ECDSA
+> or EdDSA). However, the NSA advisory of December 2026 leaves EdDSA and 256-bit
+> curves (such as P-256) out of its approved algorithms (see [SSH key
+> generation](./nix/ssh.md#key-generation)).
+
+If you decide to use RSA keys make them at least 2048 bits, and don’t bother
+with anything bigger than 4096 bits. If you use ECDSA, the P-256 curve is
+probably best (`secp256k1` or `prime256v1` in `openssl`).
 
 Once a subscriber has a name and key pair the next step is to obtain a leaf
 certificate from a CA. The CA is going to want to authenticate (prove) two
@@ -627,10 +632,14 @@ revocation is not necessary.
 
 TLS is successor of SSL (SSL 2.0 and SSL 3.0) and it has 4 versions.
 
-- 1.0 (will be deprecated soon)
-- 1.1 (will be deprecated soon)
+- 1.0
+- 1.1
 - 1.2
 - 1.3
+
+> [!NOTE]
+> TLS 1.0 and 1.1 are deprecated since March 2021 (see [RFC
+> 8996](https://www.rfc-editor.org/rfc/rfc8996.html)).
 
 # File types
 

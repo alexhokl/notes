@@ -403,9 +403,11 @@ for base or derived types that were not otherwise included in the model.
 
 The base type of the provider is `Microsoft.EntityFrameworkCore.Relational`.
 
-Currently, only the table-per-hierarchy (TPH) pattern is implemented in EF
-Core. Other common patterns like table-per-type (TPT) and
-table-per-concrete-type (TPC) are not yet available.
+EF Core maps inheritance with the table-per-hierarchy (TPH) pattern by default.
+
+> [!NOTE]
+> Table-per-type (TPT) is available since EF Core 5.0 and
+> table-per-concrete-type (TPC) since EF Core 7.0.
 
 TPH uses a single table to store the data for all types in the hierarchy.
 A discriminator column is used to identify which type each row represents.
@@ -987,16 +989,15 @@ using (var connection = new SqlConnection(connectionString))
 ```
 
 Note that EF Core relies on database providers to implement support for
-`System.Transactions`. Although support is quite common among ADO.NET providers
-for .NET Framework, the API has only been recently added to .NET Core and hence
-support is not as widespread. If a provider does not implement support for
+`System.Transactions`. If a provider does not implement support for
 `System.Transactions`, it is possible that calls to these APIs will be
 completely ignored.
 
-Also note that, as of version 2.1, the `System.Transactions` implementation in
-.NET Core does not include support for distributed transactions, therefore you
-cannot use `TransactionScope` or `CommittableTransaction` to coordinate
-transactions across multiple resource managers.
+> [!NOTE]
+> The `System.Transactions` implementation in .NET supports distributed
+> transactions since .NET 7, on Windows only. On older versions or other
+> platforms, you cannot use `TransactionScope` or `CommittableTransaction` to
+> coordinate transactions across multiple resource managers.
 
 ### Disconnected Entities
 
@@ -1704,9 +1705,11 @@ await context.Employees.ExecuteUpdateAsync(s =>
 - SQL Server Indexed Views are automatically updated as their underlying tables
   are modified; this ensures that the view always shows the latest data, at the
   cost of slower updates
-- EF does not currently provide any specific API for creating or maintaining
-  views, materialized/indexed or otherwise; but it is perfectly fine to create
-  an empty migration and add the view definition via raw SQL.
+
+> [!NOTE]
+> EF does not currently provide any specific API for creating or maintaining
+> views, materialized/indexed or otherwise; but it is perfectly fine to create
+> an empty migration and add the view definition via raw SQL.
 
 ### Advanced performance topics
 
@@ -1887,10 +1890,12 @@ dotnet ef dbcontext optimize --precompile-queries
   * `query = query.Where(x => x.Name == "John");`
 - LINQ query expression syntax is not supported
   * `query = from x in query where x.Name == "John" select x;`
-- the generated compiled model and query interceptors may currently be quite
-  large in terms of code size, and take a long while to generate
 - EF providers may need to build in support for precompiled queries
 - value converters that use captured state are not supported
+
+> [!NOTE]
+> The generated compiled model and query interceptors may currently be quite
+> large in terms of code size, and take a long while to generate.
 
 ## Connection resiliency
 
@@ -2603,7 +2608,11 @@ GO
 
 -   Using bulk insert
     -   `EF.BulkInsert()`
-    -   this will be supported out of the box in EF 7.0
+
+> [!NOTE]
+> As of December 2026, EF Core has no built-in bulk insert. EF Core 7.0 added
+> `ExecuteUpdate` and `ExecuteDelete` for bulk updates and deletes only.
+
 -   Disable tracking in read-only queries
 
 ```csharp

@@ -835,8 +835,10 @@ gcloud beta device-run sessions submit instrumentation \
   --bucket-name=$BUCKET_NAME
 ```
 
-- `--apps` is deprecated in favour of `--pre-target-apps`, `--target-app` and
-  `--post-target-apps`
+> [!NOTE]
+> `--apps` is deprecated in favour of `--pre-target-apps`, `--target-app` and
+> `--post-target-apps`.
+
 - `--orchestrator-version auto` uses the default Android Test Orchestrator;
   omitting it runs without the orchestrator
 - `--test-targets` restricts tests to run (such as
@@ -1429,8 +1431,7 @@ BigQuery tables.
 - pricing
   * compute
     + on-demand
-      + `6.25 USD per TB` of data scanned (as of April 2026, the first 1 TB per
-        month is free)
+      + charged per TiB of data scanned
         + the number of columns selected in a query affects the amount of data scanned
     + capacity pricing
       + charged per slot-hour (slots correspond to virtual CPUs and memory)
@@ -1445,9 +1446,7 @@ BigQuery tables.
             used or not
           + max - the maximum when BigQuery autoscales to meet a sudden workload
             spike
-      + standard (`0.04 USD per slot-hour`)
-      + enterprise (`0.06 USD per slot-hour`)
-      + enterprise plus (`0.10 USD per slot-hour`)
+      + editions are standard, enterprise and enterprise plus
       + enterprise and enterprise plus allows 1-year or 3-year commitment with
         discounted price
       + enterprise has a higher up-time guarantee than standard and enterprise
@@ -1466,12 +1465,24 @@ BigQuery tables.
       + physical storage (charged on compressed size)
     + data type
       + active
-        + `0.02 GiB per month` for logical storage
-        + `0.04 GiB per month` for physical storage
       + long-term (after 90 days of no modification)
-        + half of the active storage price
-  * streaming inserts
-    + `0.025 USD per GiB` (the first 2 TB per month is free)
+  * streaming inserts (charged per amount of data ingested)
+
+> [!NOTE]
+> As of December 2026, the [prices](https://cloud.google.com/bigquery/pricing)
+> are as follows.
+>
+> - on-demand: `6.25 USD per TiB` of data scanned (the first 1 TiB per month is
+>   free)
+> - slot-hour: `0.04 USD` for standard, `0.06 USD` for enterprise and `0.10 USD`
+>   for enterprise plus
+> - active storage: about `0.023 USD per GiB per month` for logical storage and
+>   `0.04 USD per GiB per month` for physical storage
+> - long-term storage: about `0.016 USD per GiB per month` for logical storage
+>   and `0.02 USD per GiB per month` for physical storage
+> - streaming inserts: `0.025 USD per GiB` with Storage Write API over gRPC (the
+>   first 2 TiB per month is free), or `0.01 USD per 200 MiB` over REST
+
 - materialized view
   * user can run a query against a raw table and query optimizer can choose to
     use the materialized view instead
@@ -1811,4 +1822,6 @@ ON
   in Google Cloud
 - [CodeMender](https://cloud.google.com/security/codemender) an AI agent for
   code security which finds and fixes vulnerabilities in code
-  * it is still in preview (as of December 2026)
+
+> [!NOTE]
+> As of December 2026, CodeMender is still in preview.

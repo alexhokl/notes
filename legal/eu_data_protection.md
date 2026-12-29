@@ -348,7 +348,8 @@ other factors specific to the person's identity.
 
 #### Others
 
-A modernized SCC has been developed in June 2021.
+> [!NOTE]
+> A modernized SCC has been developed in June 2021.
 
 Together with ASEAN, European Commission has developed a guide (see references
 above) that identifies commonalities between the EU standard contractual clauses

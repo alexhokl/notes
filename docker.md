@@ -203,7 +203,10 @@ both `x86` and `arm64`.
 docker logs -f your-container-name
 ```
 
-##### To clean up docker logs (could be deprecated)
+##### To clean up docker logs
+
+> [!NOTE]
+> This could be deprecated.
 
 ```sh
 truncate -s 0 /var/lib/docker/containers/*/*-json.log

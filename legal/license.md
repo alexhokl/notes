@@ -174,10 +174,12 @@ ____
 - the GNU Lesser General Public License (LGPL) was created to have a weaker
   copyleft than the GPL, in that it does not require custom-developed source
   code to be made available under the same license terms
-- as of February 2024, usage of `GPLv2` is still higher than `GPLv3`
 - users
   * Linux kernel (`GPLv2`)
   * GCC
+
+> [!NOTE]
+> As of February 2024, usage of `GPLv2` is still higher than `GPLv3`.
 
 ## AGPL
 

@@ -64,8 +64,10 @@ may remove installed packages to resolve conflicts.
 
 ##### To add a key of a third-party repository
 
-`apt-key` is deprecated (and the SKS keyserver pool is shut down). Store the key
-in a keyring and reference it from the source entry instead.
+Store the key in a keyring and reference it from the source entry.
+
+> [!NOTE]
+> `apt-key` is deprecated (and the SKS keyserver pool is shut down).
 
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings

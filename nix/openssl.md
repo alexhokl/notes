@@ -55,8 +55,10 @@ openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout selfsigned.key -out 
 ```
 
 Note that `-nodes` stands for "no DES" where the user will not be asked for
-a password to encrypt the private key. In OpenSSL 3, `-nodes` is deprecated in
-favour of `-noenc`.
+a password to encrypt the private key.
+
+> [!NOTE]
+> In OpenSSL 3, `-nodes` is deprecated in favour of `-noenc`.
 
 ##### To generate key pair using elliptic curve P-256
 

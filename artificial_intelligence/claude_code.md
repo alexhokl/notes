@@ -27,8 +27,9 @@ ____
 
 ## File locations
 
-Facts marked "observed" were checked on macOS with Claude Code 2.1.352
-(Dec 2026); the docs do not state them.
+> [!NOTE]
+> Facts marked "observed" were checked on macOS with Claude Code 2.1.352 (Dec
+> 2026); the docs do not state them.
 
 ### Settings files and precedence
 

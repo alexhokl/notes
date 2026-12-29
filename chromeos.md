@@ -160,8 +160,9 @@ lxc launch images:archlinux archtest
 sudo dpkg-reconfigure tzdata
 ```
 
-Unfortunately, the trick of `lxc profile set default environment.TZ Asia/Hong_Kong`
-    does not work yet.
+> [!NOTE]
+> Unfortunately, the trick of `lxc profile set default environment.TZ
+> Asia/Hong_Kong` does not work yet.
 
 ### Components
 

@@ -234,9 +234,7 @@ age-plugin-yubikey --list
   cannot be exported
 - since 0.6.0, an identity is hybrid by default: ML-KEM-768 (post-quantum) and
   P-256 combined
-  * no Yubikey on sale runs ML-KEM (see [YubiKey post-quantum
-    support](./yubikey.md#post-quantum-support)), so its private seed is only
-    stored on the Yubikey, as a PIV data object
+  * the ML-KEM private seed is only stored on the Yubikey, as a PIV data object
   * the seed can be extracted; it is encrypted with PIN policy `once` or
     `always`, but in plaintext with `never`
   * touch policy does not protect the seed
@@ -270,6 +268,11 @@ age-plugin-yubikey --list
   * the plugin unwraps the file key and hands it back to `age`
   * the P-256 private key never leaves the Yubikey; the ML-KEM seed of a hybrid
     identity does, as the plugin runs ML-KEM on the machine
+
+> [!NOTE]
+> As of December 2026, no Yubikey on sale runs ML-KEM (see [YubiKey post-quantum
+> support](./yubikey.md#post-quantum-support)). This is why the seed is only
+> stored on the Yubikey.
 
 ### PIV slot key types
 

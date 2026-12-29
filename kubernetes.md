@@ -1258,12 +1258,14 @@ volumes:
 ### Pod security enforcement
 
 - Pod Security Policies (PSPs)
-  - deprecated
   - cluster-wide
 - Pod Security Admission is based around categorizing pods as privileged,
   baseline, and restricted and provides a more straightforward implementation
   than PSPs
   - enabled by default in Kubernetes version 1.23
+
+> [!NOTE]
+> Pod Security Policies were deprecated in Kubernetes 1.21 and removed in 1.25.
 
 ### Protecting Pod service account tokens
 
@@ -1777,8 +1779,11 @@ image.
 ### Kueue
 
 - [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) - enables
-  queuing of Kubernetes jobs; beta version at the time of writing;
-  [docs](https://kueue.sigs.k8s.io/)
+  queuing of Kubernetes jobs; [docs](https://kueue.sigs.k8s.io/)
+
+> [!NOTE]
+> As of December 2026, Kueue is at version 0.21 and its core APIs are `v1beta2`.
+> It is used in production.
 
 ### subtrace
 

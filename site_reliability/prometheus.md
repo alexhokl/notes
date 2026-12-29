@@ -433,8 +433,9 @@ with `ServiceMonitor` `coredns`, we need to modify `ports` section of service
     targetPort: 9153
 ```
 
-Note: There is a chance that we can add an extra `PodMonitor` instead of
-modifying the above service. But it is not done at the time of writing.
+> [!NOTE]
+> There is a chance that we can add an extra `PodMonitor` instead of modifying
+> the above service. But it is not done at the time of writing.
 
 On AKS, containers are unable to talk to Kubernetes API via subnet '172.x.x.x'
 ([ref](https://github.com/Azure/AKS/issues/552)).  As a result we need to add

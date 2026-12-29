@@ -79,8 +79,10 @@ ____
 
 # Post-quantum support
 
-As of December 2026, no YubiKey on general sale runs ML-DSA (signatures) or
-ML-KEM (key encapsulation). A new model that does is in public beta.
+> [!NOTE]
+> This whole section describes the state as of December 2026. No YubiKey on
+> general sale runs ML-DSA (signatures) or ML-KEM (key encapsulation). A new
+> model that does is in public beta.
 
 - existing YubiKeys cannot gain it, as [firmware cannot be
   updated](https://docs.yubico.com/hardware/yubikey/yk-tech-manual/yk5-firmware-overview.html)

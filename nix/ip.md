@@ -50,8 +50,9 @@ sudo ip route add default via 192.168.1.1
 sudo ip addr flush dev eth0 && sudo dhclient eth0
 ```
 
-Note that `dhclient` (ISC DHCP) is end-of-life; on newer systems use
-`sudo dhcpcd eth0`, `networkctl renew eth0` or `nmcli device reapply eth0`.
+> [!NOTE]
+> `dhclient` (ISC DHCP) is end-of-life; on newer systems use `sudo dhcpcd eth0`,
+> `networkctl renew eth0` or `nmcli device reapply eth0`.
 
 ###### To enable a network interface
 
@@ -71,11 +72,14 @@ sudo ip link set eth1 down
 ip route show
 ```
 
-or, with the deprecated `net-tools`,
+or, with `net-tools`,
 
 ```sh
 route -n
 ```
+
+> [!NOTE]
+> `net-tools` is deprecated.
 
 ###### To add a temporary static route
 

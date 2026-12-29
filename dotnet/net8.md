@@ -183,8 +183,8 @@ Core](https://learn.microsoft.com/en-us/aspnet/core/performance/rate-limit)
 - available since .NET 6 but not all library supported
   * `TrimMode` was set to `partial` until .NET 8
   * only assemblies that explicitly stated they supported trimming would be
-  * ASP.NET Core libraries are not compatible with trimming yet
-  trimmed
+    trimmed
+  * ASP.NET Core libraries were not compatible with trimming before .NET 8
 - remove code that is not used
 - libraries need to annotate types and methods calls to tell trimmer about code
   being used that the trimmer cannot determine

@@ -249,10 +249,12 @@ In prompt engineering, role playing is a way to give context to the model.
   * break it down for the model by asking the questions in smaller pieces
 - give example
 - take advantage of chat history (hence, giving more context)
-- currently, models understand programming language better than human languages
 - for a conversation requires more than the maximum number of tokens of a model,
   a trick can be used is that to ask the model to summarise the conversation so
   far and store the summary to database storage and replay it later.
+
+> [!NOTE]
+> Currently, models understand programming language better than human languages.
 
 ## Google AI Edge Gallery
 

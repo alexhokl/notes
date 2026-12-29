@@ -606,4 +606,7 @@ top
 sudo ss -tulpn
 ```
 
-or, with the deprecated `net-tools`, `sudo netstat -tupln`.
+or, with `net-tools`, `sudo netstat -tupln`.
+
+> [!NOTE]
+> `net-tools` is deprecated.

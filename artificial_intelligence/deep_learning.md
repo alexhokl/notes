@@ -17,12 +17,15 @@ ____
   * it is developed by Google
 - Keras
   * high-level API which can run on top of TensorFlow, PyTorch, or JAX
-  * it will have support for MLX (as of 2026-01-01)
 - MLX
   * a library for Apple Silicon
   * a drop-in replacement for Numpy
   * a python library
   * MIT licensed
+
+> [!NOTE]
+> As of December 2026, MLX is not among the built-in backends of Keras. Support
+> is planned as an add-on library.
 
 ### Un-related Libraries
 

@@ -1262,12 +1262,14 @@ It gives access to
 - Beat modules can be developed to collect SQL queries
 - it is more about normalising data, filtering data and may be adding more
     information to the data
-- Golang logs are supported while there is no support for .NET languages yet
 - Postgresql integration is available but not MSSQL
 - APM has to be installed on the application server to collect metrics
 - Combination of system and application metrics is possible
 - Slower in general and more resource consuming
 - Multiple `.conf` files can be used
+
+> [!NOTE]
+> Golang logs are supported while there is no support for .NET languages yet.
 
 #### Examples
 

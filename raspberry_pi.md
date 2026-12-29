@@ -89,9 +89,13 @@ ____
   * [Thread](https://www.threadgroup.org/)
     + has a lower energy consumption and better security (end-to-end encryption
       in the mesh network)
-    + it does not work with Home Assistant yet
   * WiFi
   * Bluetooth
+
+> [!NOTE]
+> As of December 2026, [Home
+> Assistant](https://www.home-assistant.io/integrations/matter/) supports Matter
+> over Thread through a Thread border router.
 
 ## Camera
 
