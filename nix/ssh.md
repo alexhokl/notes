@@ -56,8 +56,10 @@ To generate an RSA 4096 key
 ssh-keygen -t rsa -b 4096 -C $SSH_KEY_NAME -f $HOME/.ssh/$SSH_KEY_NAME
 ```
 
-New keys are either `ssh-mldsa44-ed25519` or `rsa4096`; do not generate
-`ed25519` (the default of `ssh-keygen`) or `ecdsa` keys.
+New keys are either `ssh-mldsa44-ed25519` or `rsa4096`.
+
+> [!WARNING]
+> Do not generate `ed25519` (the default of `ssh-keygen`) or `ecdsa` keys.
 
 > [!NOTE]
 > The NSA advisory of December 2026 leaves EdDSA and 256-bit curves out of its
