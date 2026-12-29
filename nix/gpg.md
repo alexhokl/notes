@@ -113,9 +113,11 @@ for the algorithm, key size and expiry; choose RSA with 4096 bits.
 
 New keys and subkeys are `rsa4096`; do not use the default algorithm of
 `gpg --gen-key`, nor `ed25519`/`cv25519` (see the note in [Key
-management](#key-management-1)). GnuPG has no ML-DSA, so `ssh-mldsa44-ed25519`
-keys are generated with `ssh-keygen` instead (see [SSH key
-generation](./ssh.md#key-generation)).
+management](#key-management-1)).
+
+> [!NOTE]
+> GnuPG has no ML-DSA, so `ssh-mldsa44-ed25519` keys are generated with
+> `ssh-keygen` instead (see [SSH key generation](./ssh.md#key-generation)).
 
 ##### To edit a key
 
@@ -129,7 +131,8 @@ gpg --edit-key $KEYID
 gpg --edit-key $KEYID passwd
 ```
 
-Note that master key and its subkeys shares the same passphrase (password).
+> [!NOTE]
+> Master key and its subkeys shares the same passphrase (password).
 
 ##### To delete a public key
 
@@ -252,7 +255,8 @@ To change PIN
 ykman openpgp access change-pin
 ```
 
-Note that the default admin PIN is `12345678` and the default PIN is `123456`.
+> [!NOTE]
+> The default admin PIN is `12345678` and the default PIN is `123456`.
 
 To reset the OpenPGP applet (all PINs back to default)
 
@@ -292,7 +296,8 @@ drduh/Yubikey-Guide](https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file#c
 Master key should be kept offline at all times and only accessed to revoke or
 issue new subkeys.
 
-Note that, once GPG keys are moved to a YubiKey, it cannot be moved again.
+> [!NOTE]
+> Once GPG keys are moved to a YubiKey, it cannot be moved again.
 
 ### Key management
 
@@ -330,8 +335,8 @@ for SUBKEY in sign encrypt auth ; do \
 done
 ```
 
-Note that to generate another set of subkeys, run the above `for` loop for
-another time.
+> [!NOTE]
+> To generate another set of subkeys, run the above `for` loop for another time.
 
 Keep `KEY_TYPE=rsa4096` and do not create or renew `ed25519`/`cv25519`
 subkeys (the existing set expires on 2027-01-01; let it lapse). The NSA
@@ -443,9 +448,13 @@ save
 EOF
 ```
 
-The exported public key can be uploaded onto a key server (Note that network
-connection of `pgp.mit.edu` can be pretty bad and upload via a browser can be
-used instead). Once upload has been completed, [import the public from key
+The exported public key can be uploaded onto a key server.
+
+> [!NOTE]
+> Network connection of `pgp.mit.edu` can be pretty bad and upload via a browser
+> can be used instead.
+
+Once upload has been completed, [import the public from key
 server](./gpg.md#to-import-a-public-key-from-key-server) again and test if the
 Yubikey can be used properly. Once the tests looks good, the public key can be
 further uploaded onto sites such as `github.com`. Since the public key contains

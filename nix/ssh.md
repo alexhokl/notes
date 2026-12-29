@@ -66,9 +66,12 @@ Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)).
 signature is forged only if both are broken. It cannot be stored on a YubiKey,
 so it is a key file protected by a passphrase; keys on a YubiKey (via
 gpg-agent) stay RSA 4096 (see [GPG key
-management](./gpg.md#key-management-1)). OpenSSH 10.6 has no ML-DSA type for
-security keys either; `ecdsa-sk` and `ed25519-sk` are the only ones (see
-[YubiKey post-quantum support](../yubikey.md#post-quantum-support)).
+management](./gpg.md#key-management-1)).
+
+> [!NOTE]
+> OpenSSH 10.6 has no ML-DSA type for security keys either; `ecdsa-sk` and
+> `ed25519-sk` are the only ones (see [YubiKey post-quantum
+> support](../yubikey.md#post-quantum-support)).
 
 If `ssh-copy-id` is not available or password authentication is disabled on the
 remote server, one can always copy the content of the public key generated and
@@ -108,8 +111,9 @@ KbdInteractiveAuthentication no
 PasswordAuthentication no
 ```
 
-Note that `KbdInteractiveAuthentication` replaces the deprecated
-`ChallengeResponseAuthentication` since OpenSSH 8.7.
+> [!NOTE]
+> `KbdInteractiveAuthentication` replaces the deprecated
+> `ChallengeResponseAuthentication` since OpenSSH 8.7.
 
 and reload sshd
 
@@ -208,12 +212,13 @@ If the forwarding is success, a line similar to the following should be shown.
 gpg-connect-agent: connection to agent is in restricted mode
 ```
 
-Note that one should copy its public keyring from the client to the remote
-server or pull from a PKI.
-
-```sh
-scp ~/.gnupg/pubring.kbx remote:~/.gnupg/
-```
+> [!NOTE]
+> One should copy its public keyring from the client to the remote server or
+> pull from a PKI.
+>
+> ```sh
+> scp ~/.gnupg/pubring.kbx remote:~/.gnupg/
+> ```
 
 ## Windows
 
@@ -231,7 +236,8 @@ Add the private key with normal user account.
 ssh-add ~\.ssh\your_key
 ```
 
-Note that ssh-agent service is disabled by default.
+> [!NOTE]
+> ssh-agent service is disabled by default.
 
 Reference: [OpenSSH key management - User key
 generation](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement#user-key-generation)

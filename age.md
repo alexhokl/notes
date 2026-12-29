@@ -64,8 +64,9 @@ age-plugin-yubikey
 
 ##### to generate key on Yubikey using the default Yubikey (or currently inserted one)
 
-Note that this option is not so interactive as there are some defaults applied
-such as identity name, slot number and policies.
+> [!NOTE]
+> This option is not so interactive as there are some defaults applied such as
+> identity name, slot number and policies.
 
 ```sh
 age-plugin-yubikey --generate
@@ -132,8 +133,9 @@ Yubikey cannot decrypt the file.
 age-plugin-yubikey --identity --slot 2 > someone_pq.txt
 ```
 
-An identity file written by 0.5.1 or earlier cannot decrypt files encrypted to
-tagged recipients; recreate it with the same command.
+> [!NOTE]
+> An identity file written by 0.5.1 or earlier cannot decrypt files encrypted to
+> tagged recipients; recreate it with the same command.
 
 ##### to re-encrypt a file to the hybrid recipient
 
@@ -396,7 +398,8 @@ Bech32 is a segregated witness (SegWit) address format used in some
 cryptocurrencies. See [this link](https://en.bitcoin.it/wiki/Bech32) for more
 detail. HRP refers to "human-readable part".
 
-Note that the `identity` is somehow worked like a private key.
+> [!NOTE]
+> The `identity` is somehow worked like a private key.
 
 ```
 receipient = X25519(identity, basepoint)
@@ -413,7 +416,8 @@ An example of `recipient` is as follows.
 age1zvkyg2lqzraa2lnjvqej32nkuu0ues2s82hzrye869xeexvn73equnujwj
 ```
 
-Note that the `recipient` is somehow worked like a public key.
+> [!NOTE]
+> The `recipient` is somehow worked like a public key.
 
 ## Conventions
 
