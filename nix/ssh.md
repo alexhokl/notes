@@ -190,7 +190,6 @@ Host work
 Match originalhost vm-rex exec "ps -o command= -p $(ps -o ppid= -p $PPID) | grep -q '__internal ssh-tunnel'"
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/username/.gnupg/S.gpg-agent.extra
   RemoteForward /run/user/1000/gnupg/S.gpg-agent.ssh /Users/username/.gnupg/S.gpg-agent.ssh
-  StreamLocalBindUnlink yes
 ```
 
 - A `Match` block applies its options when every condition holds.
@@ -204,8 +203,9 @@ Match originalhost vm-rex exec "ps -o command= -p $(ps -o ppid= -p $PPID) | grep
   app (`rex __internal ssh-tunnel`), the one long-lived connection to `vm`.
   A short `ssh vm-rex` from the command line does not take the sockets over.
   The `RemoteForward` lines and their caveats are described in [GPG agent
-  forwarding](./gpg.md#gpg-agent-forwarding), and `StreamLocalBindUnlink` in
-  [GPG agent](#gpg-agent).
+  forwarding](./gpg.md#gpg-agent-forwarding).
+- The server needs `StreamLocalBindUnlink yes` in `/etc/ssh/sshd_config` (see
+  [GPG agent](#gpg-agent)).
 - `ForwardAgent yes` in a `Host` block is described in [SSH
   agent](#ssh-agent).
 

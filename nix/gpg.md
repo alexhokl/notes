@@ -514,8 +514,11 @@ user, check it with `id -u` there)
 ```
 Host remote
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
-  StreamLocalBindUnlink yes
 ```
+
+The server needs `StreamLocalBindUnlink yes` in `/etc/ssh/sshd_config`, so that
+`sshd` replaces a socket file left at that path. The option has no effect on
+`RemoteForward` when set on the client (see [GPG agent](./ssh.md#gpg-agent)).
 
 To copy public keys to the remote machine
 
@@ -558,11 +561,11 @@ systemctl --user mask --now gpg-agent.service gpg-agent.socket gpg-agent-extra.s
 ```
 
 - Every SSH connection binds the same socket path, and `StreamLocalBindUnlink`
-  lets a new connection take it over from an open one. Once that connection
-  closes, nothing listens on the path, and the next `gpg` (or
+  on the server lets a new connection take it over from an open one. Once that
+  connection closes, nothing listens on the path, and the next `gpg` (or
   `gpg-connect-agent` in `.bashrc`) in the remaining session starts a local
-  agent without the keys. Signing then fails with `skipped "<key ID>": No
-  secret key` (`INV_SGNR 9`) until the local agent is stopped.
+  agent without the keys. Signing then fails with `skipped "<key ID>": No secret
+  key` (`INV_SGNR 9`) until the local agent is stopped.
 - With `no-autostart` it fails with `No agent running` instead; reconnect
   with SSH to bind the forwarded socket again.
 - `common.conf` is used here because `gpg.conf` is shared with the local
@@ -589,7 +592,6 @@ nothing, so its shells use the socket of the Rex tunnel (in `~/.ssh/config`)
 Match originalhost vm-rex exec "ps -o command= -p $(ps -o ppid= -p $PPID) | grep -q '__internal ssh-tunnel'"
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
   RemoteForward /run/user/1000/gnupg/S.gpg-agent.ssh /Users/alex/.gnupg/S.gpg-agent.ssh
-  StreamLocalBindUnlink yes
 
 Host vm vm-rex
   Hostname 100.97.48.46
@@ -615,7 +617,7 @@ rex hosts edit vm --endpoint ssh://vm-rex
   `remoteforward`.
 - Without Rex running, nothing forwards the sockets; forward them for one
   connection with
-  `ssh -o StreamLocalBindUnlink=yes -R /run/user/1000/gnupg/S.gpg-agent:$HOME/.gnupg/S.gpg-agent.extra vm`.
+  `ssh -R /run/user/1000/gnupg/S.gpg-agent:$HOME/.gnupg/S.gpg-agent.extra vm`.
 - A dead socket shows as `Connection refused` when connecting to the path,
   while `ss -xlp` on the remote machine still lists an `sshd-session`
   listening on its old, unlinked socket.

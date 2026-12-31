@@ -96,8 +96,7 @@
   <text x="312" y="238" class="ms">RemoteForward</text>
   <text x="312" y="252" class="ms">…/gnupg/S.gpg-agent.ssh</text>
   <text x="312" y="266" class="ms">← ~/.gnupg/S.gpg-agent.ssh</text>
-  <text x="312" y="304" class="ms">StreamLocalBindUnlink yes</text>
-  <text x="312" y="320" class="s">applied only when the parent is the Rex tunnel</text>
+  <text x="312" y="304" class="s">applied only when the parent is the Rex tunnel</text>
 
   <!-- vm panel -->
   <rect x="590" y="48" width="270" height="402" rx="10" class="panel"/>
@@ -137,7 +136,7 @@
   <text x="20" y="504" class="s">• The extra socket is restricted: signing and decryption work, but gpg --card-status on vm fails with Forbidden.</text>
   <text x="20" y="524" class="s">• Every SSH connection with RemoteForward takes the socket over; when it closes the path is dead (No agent running).</text>
   <text x="32" y="540" class="s">So only the long-lived Rex tunnel forwards. Plain ssh vm and rex -S vm CLI calls forward nothing.</text>
-  <text x="20" y="560" class="s">• Without Rex running, forward for one connection with ssh -o StreamLocalBindUnlink=yes -R &lt;remote&gt;:&lt;local&gt; vm.</text>
+  <text x="20" y="560" class="s">• Without Rex running, forward for one connection with ssh -R &lt;remote&gt;:&lt;local&gt; vm. sshd_config on vm needs StreamLocalBindUnlink yes.</text>
   <text x="20" y="580" class="s">• Check on vm: gpg-connect-agent "getinfo version" /bye shows the Mac's version; gpg -K lists ssb&gt;; ssh-add -l lists the card key.</text>
   <text x="20" y="600" class="s">• Data flow: requests on vm travel back through the tunnel; the private keys and the PIN never leave the Mac.</text>
 </svg>
