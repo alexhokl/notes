@@ -511,7 +511,7 @@ To forward the local extra socket to the remote agent socket (in
 `~/.ssh/config`; the path on the remote machine contains the UID of the remote
 user, check it with `id -u` there)
 
-```
+```apacheconf
 Host remote
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
 ```
@@ -588,7 +588,7 @@ connection own it. On `vm` that is the Rex tunnel: `RemoteForward` sits only
 in a `vm-rex` alias, which the Rex host uses, and plain `ssh vm` forwards
 nothing, so its shells use the socket of the Rex tunnel (in `~/.ssh/config`)
 
-```
+```apacheconf
 Match originalhost vm-rex exec "ps -o command= -p $(ps -o ppid= -p $PPID) | grep -q '__internal ssh-tunnel'"
   RemoteForward /run/user/1000/gnupg/S.gpg-agent /Users/alex/.gnupg/S.gpg-agent.extra
   RemoteForward /run/user/1000/gnupg/S.gpg-agent.ssh /Users/alex/.gnupg/S.gpg-agent.ssh

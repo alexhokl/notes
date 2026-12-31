@@ -368,7 +368,7 @@ following.
 
 Edit file `/opt/bitnami/apache2/conf/bitnami/bitnami-apps-prefix.conf` and add the following (to the top if not working properly)
 
-```
+```apacheconf
 RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteRule ^/(.*) https://%{SERVER_NAME}/$1 [R,L]

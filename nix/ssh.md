@@ -97,7 +97,7 @@ ssh-add -L
 Edit `/etc/ssh/sshd_config` and create or change the following entries with `no`
 values
 
-```
+```apacheconf
 KbdInteractiveAuthentication no
 PasswordAuthentication no
 ```
