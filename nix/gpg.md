@@ -20,7 +20,7 @@ ____
 # Key servers
 
 - [keys.openpgp.org](https://keys.openpgp.org/)
-- [pgp.mit.edu](https://pgp.mit.edu/)
+- [keyserver.ubuntu.com](https://keyserver.ubuntu.com/)
 
 # Commands
 
@@ -41,7 +41,7 @@ gpg -K
 ##### To list all key IDs
 
 ```sh
-gpg -K --keyid-format LONG | grep sec | awk '{ print $2 }' | awk -F '/' '{ print $2 }'
+gpg -K --with-colons | awk -F: '/^sec:/ { print $5 }'
 ```
 
 ##### To export private key
@@ -50,7 +50,7 @@ gpg -K --keyid-format LONG | grep sec | awk '{ print $2 }' | awk -F '/' '{ print
 gpg --export-secret-keys -a $KEYID
 ```
 
-`-a` to ascii-armored the key
+`-a` to ASCII-armor the key
 
 
 ##### To export sub keys
@@ -71,53 +71,33 @@ gpg --export -a $KEYID
 gpg --import filename.asc
 ```
 
-##### To import GPG key(s) from another machine via SSH
-
-```sh
-ssh user_name@server_name gpg --export-secret-key $KEYID | gpg --import
-```
-
 ##### To import a public key from key server
 
 ```sh
 gpg --keyserver hkps://keys.openpgp.org --recv-keys $KEYID
 ```
 
-or, from default set of servers
+or, from the key server set by `keyserver` in `~/.gnupg/gpg.conf`
 
 ```sh
-gpg --recv $KEYID
+gpg --recv-keys $KEYID
 ```
 
 or, using email address
 
 ```sh
-gpg --auto-key-locate keyserver --keyserver hkps://keys.openpgp.org --locate-keys user@example.com
+gpg --auto-key-locate keyserver --keyserver hkps://keys.openpgp.org --locate-external-keys user@example.com
 ```
+
+`--locate-external-keys` fetches the key even if there is a local copy, whereas
+`--locate-keys` uses the local copy first. `keys.openpgp.org` finds a key by
+email address only if its owner has confirmed the address there.
 
 ##### To upload a (public) key to key server
 
 ```sh
-gpg --keyserver pgp.mit.edu --send-key $KEYID
+gpg --keyserver hkps://keys.openpgp.org --send-keys $KEYID
 ```
-
-##### To generate a key
-
-```sh
-gpg --quick-generate-key "Name <name@example.com>" rsa4096 cert 2y
-```
-
-This creates a certify-only master key; add subkeys as in [Key
-management](#key-management-1). Alternatively, `gpg --full-generate-key` asks
-for the algorithm, key size and expiry; choose RSA with 4096 bits.
-
-New keys and subkeys are `rsa4096`; do not use the default algorithm of
-`gpg --gen-key`, nor `ed25519`/`cv25519` (see the note in [Key
-management](#key-management-1)).
-
-> [!NOTE]
-> GnuPG has no ML-DSA, so `ssh-mldsa44-ed25519` keys are generated with
-> `ssh-keygen` instead (see [SSH key generation](./ssh.md#key-generation)).
 
 ##### To edit a key
 
@@ -125,14 +105,14 @@ management](#key-management-1)).
 gpg --edit-key $KEYID
 ```
 
-##### To change password of a key
+##### To change the passphrase of a key
 
 ```sh
 gpg --edit-key $KEYID passwd
 ```
 
 > [!NOTE]
-> Master key and its subkeys shares the same passphrase (password).
+> Master key and its subkeys shares the same passphrase.
 
 ##### To delete a public key
 
@@ -160,7 +140,15 @@ gpg -a --export $KEYID | gpg --list-packets
 gpg -s something.txt
 ```
 
-and a signature will be generated as file `something.txt.gpg`
+This generates `something.txt.gpg`, which contains both the content of the file
+(compressed but not encrypted) and the signature.
+
+or, to generate a detached signature (`something.txt.asc`, which contains the
+signature only)
+
+```sh
+gpg -a --detach-sign something.txt
+```
 
 ##### To verify a signature
 
@@ -171,13 +159,7 @@ gpg --verify something.txt.gpg
 or, if the content and signature are detached,
 
 ```sh
-gpg --verify signature.asc content.txt
-```
-
-##### To encrypt with symmetric cipher and passphrase
-
-```sh
-gpg -c something.txt
+gpg --verify something.txt.asc something.txt
 ```
 
 ##### To encrypt with one of the stored public keys
@@ -193,6 +175,26 @@ or, with specified recipient
 ```sh
 gpg -r user@test.com -e something.txt
 ```
+
+> [!NOTE]
+> `gpg` encrypts to the newest valid encryption subkey of a recipient only. With
+> one set of subkeys per Yubikey, a file encrypted to own email address can be
+> decrypted only with the Yubikey holding the newest one. To decrypt with any of
+> the Yubikeys, specify each encryption subkey with a trailing `!`.
+>
+> ```sh
+> gpg -r "$ENCRYPT_SUBKEY_ID_1"! -r "$ENCRYPT_SUBKEY_ID_2"! -e something.txt
+> ```
+>
+> Bash function `gpg_encrypt` in
+> [functions_gpg](https://github.com/alexhokl/dotfiles/blob/master/functions_gpg)
+> lists the subkeys and asks which to use.
+>
+> To list the subkeys a file is encrypted to
+>
+> ```sh
+> gpg --list-only --list-packets something.txt.gpg
+> ```
 
 ##### To decrypt
 
@@ -249,10 +251,22 @@ To change admin PIN
 ykman openpgp access change-admin-pin
 ```
 
+or, select `3 - change Admin PIN` in the menu of
+
+```sh
+gpg --change-pin
+```
+
 To change PIN
 
 ```sh
 ykman openpgp access change-pin
+```
+
+or, select `1 - change PIN` in the menu of
+
+```sh
+gpg --change-pin
 ```
 
 > [!NOTE]
@@ -264,6 +278,12 @@ To reset the OpenPGP applet (all PINs back to default)
 ykman openpgp reset
 ```
 
+or, enter `admin` and then `factory-reset` at the prompt of
+
+```sh
+gpg --card-edit
+```
+
 > [!WARNING]
 > This deletes all keys stored in the OpenPGP applet of the Yubikey.
 
@@ -273,20 +293,16 @@ To unblock the PIN using admin PIN
 ykman openpgp access unblock-pin --admin-pin -
 ```
 
+or, select `2 - unblock PIN` in the menu of
+
+```sh
+gpg --change-pin
+```
+
 > [!NOTE]
-> This is old information.
->
-> The GPG interface is separate from other modules on a Yubikey such as the PIV
-> interface. The GPG interface has its own PIN, Admin PIN, and Reset Code.
->
-> Unblocking PIN, changing reset code, changing admin PIN should be available with
-> the following steps.
->
->```sh
->> gpg --card-edit
->> admin
->> passwd
->```
+> The PIN, admin PIN and Reset Code of OpenPGP are separate from those of other
+> modules on a Yubikey such as PIV. The Reset Code can be set with option
+> `4 - set the Reset Code` of `gpg --change-pin`.
 
 Reference: [Change PIN in
 drduh/Yubikey-Guide](https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file#change-pin)
@@ -295,6 +311,10 @@ drduh/Yubikey-Guide](https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file#c
 
 Master key should be kept offline at all times and only accessed to revoke or
 issue new subkeys.
+
+To generate a master key, use `gpg --full-generate-key` and choose RSA with 4096
+bits. Do not use `gpg --gen-key`, as it picks the default algorithm (see the
+note in [Key management](#key-management-1)).
 
 > [!NOTE]
 > Once GPG keys are moved to a YubiKey, it cannot be moved again.
@@ -454,10 +474,6 @@ EOF
 ```
 
 The exported public key can be uploaded onto a key server.
-
-> [!NOTE]
-> Network connection of `pgp.mit.edu` can be pretty bad and upload via a browser
-> can be used instead.
 
 Once upload has been completed, [import the public from key
 server](./gpg.md#to-import-a-public-key-from-key-server) again and test if the
