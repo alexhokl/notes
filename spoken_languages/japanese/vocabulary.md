@@ -1202,6 +1202,7 @@ ____
 ### nouns (animals)
 
 - 小鳥 (ことり) - small bird; little bird
+- 虫 (むし) - insect; bug
 
 ### nouns (sports)
 
@@ -1374,6 +1375,9 @@ ____
 - 足す (たす) - to add
 - 尋ねる (たずねる) - to ask; to inquire
 - 楽しむ (たのしむ) - to enjoy
+- 包む (つつむ) - to wrap up; to pack; to bundle; to do up; to cover; to conceal
+  (a feeling); to hide; to give (money in an envelope; as a wedding gift,
+  funeral offering, etc.)
 - 手伝う (てつだう) - to help; to contribute to
 - 直す (なおす) - to repair; to mend; to fix; to correct (a mistake, bad habit,
   etc.); to put right; to restore; to straighten (e.g. a tie); to tidy up (one's
@@ -1420,6 +1424,8 @@ ____
 - 揺れる (ゆれる) - to shake
 - 別れる (わかれる) - to part (usually of people); to separate (of a couple); to
   break up
+- 沸く (わく) - to boil; to get excited (at); to erupt (in applause, cheering,
+  etc.)
 - 笑う (わらう) - to laugh; to smile
 
 ### verb (transitive and intransitive)
@@ -1457,6 +1463,7 @@ ____
 - いつか - someday; one day
 - およそ - about; roughly; approximately; aka 凡そ
 - おそらく - probably; I'm afraid; aka 恐らく
+- 主に (おもに) - mainly; primarily; mostly
 - 思わず (おもわず) - unconsciously; involuntarily; instinctively; reflexively;
   spontaneously; unintentionally; in spite of oneself
 - かなり - considerably; quite; fairly; pretty
@@ -1511,11 +1518,13 @@ ____
 - 違いない (ちがいない) - without a doubt; for sure; certainly
 - つらい - painful; tough; difficult (emotionally); aka 辛い
 - とんでもない - unthinkable; unexpected; absolutely not; no way
+- 激しい (はげしい) - violent; furious; intense
 
 ### adjectives (な)
 
 - 明らか (あきらか) - clear; obvious; evident; plain; definite
 - 健康 (けんこう) - health; also as noun
+- 様々 (さまざま) - various; varied; diverse; all sorts of
 - 幸せ (しあわせ) - happiness; good fortune; luck; blessing
 - 順調 (じゅんちょう) - doing well
 - 新鮮 (しんせん) - fresh
@@ -1559,6 +1568,7 @@ ____
 - 一方 (いっぽう) - one (esp. of two); the other; one way; on the other hand
 - 居間 (いま) - living room
 - 嘘 (うそ) - lie
+- 噂 (うわさ) - rumour; hearsay; gossip
 - 餌 (えさ) - feed (for animals); pet food
 - 大家 (おおや) - landlord; landlady
 - 男の人 (おとこのひと) - man
@@ -2282,6 +2292,7 @@ ____
 
 ### verb (intransitive)
 
+- 落ち着く (おちつく) - to calm down; to compose oneself
 - 関わる (かかわる) - to be involved (in); to get involved (in); to concern
   oneself (with); to take part (in); to interfere (in); to relate to (a
   matter); to pertain to; to concern; to have to do with; to (seriously)
@@ -2535,6 +2546,8 @@ ____
   (e.g. an opportunity)
 - 召す (めす) - to eat; to drink; to wear; to buy; to call; to summon; to
   invite; to ride
+- もたらす - to bring (news, knowledge, etc.); to introduce; to bring about;
+  aka 齎す
 - やる - to do; to send; to put; to move; to give (to someone of equal or
   lower status); aka 遣る
 - 予想 (よそう) - expectation; anticipation; prediction; forecast
@@ -2567,6 +2580,7 @@ ____
 
 ### particles
 
+- こそ - in particular; only (when, after, because, etc.); although
 - しか - nothing but; except; no more than
 - じゃん - isn't it?; don't you think?
 - ても - even if; even though
@@ -2574,6 +2588,7 @@ ____
 - なので - because; as; since; so
 - なんて - things like; someone like; to think that
 - のみ - only; nothing but
+- ばかり - only; just (finished, etc.); aka 許り
 - ものの - although
 
 ### auxiliary
@@ -2597,9 +2612,11 @@ ____
 - 今でも (いまでも) - even now; still
 - 勝手に (かってに) - arbitrarily; of its own accord; without asking
 - ぐったり - limply; exhaustedly; unenergetically
+- 次第に (しだいに) - gradually
 - そうそう - oh yes; aka 然う然う
 - それだけ - that alone; aka 其れ丈
 - 確かに (たしかに) - surely; certainly
+- たった今 (たったいま) - just now
 - だらだら - leisurely
 - どうか - would you mind; please; aka 如何か
 - どうやって - how; in what way
@@ -2756,6 +2773,7 @@ ____
 - ピラミッド - pyramid
 - ファッション - fashion
 - 幅員 (ふくいん) - width (of a road, bridge, etc.)
+- プレッシャー - pressure
 - ヘッドスパ - head spa
 - ほころび - tear; open seam; seam that has come apart; aka 綻び
 - 保証人 (ほしょうにん) - guarantor
@@ -2992,6 +3010,7 @@ ____
 - コンビニ - convenience store
 - 商店街 (しょうてんがい) - shopping street; shopping district
 - スーパー - supermarket
+- スタバ - Starbucks
 - 銭湯 (せんとう) - public bathhouse
 - 体育館 (たいいくかん) - gymnasium
 - 地下街 (ちかがい) - underground shopping street
@@ -3002,6 +3021,7 @@ ____
 - 風呂場 (ふろば) - bathroom
 - 本屋 (ほんや) - bookstore
 - マクドナルド - McDonald's
+- マック - McDonald's
 
 ### nouns (restaurants)
 
@@ -3018,6 +3038,7 @@ ____
 - 激安 (げきやす) - dirty cheap
 - 古書 (こしょ) - secondhand book
 - 古書店 (こしょてん) - used book store
+- コスパ - cost performance; price-performance ratio
 - コミック - comic book
 - コンディション - condition
 - 参考上代 (さんこうじょうだい) - MSRP (Manufacturer's Suggested Retail Price)
@@ -3229,6 +3250,7 @@ ____
 
 ### nouns (work)
 
+- アポ - appointment
 - コンサルタント - consultant
 - 職場 (しょくば) - workplace
 - 正社員 (せいしゃいん) - full-time employee
@@ -3399,6 +3421,7 @@ ____
 ### verb (transitive)
 
 - 揚げる (あげる) - to deep-fry; to make deep-fried food
+- 癒す (いやす) - to heal; to cure; to satisfy (e.g. hunger, thirst)
 - 奪い合う (うばいあう) - to scramble for; to struggle for; to contend for; to fight for
 - 押し付ける (おしつける) - to force against
 - 貸し切る (かしきる) - to reserve; to book
@@ -3456,6 +3479,7 @@ ____
 - ゲラゲラ - a loud uncontrolled laugh
 - ゴロゴロ - rumbling (of thunder, one's stomach, etc.); purring (of a cat)
 - ヘラヘラ - a foolish laugh
+- わくわく - to be excited; to be nervous; to be thrilled
 
 ### expressions
 
