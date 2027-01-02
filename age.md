@@ -40,10 +40,10 @@ ____
 ##### to generate key pair without Yubikey
 
 ```sh
-age-keygen -o someone.txt
+age-keygen -o someone.identity
 ```
 
-where `someone.txt` contains private key and public key is prompted on screen.
+where `someone.identity` contains private key and public key is prompted on screen.
 
 ### With Yubikey
 
@@ -56,33 +56,55 @@ where `someone.txt` contains private key and public key is prompted on screen.
 
 All these concepts are stored on Yubikey and can be exported in the future.
 
-##### to interactively generate key on Yubikey
+#### to set PIV PIN and PUK before generating a key
+
+```sh
+ykman piv info
+ykman piv access change-pin
+ykman piv access change-puk
+```
+
+- defaults are PIN `123456` and PUK `12345678`
+- PIN is asked for on generation and decryption; PUK unblocks a blocked PIN
+  (`ykman piv access unblock-pin`)
+- `ykman piv info` shows the PIN tries remaining (3 by default); if both PIN and
+  PUK are blocked, only `ykman piv reset` is left, which deletes all PIV keys
+- this PIN is separate from the OpenPGP and FIDO2 ones
+
+> [!NOTE]
+> Leave the management key at its default. `age-plugin-yubikey` replaces it with a
+> random one protected by PIN. To set it by hand, use `ykman piv access
+> change-management-key --generate --protect`; without `--protect`, the plugin
+> cannot generate keys.
+
+#### to generate key on Yubikey interactively
 
 ```sh
 age-plugin-yubikey
 ```
 
-##### to generate key on Yubikey using the default Yubikey (or currently inserted one)
-
-> [!NOTE]
-> This option is not so interactive as there are some defaults applied such as
-> identity name, slot number and policies.
+#### to generate key on Yubikey with defaults
 
 ```sh
 age-plugin-yubikey --generate
 ```
 
-Since 0.6.0, this creates a hybrid (post-quantum) identity. To create a P-256
-only identity, add `--type tag`. Do not use `--pin-policy never` for a hybrid
-identity (see [age-plugin-yubikey](#age-plugin-yubikey)).
+Since 0.6.0, this creates a hybrid (post-quantum) identity.
 
-##### to export identity to a file for later decryption processes
+> [!WARNING]
+> Do not use `--type tag` as it creates a P-256 only identity.
+
+> [!WARNING]
+> Do not use `--pin-policy never` as it stores the ML-KEM seed in plaintext on
+> Yubikey (see [age-plugin-yubikey](#age-plugin-yubikey)).
+
+#### to export identity to a file for later decryption processes
 
 ```sh
-age-plugin-yubikey --identity --slot 1 > someone.txt
+age-plugin-yubikey --identity --slot 1 > someone.identity
 ```
 
-`someone.txt` would contain something like the following.
+`someone.identity` would contain something like the following.
 
 ```
 #       Serial: 12345999, Slot: 1
@@ -94,7 +116,32 @@ age-plugin-yubikey --identity --slot 1 > someone.txt
 AGE-PLUGIN-YUBIKEY-2ABCDEF
 ```
 
-`Recipient` is the public key to be shared by encryption purpose.
+- lines starting with `#` are comments
+  * `Serial` - serial number of the Yubikey holding the private key
+  * `Slot` - slot number used by the plugin (`1` is PIV slot `82`, see [PIV slot
+    key types](#piv-slot-key-types))
+  * `Name` - name given when the key was generated
+  * `Created` - creation time; there is no expiry
+  * `PIN policy` and `Touch policy` - what is asked for on decryption
+  * `Recipient` is the public key to be shared by encryption purpose
+- the last line is the identity, which points to the key on the Yubikey and is
+  not a secret (see [age-plugin-yubikey](#age-plugin-yubikey))
+
+#### to keep the public key in its own file
+
+```sh
+grep -o 'age1.*' someone.identity > someone.pub
+```
+
+`someone.pub` contains a single line, the recipient. It is used with `-R`
+to encrypt and can be shared.
+
+```
+age1tagpq1...
+```
+
+Both files can be recreated while the key is still in the slot. Before clearing
+or overwriting the slot, decrypt or re-encrypt the files encrypted to it.
 
 ### Moving to a hybrid identity on Yubikey
 
@@ -104,13 +151,15 @@ identity (`age1tagpq1…`) needs `age-plugin-yubikey` 0.6.0 or later and works o
 YubiKey 4 and 5 (see [age-plugin-yubikey](#age-plugin-yubikey) for how it
 stores its keys).
 
-##### to generate a hybrid identity
+#### to generate a hybrid identity
 
 ```sh
 age-plugin-yubikey --generate --type tagpq --slot 2
 ```
 
 - `tagpq` is the default type, so `--type tagpq` can be left out
+- a hybrid identity needs one slot only; `--slot 2` is used here to keep the old
+  identity in slot 1 until its files are re-encrypted
 - choose a free slot; `--force` overwrites a used one and makes the files
   encrypted to it unreadable
 - keep PIN policy `once` or `always`; with `never` the ML-KEM seed is stored in
@@ -118,7 +167,7 @@ age-plugin-yubikey --generate --type tagpq --slot 2
 - do not run another PIV tool at the same time when creating the first hybrid
   identity, as it can overwrite the key that seals the seed
 
-##### to check the identity
+#### to check the identity
 
 ```sh
 age-plugin-yubikey --list
@@ -127,60 +176,39 @@ age-plugin-yubikey --list
 If it warns that the seed is missing, do not encrypt to that recipient, as the
 Yubikey cannot decrypt the file.
 
-##### to export the new identity
+#### to export the new identity
 
 ```sh
-age-plugin-yubikey --identity --slot 2 > someone_pq.txt
+age-plugin-yubikey --identity --slot 2 > someone_pq.identity
 ```
 
 > [!NOTE]
 > An identity file written by 0.5.1 or earlier cannot decrypt files encrypted to
 > tagged recipients; recreate it with the same command.
 
-##### to re-encrypt a file to the hybrid recipient
-
-```sh
-age --decrypt -i someone.txt something.txt.age \
-  | age -r $AGE_PQ_PUBLIC_KEY > something.txt.age.new \
-  && mv something.txt.age.new something.txt.age
-```
-
-where `someone.txt` is the old identity and `AGE_PQ_PUBLIC_KEY` the
-`age1tagpq1…` recipient
-
-- every recipient of a file has to be post-quantum, including a backup
-  recipient (`age-keygen` creates post-quantum keys since `age` 1.4)
-- keep the old identity until every file is re-encrypted
-
 ## Operations
 
-##### to encrypt
+#### to encrypt
 
 ```sh
-cat something.txt | age -r $AGE_PUBLIC_KEY > something.txt.age
+cat something.txt | age -R someone.pub > something.txt.age
 ```
 
-where `AGE_PUBLIC_KEY` is the string of the public key
-
-or, using a file with public key,
-
-```sh
-cat something.txt | age -R someone_public.txt > something.txt.age
-```
+where `someone.pub` contains the public key.
 
 or, to format the encrypted file as PEM,
 
 ```sh
-cat something.txt | age --armor -r $AGE_PUBLIC_KEY > something.txt.age.pem
+cat something.txt | age --armor -R someone.pub > something.txt.age.pem
 ```
 
-##### to decrypt
+#### to decrypt
 
 ```sh
-age --decrypt -i someone.txt something.txt.age > something.txt
+age --decrypt -i someone.identity something.txt.age > something.txt
 ```
 
-where `someone.txt` contains private key generated via `age-keygen` (or
+where `someone.identity` contains private key generated via `age-keygen` (or
 `age-plugin-yubikey -i` as above)
 
 If Yubikey is used, the program will ask for PIN in terminal. After entering the
@@ -190,7 +218,7 @@ PIN, if the following is shown, it is waiting for a touch on the Yubikey.
 age: waiting on yubikey plugin...
 ```
 
-##### to list recipients
+#### to list recipients
 
 ```sh
 age-plugin-yubikey --list
@@ -244,8 +272,6 @@ age-plugin-yubikey --list
   * a file encrypted to it can only be decrypted with that Yubikey
   * losing or resetting the Yubikey, or regenerating the slot (`--generate`,
     `--force`), makes every file encrypted to it unreadable
-  * there is no master key to restore it from; add a backup recipient when
-    encrypting instead
   * a hybrid recipient cannot be mixed with a non-hybrid one in the same file,
     so the backup recipient of a hybrid identity has to be post-quantum as well
 - the recipient is the public key and its prefix shows the type
@@ -257,11 +283,6 @@ age-plugin-yubikey --list
     result wraps the file key into a stanza (`p256tagv2`, or `piv-p256` for
     `age1yubikey1…`)
   * hybrid recipients use `mlkem768p256tagv2` stanzas
-- identity file `AGE-PLUGIN-YUBIKEY-1…` is only a stub, not a secret
-  * it records the Yubikey serial, the slot and a tag matching its stanzas
-  * it can be recreated with `age-plugin-yubikey --identity --slot <slot>`
-  * a file written by 0.5.1 or earlier cannot decrypt files encrypted to
-    `age1tag1…`; recreate it to do so
 - decryption
   * the plugin finds the Yubikey and asks for the PIN (per PIN policy)
   * the Yubikey performs the ECDH after a touch (per touch policy)
