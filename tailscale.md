@@ -63,6 +63,16 @@ ____
 ip route show table 52
 ```
 
+or, on MacOS,
+
+```sh
+netstat -rn | grep -w "$(route -n get 100.100.100.100 | awk '/interface:/ {print $2}')"
+```
+
+where `route -n get 100.100.100.100` finds the `utun` interface used by
+Tailscale, as its number varies and MacOS does not have a separate routing table
+for Tailscale,
+
 or, on Windows,
 
 ```cmd
@@ -93,7 +103,9 @@ tailscale file cp some_file 100.333.333.333:
 tailscale serve 5000
 ```
 
-where this will setup a server at port `5000` with HTTPS on.
+where this will serve the existing local server at `http://127.0.0.1:5000` to
+devices in the tailnet at `https://<device>.<tailnet>.ts.net/` (HTTPS on port
+`443`).
 
 ### To setup a server publicly (via Tailscale Funnel)
 
@@ -101,7 +113,13 @@ where this will setup a server at port `5000` with HTTPS on.
 tailscale funnel 5000
 ```
 
-where this will setup a server at port `5000` with HTTPS on.
+where this will expose the existing local server at `http://127.0.0.1:5000` to the
+public internet at `https://<device>.<tailnet>.ts.net/` (HTTPS on port `443`).
+
+- the public port can be changed with `--https=<port>` (`443`, `8443` or `10000`
+  only), e.g. `https://<device>.<tailnet>.ts.net:8443/`
+- there is no IP address to use as the DNS name resolves to shared Funnel servers
+  of Tailscale (see [Funnel](#funnel))
 
 ## Monitoring
 
@@ -113,8 +131,7 @@ where this will setup a server at port `5000` with HTTPS on.
   and are meant to be used for shared services
 
 > Taildrop permits you to share files between devices that you are logged in to,
-> even if ACLs are used to restrict access to the devices. You cannot use
-> Taildrop to send files to and from nodes you have tagged.
+> even if ACLs are used to restrict access to the devices.
 
 ## Google Cloud Platform (GCP)
 
